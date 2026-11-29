@@ -2,18 +2,16 @@
 """Turn Duke's Duolingo lesson log into private Patois packs, one per language.
 
 Duke logs every exercise it solves (prompt, answer, choices) in duke/scripts/lessons*.jsonl.
-This dedupes them and writes Patois-shaped packs to cache/duke/ (gitignored, never deployed).
-The text is Duolingo's, so the packs never go in the public catalog: they upload to the
-owner-only `duke-packs` bucket on jaybulb-api and the web app shows them only to that account.
+This dedupes them, writes Patois packs to content/duke/, and lists them under the
+"From Duke" tab in content/catalog.json. Rerun after Duke has played more, then deploy.
 
-  python3 scripts/duke-packs.py                 # build cache/duke/*.json + index.json
-  python3 scripts/duke-packs.py --upload <uid>  # build, then put them in KV under duke-packs/<uid>/
+  python3 scripts/duke-packs.py
 """
-import glob, gzip, json, os, random, subprocess, sys
+import glob, gzip, json, os, random
 
 DUKE = os.path.join(os.path.dirname(__file__), "../../duke/scripts")
-OUT = os.path.join(os.path.dirname(__file__), "../cache/duke")
-KV_NS = "d0853177058f433594bbfe57facf26d9"  # jaybulb-api FILES namespace
+OUT = os.path.join(os.path.dirname(__file__), "../content/duke")
+CATALOG = os.path.join(os.path.dirname(__file__), "../content/catalog.json")
 PER_LESSON, PER_UNIT = 10, 10
 CAP = 3000  # ponytail: newest 3000 per language keeps a pack ~1MB; raise if the skill tree copes
 NAMES = {"es": "Spanish", "fr": "French", "de": "German", "it": "Italian", "pt": "Portuguese", "ja": "Japanese",
@@ -97,18 +95,15 @@ def build():
         pack = {"id": sid, "name": f"{NAMES[c]} (from Duke)", "category": "duke", "units": units}
         with open(f"{OUT}/{c}.json", "w") as fh:
             json.dump(pack, fh, ensure_ascii=False, separators=(",", ":"))
-        index.append({"id": sid, "name": NAMES[c], "icon": "fa-solid fa-robot", "level": f"{len(exs)} exercises", "file": f"{c}.json"})
-    with open(f"{OUT}/index.json", "w") as fh:
-        json.dump(index, fh, ensure_ascii=False)
+        index.append({"id": sid, "name": NAMES[c], "icon": "fa-solid fa-robot", "level": f"{len(exs)} exercises",
+                      "packPath": f"/content/duke/{c}.json"})
+    with open(CATALOG) as fh:
+        cat = json.load(fh)
+    cat["categories"]["duke"] = {"title": "From Duke", "subjects": index}
+    with open(CATALOG, "w") as fh:
+        json.dump(cat, fh, ensure_ascii=False, indent=2)
+        fh.write("\n")
     return index
-
-
-def upload(uid):
-    for f in sorted(glob.glob(f"{OUT}/*.json")):
-        key = f"duke-packs/{uid}/{os.path.basename(f)}"
-        subprocess.run(["npx", "wrangler", "kv", "key", "put", "--remote", f"--namespace-id={KV_NS}", key,
-                        f"--path={f}", '--metadata={"type":"application/json"}'], check=True,
-                       cwd=os.path.join(os.path.dirname(__file__), "../../jaybulb-api"))
 
 
 def selfcheck():
@@ -126,7 +121,4 @@ def selfcheck():
 if __name__ == "__main__":
     selfcheck()
     idx = build()
-    print(f"{len(idx)} packs, {sum(int(i['level'].split()[0]) for i in idx)} exercises -> cache/duke/")
-    if len(sys.argv) == 3 and sys.argv[1] == "--upload":
-        upload(sys.argv[2])
-        print("uploaded")
+    print(f"{len(idx)} packs, {sum(int(i['level'].split()[0]) for i in idx)} exercises -> content/duke/")
