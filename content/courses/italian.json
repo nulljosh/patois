@@ -4,7 +4,7 @@
   "category": "languages",
   "icon": "fa-solid fa-pizza-slice",
   "level": "Beginner to Intermediate",
-  "version": 5,
+  "version": 6,
   "units": [
     {
       "id": "u1",
@@ -2660,6 +2660,5739 @@
         ]
       ],
       "tip": "Pain uses avere mal di: ho mal di testa, \"I have pain of head\"."
+    },
+    {
+      "id": "duke1",
+      "title": "Practice 1",
+      "lessons": [
+        {
+          "id": "duke1l1",
+          "title": "Lesson 1",
+          "exercises": [
+            {
+              "type": "cloze",
+              "question": "Kakorna är ___ och kaffet står på bordet.",
+              "answer": "bakade",
+              "choices": [
+                "bakade",
+                "bakad",
+                "bakas"
+              ],
+              "id": "italian_duke_0"
+            },
+            {
+              "type": "cloze",
+              "question": "Flera spelare är ___.",
+              "answer": "skadade",
+              "choices": [
+                "skadad",
+                "skadade",
+                "skadat"
+              ],
+              "id": "italian_duke_1"
+            },
+            {
+              "type": "sentence",
+              "question": "I have been mugged!",
+              "answer": "Jag har blivit rånad!",
+              "words": [
+                "blivit",
+                "ni",
+                "fortsätter",
+                "Jag",
+                "dig",
+                "rånad!",
+                "har"
+              ],
+              "id": "italian_duke_2"
+            },
+            {
+              "type": "sentence",
+              "question": "I was hoping that you would come.",
+              "answer": "Jag hoppades att du skulle komma.",
+              "words": [
+                "under",
+                "det",
+                "skulle",
+                "klockor",
+                "du",
+                "gjort",
+                "Jag",
+                "hoppades",
+                "att",
+                "komma."
+              ],
+              "id": "italian_duke_3"
+            },
+            {
+              "type": "sentence",
+              "question": "Fåren flyttas varje år.",
+              "answer": "The sheep are moved every year.",
+              "words": [
+                "every",
+                "sheep",
+                "The",
+                "should",
+                "be criticized",
+                "year.",
+                "loved",
+                "are",
+                "moved",
+                "politicians"
+              ],
+              "id": "italian_duke_4"
+            },
+            {
+              "type": "sentence",
+              "question": "Tidningarna är tryckta på billigt papper.",
+              "answer": "The newspapers are printed on cheap paper.",
+              "words": [
+                "turtles",
+                "paper.",
+                "printed",
+                "The",
+                "birds",
+                "on",
+                "cheap",
+                "are",
+                "newspapers",
+                "artist"
+              ],
+              "id": "italian_duke_5"
+            },
+            {
+              "type": "sentence",
+              "question": "Hennes böcker är älskade av både unga och gamla.",
+              "answer": "Her books are loved by both young and old.",
+              "words": [
+                "are",
+                "the turtles",
+                "was",
+                "young",
+                "the",
+                "books",
+                "am",
+                "Her",
+                "both",
+                "loved",
+                "and",
+                "by",
+                "old."
+              ],
+              "id": "italian_duke_6"
+            },
+            {
+              "type": "sentence",
+              "question": "Huset är ritat av en finsk arkitekt.",
+              "answer": "The house was drawn by a Finnish architect.",
+              "words": [
+                "architect.",
+                "by",
+                "house",
+                "was",
+                "players",
+                "a",
+                "was criticized",
+                "The",
+                "Finnish",
+                "paper",
+                "drawn"
+              ],
+              "id": "italian_duke_7"
+            },
+            {
+              "type": "sentence",
+              "question": "Är du skadad?",
+              "answer": "Are you injured?",
+              "words": [
+                "be",
+                "Are",
+                "injured?",
+                "you",
+                "and",
+                "house"
+              ],
+              "id": "italian_duke_8"
+            },
+            {
+              "type": "sentence",
+              "question": "Sången älskas av publiken.",
+              "answer": "The song is loved by the audience.",
+              "words": [
+                "must",
+                "loved",
+                "The",
+                "be moved",
+                "many",
+                "audience.",
+                "song",
+                "the",
+                "parents",
+                "is",
+                "by"
+              ],
+              "id": "italian_duke_9"
+            }
+          ]
+        },
+        {
+          "id": "duke1l2",
+          "title": "Lesson 2",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Li gen anpil fòs.",
+              "answer": "She is very strong.",
+              "words": [
+                "very",
+                "coconut",
+                "strong.",
+                "is",
+                "passion fruit",
+                "likes",
+                "has",
+                "She"
+              ],
+              "id": "italian_duke_10"
+            },
+            {
+              "type": "sentence",
+              "question": "Manman m se yon moun ki gen fòs.",
+              "answer": "My mom is a strong person.",
+              "words": [
+                "My",
+                "andre",
+                "strong",
+                "in",
+                "is",
+                "hot",
+                "a",
+                "mom",
+                "smaller",
+                "person."
+              ],
+              "id": "italian_duke_11"
+            },
+            {
+              "type": "sentence",
+              "question": "Nou pral ale ayewopò a bonè.",
+              "answer": "We are going to go to the airport early.",
+              "words": [
+                "baggage claim",
+                "waiter",
+                "to",
+                "to kiss",
+                "early.",
+                "every",
+                "to",
+                "go",
+                "We",
+                "the",
+                "airport",
+                "going",
+                "are"
+              ],
+              "id": "italian_duke_12"
+            },
+            {
+              "type": "sentence",
+              "question": "Womi te leve bonè chak maten paske li te grandèt la.",
+              "answer": "Womi woke up early every morning because she was the oldest.",
+              "words": [
+                "to call",
+                "because",
+                "was",
+                "morning",
+                "up",
+                "she",
+                "Womi",
+                "every",
+                "early",
+                "watch",
+                "oldest.",
+                "woke",
+                "the",
+                "late",
+                "wednesday"
+              ],
+              "id": "italian_duke_13"
+            },
+            {
+              "type": "sentence",
+              "question": "She did not like the smaller bathroom.",
+              "answer": "Li pa renmen pi piti sal de ben an.",
+              "words": [
+                "gen",
+                "an.",
+                "aswè a",
+                "ben",
+                "Li",
+                "renmen",
+                "pa",
+                "sal",
+                "de",
+                "piti",
+                "ta",
+                "pi"
+              ],
+              "id": "italian_duke_14"
+            },
+            {
+              "type": "sentence",
+              "question": "My father is the oldest.",
+              "answer": "Papa m se grandèt la.",
+              "words": [
+                "mesye",
+                "la.",
+                "grandèt",
+                "enstale",
+                "jou",
+                "se",
+                "Papa",
+                "m"
+              ],
+              "id": "italian_duke_15"
+            },
+            {
+              "type": "sentence",
+              "question": "Womi woke up early every morning because she was the oldest.",
+              "answer": "Womi te leve bonè chak maten paske li te grandèt la.",
+              "words": [
+                "sa k pase",
+                "grandèt",
+                "li",
+                "te",
+                "bonè",
+                "paske",
+                "maten",
+                "chak",
+                "la.",
+                "Womi",
+                "bwòs a dan",
+                "dlo",
+                "leve",
+                "te"
+              ],
+              "id": "italian_duke_16"
+            },
+            {
+              "type": "sentence",
+              "question": "We are going to go to the airport early.",
+              "answer": "Nou pral ale ayewopò a bonè.",
+              "words": [
+                "sen domeng",
+                "bonè.",
+                "konprann",
+                "a",
+                "yon",
+                "ayewopò",
+                "laba",
+                "ale",
+                "Nou",
+                "pral"
+              ],
+              "id": "italian_duke_17"
+            },
+            {
+              "type": "sentence",
+              "question": "Cheve m nwa.",
+              "answer": "My hair is dark.",
+              "words": [
+                "eyes",
+                "hair",
+                "girl",
+                "store",
+                "neck",
+                "dark.",
+                "is",
+                "My"
+              ],
+              "id": "italian_duke_18"
+            },
+            {
+              "type": "sentence",
+              "question": "M pa pral ale nan fèt la.",
+              "answer": "I am not going to go to the party.",
+              "words": [
+                "the",
+                "people",
+                "to swim",
+                "not",
+                "go",
+                "to",
+                "to",
+                "party.",
+                "I",
+                "am",
+                "calendar",
+                "going"
+              ],
+              "id": "italian_duke_19"
+            }
+          ]
+        },
+        {
+          "id": "duke1l3",
+          "title": "Lesson 3",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "M ap eple non bebe mwen an tankou pa w.",
+              "answer": "I will spell my baby's name just like yours.",
+              "words": [
+                "arrives",
+                "baby's",
+                "will",
+                "my",
+                "spell",
+                "he",
+                "child",
+                "to",
+                "I",
+                "name",
+                "yours.",
+                "like",
+                "just"
+              ],
+              "id": "italian_duke_20"
+            },
+            {
+              "type": "sentence",
+              "question": "M ap ekri nimewo w.",
+              "answer": "I will write down your number.",
+              "words": [
+                "number.",
+                "now",
+                "I",
+                "write",
+                "how",
+                "so",
+                "your",
+                "will",
+                "down"
+              ],
+              "id": "italian_duke_21"
+            },
+            {
+              "type": "sentence",
+              "question": "M ap eple non li pou ou.",
+              "answer": "I will spell her name for you.",
+              "words": [
+                "spell",
+                "our",
+                "you.",
+                "the",
+                "will",
+                "how",
+                "her",
+                "for",
+                "name",
+                "I"
+              ],
+              "id": "italian_duke_22"
+            },
+            {
+              "type": "sentence",
+              "question": "Nou se patnè nan kay.",
+              "answer": "We are nesting partners.",
+              "words": [
+                "weeks",
+                "the",
+                "nesting",
+                "partners.",
+                "are",
+                "my",
+                "We",
+                "see"
+              ],
+              "id": "italian_duke_23"
+            },
+            {
+              "type": "translation",
+              "question": "to go",
+              "answer": "ale",
+              "choices": [
+                "divòse",
+                "dayè",
+                "ale"
+              ],
+              "id": "italian_duke_24"
+            },
+            {
+              "type": "sentence",
+              "question": "M pral anbrase nèg mwen an lè vòl li rive!",
+              "answer": "I am going to hug my man when his flight arrives!",
+              "words": [
+                "going",
+                "to",
+                "my",
+                "am",
+                "arrives!",
+                "hug",
+                "I",
+                "his",
+                "flight",
+                "to cut",
+                "tomorrow",
+                "man",
+                "bread",
+                "when"
+              ],
+              "id": "italian_duke_25"
+            },
+            {
+              "type": "translation",
+              "question": "to hug",
+              "answer": "anbrase",
+              "choices": [
+                "anbrase",
+                "chak",
+                "gòch"
+              ],
+              "id": "italian_duke_26"
+            },
+            {
+              "type": "sentence",
+              "question": "Manman Jan se patnè nan kay papa m.",
+              "answer": "Jan's mother is my dad's nesting partner.",
+              "words": [
+                "mother",
+                "just",
+                "Jan's",
+                "bilingual",
+                "my",
+                "partner.",
+                "nesting",
+                "name",
+                "is",
+                "dad's",
+                "young"
+              ],
+              "id": "italian_duke_27"
+            },
+            {
+              "type": "translation",
+              "question": "to be going to",
+              "answer": "pral",
+              "choices": [
+                "pral",
+                "pè",
+                "è"
+              ],
+              "id": "italian_duke_28"
+            },
+            {
+              "type": "sentence",
+              "question": "Kizinye yo anbrase andedan restoran nèf yo a.",
+              "answer": "The chefs hug inside their brand new restaurant.",
+              "words": [
+                "their",
+                "restaurant.",
+                "new",
+                "thank you",
+                "brand",
+                "know",
+                "hug",
+                "inside",
+                "The",
+                "chefs",
+                "nikòl"
+              ],
+              "id": "italian_duke_29"
+            }
+          ]
+        },
+        {
+          "id": "duke1l4",
+          "title": "Lesson 4",
+          "exercises": [
+            {
+              "type": "translation",
+              "question": "ready",
+              "answer": "pare",
+              "choices": [
+                "pare",
+                "pita",
+                "divòse"
+              ],
+              "id": "italian_duke_30"
+            },
+            {
+              "type": "sentence",
+              "question": "Shíyeʼ bee łééchąąʼí.",
+              "answer": "My son has a dog.",
+              "words": [
+                "likes",
+                "a",
+                "My",
+                "is",
+                "son",
+                "dog.",
+                "has"
+              ],
+              "id": "italian_duke_31"
+            },
+            {
+              "type": "sentence",
+              "question": "Dibé haash wolyé?",
+              "answer": "What is the sheep's name?",
+              "words": [
+                "is",
+                "my",
+                "What",
+                "name?",
+                "father",
+                "sheep's",
+                "the"
+              ],
+              "id": "italian_duke_32"
+            },
+            {
+              "type": "sentence",
+              "question": "Gah chʼil łichxíʼí dóó hashkʼaan yį́yą́.",
+              "answer": "The rabbit eats tomatoes and bananas.",
+              "words": [
+                "is",
+                "The",
+                "fish",
+                "tomatoes",
+                "and",
+                "eats",
+                "bananas.",
+                "rabbit"
+              ],
+              "id": "italian_duke_33"
+            },
+            {
+              "type": "sentence",
+              "question": "Tązhii bilasáana yį́yą́.",
+              "answer": "The turkey eats apples.",
+              "words": [
+                "turkey",
+                "apples.",
+                "likes",
+                "eats",
+                "The",
+                "horse's"
+              ],
+              "id": "italian_duke_34"
+            },
+            {
+              "type": "sentence",
+              "question": "De här formerna är mycket vackra.",
+              "answer": "These shapes are very beautiful.",
+              "words": [
+                "has",
+                "shapes",
+                "are",
+                "beautiful.",
+                "interesting",
+                "humor",
+                "very",
+                "These"
+              ],
+              "id": "italian_duke_35"
+            },
+            {
+              "type": "sentence",
+              "question": "Hon brukar läsa om mord i tidningen.",
+              "answer": "She usually reads about murders in the newspaper.",
+              "words": [
+                "usually",
+                "actor",
+                "the sandwich",
+                "murders",
+                "the food",
+                "reads",
+                "about",
+                "the",
+                "sorry",
+                "in",
+                "newspaper.",
+                "She"
+              ],
+              "id": "italian_duke_36"
+            },
+            {
+              "type": "sentence",
+              "question": "Det var ett nöje att arbeta med er.",
+              "answer": "It was a pleasure working with you.",
+              "words": [
+                "working",
+                "pleasure",
+                "always",
+                "you.",
+                "was",
+                "a",
+                "It",
+                "meat",
+                "with",
+                "by"
+              ],
+              "id": "italian_duke_37"
+            },
+            {
+              "type": "sentence",
+              "question": "Det är alltid ett nöje att prata med dig.",
+              "answer": "It is always a pleasure to talk to you.",
+              "words": [
+                "It",
+                "a",
+                "talk",
+                "pleasure",
+                "lacks",
+                "cut",
+                "you.",
+                "to",
+                "always",
+                "guitar",
+                "to",
+                "is"
+              ],
+              "id": "italian_duke_38"
+            },
+            {
+              "type": "sentence",
+              "question": "Förslaget saknar trovärdighet.",
+              "answer": "The suggestion lacks credibility.",
+              "words": [
+                "lacks",
+                "credibility.",
+                "love",
+                "midsummer",
+                "suggestion",
+                "The",
+                "missing",
+                "what"
+              ],
+              "id": "italian_duke_39"
+            }
+          ]
+        },
+        {
+          "id": "duke1l5",
+          "title": "Lesson 5",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Jag hade äran att träffa honom.",
+              "answer": "I had the honor of meeting him.",
+              "words": [
+                "I",
+                "of",
+                "had",
+                "leave",
+                "him.",
+                "honor",
+                "meeting",
+                "full",
+                "the",
+                "left"
+              ],
+              "id": "italian_duke_40"
+            },
+            {
+              "type": "sentence",
+              "question": "She usually reads about murders in the newspaper.",
+              "answer": "Hon brukar läsa om mord i tidningen.",
+              "words": [
+                "brukar",
+                "läsa",
+                "står",
+                "om",
+                "i",
+                "Hon",
+                "mord",
+                "bryr",
+                "tre",
+                "tidningen.",
+                "oss"
+              ],
+              "id": "italian_duke_41"
+            },
+            {
+              "type": "sentence",
+              "question": "Han är rädd för sin egen skugga.",
+              "answer": "He is afraid of his own shadow.",
+              "words": [
+                "stopped",
+                "He",
+                "his",
+                "memories",
+                "is",
+                "cold",
+                "own",
+                "excuse me",
+                "shadow.",
+                "of",
+                "afraid"
+              ],
+              "id": "italian_duke_42"
+            },
+            {
+              "type": "sentence",
+              "question": "Pennan",
+              "answer": "The pen",
+              "words": [
+                "during",
+                "pen",
+                "The",
+                "lesson",
+                "play"
+              ],
+              "id": "italian_duke_43"
+            },
+            {
+              "type": "sentence",
+              "question": "Läraren pratar med eleven.",
+              "answer": "The teacher is talking with the student.",
+              "words": [
+                "the",
+                "good",
+                "students",
+                "is",
+                "The",
+                "talking",
+                "student.",
+                "jump",
+                "teacher",
+                "with"
+              ],
+              "id": "italian_duke_44"
+            },
+            {
+              "type": "sentence",
+              "question": "Nu läser jag det sista kapitlet.",
+              "answer": "Now I am reading the last chapter.",
+              "words": [
+                "need",
+                "the",
+                "Now",
+                "I",
+                "am",
+                "girls",
+                "last",
+                "at",
+                "chapter.",
+                "reading"
+              ],
+              "id": "italian_duke_45"
+            },
+            {
+              "type": "sentence",
+              "question": "Eleven går inte till skolan, trots att det är måndag.",
+              "answer": "The student is not going to school, even though it is Monday.",
+              "words": [
+                "it",
+                "The",
+                "though",
+                "to",
+                "Monday.",
+                "is",
+                "student",
+                "idea",
+                "even",
+                "not",
+                "is",
+                "class",
+                "apple",
+                "going",
+                "school,",
+                "against"
+              ],
+              "id": "italian_duke_46"
+            },
+            {
+              "type": "sentence",
+              "question": "Ordet",
+              "answer": "The word",
+              "words": [
+                "many",
+                "quite",
+                "The",
+                "has",
+                "word"
+              ],
+              "id": "italian_duke_47"
+            },
+            {
+              "type": "sentence",
+              "question": "Jag är på skolan.",
+              "answer": "I am at school.",
+              "words": [
+                "house",
+                "am",
+                "is",
+                "notes",
+                "I",
+                "at",
+                "playing",
+                "school."
+              ],
+              "id": "italian_duke_48"
+            },
+            {
+              "type": "sentence",
+              "question": "Hans studie är inte så intressant.",
+              "answer": "His study is not so interesting.",
+              "words": [
+                "so",
+                "it's",
+                "taking",
+                "what",
+                "not",
+                "important",
+                "is",
+                "interesting.",
+                "study",
+                "His"
+              ],
+              "id": "italian_duke_49"
+            }
+          ]
+        },
+        {
+          "id": "duke1l6",
+          "title": "Lesson 6",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Vi behöver en person med kunskaper i finska.",
+              "answer": "We need a person with knowledge of Finnish.",
+              "words": [
+                "good",
+                "knowledge",
+                "desk",
+                "of",
+                "a",
+                "Finnish.",
+                "We",
+                "person",
+                "with",
+                "need",
+                "idea"
+              ],
+              "id": "italian_duke_50"
+            },
+            {
+              "type": "sentence",
+              "question": "Vad betyder det här ordet?",
+              "answer": "What does this word mean?",
+              "words": [
+                "does",
+                "word",
+                "cell phone",
+                "mean?",
+                "What",
+                "are",
+                "this",
+                "house"
+              ],
+              "id": "italian_duke_51"
+            },
+            {
+              "type": "translation",
+              "question": "essay",
+              "answer": "uppsats",
+              "choices": [
+                "respekterar",
+                "varje",
+                "uppsats"
+              ],
+              "id": "italian_duke_52"
+            },
+            {
+              "type": "sentence",
+              "question": "Utbildningen",
+              "answer": "The education",
+              "words": [
+                "good",
+                "The",
+                "over",
+                "her",
+                "education"
+              ],
+              "id": "italian_duke_53"
+            },
+            {
+              "type": "translation",
+              "question": "the chapter",
+              "answer": "kapitlet",
+              "choices": [
+                "hänger",
+                "majoritet",
+                "kapitlet"
+              ],
+              "id": "italian_duke_54"
+            },
+            {
+              "type": "sentence",
+              "question": "Ik reis op mijn vliegende tapijt naar India.",
+              "answer": "I am traveling to India on my flying carpet.",
+              "words": [
+                "to",
+                "traveling",
+                "my",
+                "you",
+                "flying",
+                "behind",
+                "words",
+                "I",
+                "India",
+                "on",
+                "carpet.",
+                "flavor",
+                "am"
+              ],
+              "id": "italian_duke_55"
+            },
+            {
+              "type": "sentence",
+              "question": "De band speelde passende muziek tijdens de bruiloft.",
+              "answer": "The band was playing fitting music during the wedding.",
+              "words": [
+                "was",
+                "during",
+                "The",
+                "playing",
+                "doctor",
+                "surprisingly",
+                "music",
+                "finally",
+                "wedding.",
+                "band",
+                "fitting",
+                "the",
+                "fun"
+              ],
+              "id": "italian_duke_56"
+            },
+            {
+              "type": "sentence",
+              "question": "Het is moeilijk om passende kleren te kopen voor een groeiend kind.",
+              "answer": "It is difficult to buy fitting clothes for a growing child.",
+              "words": [
+                "a",
+                "annoyed",
+                "to",
+                "difficult",
+                "growing",
+                "child.",
+                "fitting",
+                "after",
+                "wear",
+                "buy",
+                "for",
+                "is",
+                "clothes",
+                "It"
+              ],
+              "id": "italian_duke_57"
+            },
+            {
+              "type": "sentence",
+              "question": "U zou een passende hoed nodig hebben.",
+              "answer": "You would need a fitting hat.",
+              "words": [
+                "You",
+                "fitting",
+                "object",
+                "would",
+                "say",
+                "doctor",
+                "hat.",
+                "eighty",
+                "a",
+                "need"
+              ],
+              "id": "italian_duke_58"
+            },
+            {
+              "type": "sentence",
+              "question": "Al pratend leren we meer over elkaar.",
+              "answer": "While talking, we are learning more about each other.",
+              "words": [
+                "news",
+                "While",
+                "flying",
+                "each",
+                "learning",
+                "are",
+                "more",
+                "other.",
+                "we",
+                "about",
+                "talking,",
+                "behind",
+                "enough"
+              ],
+              "id": "italian_duke_59"
+            }
+          ]
+        },
+        {
+          "id": "duke1l7",
+          "title": "Lesson 7",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Een verfrissende regenbui zou fijn zijn.",
+              "answer": "A refreshing rain shower would be nice.",
+              "words": [
+                "that",
+                "shower",
+                "A",
+                "rain",
+                "living",
+                "refreshing",
+                "be",
+                "nice.",
+                "boy",
+                "would",
+                "toilet"
+              ],
+              "id": "italian_duke_60"
+            },
+            {
+              "type": "sentence",
+              "question": "Het was een onbekend vliegend voorwerp.",
+              "answer": "It was an unknown flying object.",
+              "words": [
+                "flying",
+                "bird",
+                "an",
+                "unknown",
+                "object.",
+                "doctor",
+                "It",
+                "growing",
+                "was",
+                "during"
+              ],
+              "id": "italian_duke_61"
+            },
+            {
+              "type": "sentence",
+              "question": "Welke frisdrank is het verfrissendst?",
+              "answer": "Which soft drink is the most refreshing?",
+              "words": [
+                "trash",
+                "say",
+                "most",
+                "our",
+                "Which",
+                "drink",
+                "people",
+                "soft",
+                "is",
+                "the",
+                "refreshing?"
+              ],
+              "id": "italian_duke_62"
+            },
+            {
+              "type": "sentence",
+              "question": "Wanneer kan ik eindelijk een vliegende auto kopen?",
+              "answer": "When can I finally buy a flying car?",
+              "words": [
+                "a",
+                "more",
+                "flying",
+                "buy",
+                "When",
+                "want",
+                "car?",
+                "I",
+                "often",
+                "can",
+                "finally"
+              ],
+              "id": "italian_duke_63"
+            },
+            {
+              "type": "sentence",
+              "question": "Pas op voor fietsende toeristen.",
+              "answer": "Beware of biking tourists.",
+              "words": [
+                "tried",
+                "biking",
+                "was",
+                "how",
+                "playing",
+                "of",
+                "Beware",
+                "tourists."
+              ],
+              "id": "italian_duke_64"
+            },
+            {
+              "type": "sentence",
+              "question": "Er hangt een zingende vis aan de muur.",
+              "answer": "There is a singing fish hanging on the wall.",
+              "words": [
+                "is",
+                "There",
+                "angry",
+                "a",
+                "singing",
+                "on",
+                "the",
+                "hanging",
+                "wall.",
+                "how",
+                "fish",
+                "dinner",
+                "baby"
+              ],
+              "id": "italian_duke_65"
+            },
+            {
+              "type": "sentence",
+              "question": "Is hij een levende schrijver?",
+              "answer": "Is he a living writer?",
+              "words": [
+                "he",
+                "window",
+                "do",
+                "be",
+                "writer?",
+                "Is",
+                "obvious",
+                "living",
+                "a"
+              ],
+              "id": "italian_duke_66"
+            },
+            {
+              "type": "sentence",
+              "question": "Mae Celyn yn gwybod amdanyn nhw.",
+              "answer": "Celyn knows about them.",
+              "words": [
+                "is",
+                "knows",
+                "have",
+                "to like",
+                "don't",
+                "about",
+                "Celyn",
+                "them."
+              ],
+              "id": "italian_duke_67"
+            },
+            {
+              "type": "sentence",
+              "question": "Mae'n uchel iawn!",
+              "answer": "It is very high!",
+              "words": [
+                "close",
+                "high!",
+                "following",
+                "It",
+                "is",
+                "yesterday",
+                "very"
+              ],
+              "id": "italian_duke_68"
+            },
+            {
+              "type": "sentence",
+              "question": "Cysgais i'n dda iawn.",
+              "answer": "I slept very well.",
+              "words": [
+                "slept",
+                "I",
+                "following",
+                "well.",
+                "very",
+                "to like",
+                "beer",
+                "you"
+              ],
+              "id": "italian_duke_69"
+            }
+          ]
+        },
+        {
+          "id": "duke1l8",
+          "title": "Lesson 8",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Tynnais i'r car gyda Dylan.",
+              "answer": "I pulled the car with Dylan.",
+              "words": [
+                "belt",
+                "comparing",
+                "honey",
+                "pulled",
+                "Dylan.",
+                "with",
+                "the",
+                "I",
+                "car",
+                "tightly"
+              ],
+              "id": "italian_duke_70"
+            },
+            {
+              "type": "sentence",
+              "question": "Gadawodd hi ar frys.",
+              "answer": "She left in a hurry.",
+              "words": [
+                "to follow",
+                "hurry.",
+                "in",
+                "difficult",
+                "to be thirsty",
+                "a",
+                "She",
+                "left"
+              ],
+              "id": "italian_duke_71"
+            },
+            {
+              "type": "translation",
+              "question": "to follow",
+              "answer": "dilyn",
+              "choices": [
+                "dilyn",
+                "cadw",
+                "ffeindio"
+              ],
+              "id": "italian_duke_72"
+            },
+            {
+              "type": "sentence",
+              "question": "Pam rwyt ti ar frys?",
+              "answer": "Why are you in a hurry?",
+              "words": [
+                "in",
+                "to compare",
+                "been",
+                "a",
+                "are",
+                "help",
+                "the",
+                "you",
+                "hurry?",
+                "Why"
+              ],
+              "id": "italian_duke_73"
+            },
+            {
+              "type": "translation",
+              "question": "I pulled",
+              "answer": "tynnais i",
+              "choices": [
+                "teimlo",
+                "adeilad",
+                "tynnais i"
+              ],
+              "id": "italian_duke_74"
+            },
+            {
+              "type": "sentence",
+              "question": "ar frys",
+              "answer": "In a hurry",
+              "words": [
+                "In",
+                "ice",
+                "she",
+                "hurry",
+                "a",
+                "left"
+              ],
+              "id": "italian_duke_75"
+            },
+            {
+              "type": "translation",
+              "question": "loud",
+              "answer": "uchel",
+              "choices": [
+                "uchel",
+                "ffenestr",
+                "cadw"
+              ],
+              "id": "italian_duke_76"
+            },
+            {
+              "type": "sentence",
+              "question": "Dydy Megan ddim yn siarad amdanyn nhw.",
+              "answer": "Megan is not talking about them.",
+              "words": [
+                "i pulled",
+                "skiing",
+                "not",
+                "patient",
+                "is",
+                "talking",
+                "them.",
+                "about",
+                "Megan"
+              ],
+              "id": "italian_duke_77"
+            },
+            {
+              "type": "translation",
+              "question": "overseas",
+              "answer": "dramor",
+              "choices": [
+                "dramor",
+                "adeiladu",
+                "ffeindio"
+              ],
+              "id": "italian_duke_78"
+            },
+            {
+              "type": "sentence",
+              "question": "Ble basai'r sioe ffasiwn?",
+              "answer": "Where would the fashion show be?",
+              "words": [
+                "the",
+                "a car",
+                "fashion",
+                "Where",
+                "be?",
+                "show",
+                "it",
+                "would",
+                "snails"
+              ],
+              "id": "italian_duke_79"
+            }
+          ]
+        },
+        {
+          "id": "duke1l9",
+          "title": "Lesson 9",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Ydy hi'n ddrama Gymraeg?",
+              "answer": "Is it a Welsh-language play?",
+              "words": [
+                "Welsh-language",
+                "night",
+                "a",
+                "Is",
+                "play?",
+                "perhaps",
+                "welsh",
+                "language",
+                "it"
+              ],
+              "id": "italian_duke_80"
+            },
+            {
+              "type": "sentence",
+              "question": "Fasen nhw'n mwynhau adloniant heno?",
+              "answer": "Would they enjoy some entertainment this evening?",
+              "words": [
+                "they",
+                "evening?",
+                "entertainment",
+                "some",
+                "game",
+                "this",
+                "people",
+                "to buy",
+                "meet",
+                "Would",
+                "enjoy"
+              ],
+              "id": "italian_duke_81"
+            },
+            {
+              "type": "sentence",
+              "question": "Hoffech chi ddyfalu canlyniad y gêm?",
+              "answer": "Would you like to guess the result of the game?",
+              "words": [
+                "guess",
+                "the",
+                "speaking",
+                "result",
+                "athletics",
+                "Would",
+                "like",
+                "what",
+                "the",
+                "you",
+                "people",
+                "of",
+                "game?",
+                "to"
+              ],
+              "id": "italian_duke_82"
+            },
+            {
+              "type": "sentence",
+              "question": "Hoffai Megan fynd ar daith gerdded.",
+              "answer": "Megan would like to go on a walking trip.",
+              "words": [
+                "karaoke",
+                "trip.",
+                "Megan",
+                "on",
+                "would",
+                "snowdonia",
+                "go",
+                "walking",
+                "a",
+                "like",
+                "raising",
+                "to",
+                "i'd"
+              ],
+              "id": "italian_duke_83"
+            },
+            {
+              "type": "sentence",
+              "question": "Ble basai'r ddrama Gymraeg?",
+              "answer": "Where would the Welsh-language play be?",
+              "words": [
+                "welsh",
+                "would",
+                "play",
+                "the",
+                "be?",
+                "Where",
+                "they",
+                "Welsh-language",
+                "sleeping",
+                "language"
+              ],
+              "id": "italian_duke_84"
+            },
+            {
+              "type": "sentence",
+              "question": "Hoffen nhw ddod gyda ni ar daith gerdded yn Eryri?",
+              "answer": "Would they like to come with us on a walking trip in Snowdonia?",
+              "words": [
+                "Would",
+                "come",
+                "in",
+                "us",
+                "to",
+                "trip",
+                "Snowdonia?",
+                "on",
+                "with",
+                "they",
+                "karaoke",
+                "walking",
+                "she",
+                "like",
+                "a",
+                "welsh"
+              ],
+              "id": "italian_duke_85"
+            },
+            {
+              "type": "translation",
+              "question": "keen",
+              "answer": "awyddus",
+              "choices": [
+                "ar ben",
+                "awyddus",
+                "blwyddyn"
+              ],
+              "id": "italian_duke_86"
+            },
+            {
+              "type": "sentence",
+              "question": "Hoffwn i fynd ar daith gerdded.",
+              "answer": "I would like to go on a walking trip.",
+              "words": [
+                "rather",
+                "to",
+                "november",
+                "trip.",
+                "like",
+                "I",
+                "would",
+                "walking",
+                "enjoy",
+                "a",
+                "you",
+                "on",
+                "go"
+              ],
+              "id": "italian_duke_87"
+            },
+            {
+              "type": "translation",
+              "question": "to remind",
+              "answer": "atgoffa",
+              "choices": [
+                "blwyddyn",
+                "atgoffa",
+                "rheolydd pell"
+              ],
+              "id": "italian_duke_88"
+            },
+            {
+              "type": "sentence",
+              "question": "Gareth ydy'r gwaetha.",
+              "answer": "Gareth is the worst.",
+              "words": [
+                "worst.",
+                "is",
+                "the",
+                "funny",
+                "to be thirsty",
+                "Gareth",
+                "she"
+              ],
+              "id": "italian_duke_89"
+            }
+          ]
+        },
+        {
+          "id": "duke1l10",
+          "title": "Lesson 10",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Celyn yw'r dala.",
+              "answer": "Celyn is the tallest.",
+              "words": [
+                "Celyn",
+                "tonight",
+                "owen",
+                "a ticket",
+                "the",
+                "is",
+                "tallest.",
+                "that"
+              ],
+              "id": "italian_duke_90"
+            },
+            {
+              "type": "sentence",
+              "question": "Dewi Lingo yw'r gwlypa.",
+              "answer": "Dewi Lingo is the wettest.",
+              "words": [
+                "playing",
+                "the",
+                "is",
+                "wettest.",
+                "celyn",
+                "Lingo",
+                "Dewi",
+                "funny"
+              ],
+              "id": "italian_duke_91"
+            },
+            {
+              "type": "sentence",
+              "question": "Pa un yw'r gwlypa?",
+              "answer": "Which one is the wettest?",
+              "words": [
+                "oldest",
+                "is",
+                "the",
+                "a packet",
+                "Which",
+                "one",
+                "wettest?",
+                "twelve"
+              ],
+              "id": "italian_duke_92"
+            },
+            {
+              "type": "sentence",
+              "question": "Pwy ydy'r actor mwya poblogaidd?",
+              "answer": "Who is the most popular actor?",
+              "words": [
+                "famous",
+                "is",
+                "the",
+                "popular",
+                "a mechanic",
+                "actor?",
+                "megan's",
+                "very",
+                "Who",
+                "most"
+              ],
+              "id": "italian_duke_93"
+            },
+            {
+              "type": "translation",
+              "question": "tallest",
+              "answer": "tala",
+              "choices": [
+                "enfawr",
+                "tân gwyllt",
+                "tala"
+              ],
+              "id": "italian_duke_94"
+            },
+            {
+              "type": "sentence",
+              "question": "Owen ydy'r dyn mwya poblogaidd?",
+              "answer": "Is Owen the most popular man?",
+              "words": [
+                "man?",
+                "most",
+                "popular",
+                "a dog",
+                "ice",
+                "Is",
+                "the",
+                "france",
+                "Owen",
+                "biggest"
+              ],
+              "id": "italian_duke_95"
+            },
+            {
+              "type": "translation",
+              "question": "best",
+              "answer": "gorau",
+              "choices": [
+                "gallet ti",
+                "pymthegfed",
+                "gorau"
+              ],
+              "id": "italian_duke_96"
+            },
+            {
+              "type": "sentence",
+              "question": "Y llew poblogaidd.",
+              "answer": "The popular lion.",
+              "words": [
+                "no thank you",
+                "a dog",
+                "popular",
+                "lingo",
+                "lion.",
+                "The"
+              ],
+              "id": "italian_duke_97"
+            },
+            {
+              "type": "translation",
+              "question": "biggest",
+              "answer": "mwya",
+              "choices": [
+                "mwya",
+                "enfawr",
+                "deallus"
+              ],
+              "id": "italian_duke_98"
+            },
+            {
+              "type": "sentence",
+              "question": "Y dyn mwya poblogaidd ydy Owen.",
+              "answer": "The most popular man is Owen.",
+              "words": [
+                "The",
+                "most",
+                "as bad",
+                "popular",
+                "is",
+                "man",
+                "Owen.",
+                "dewi",
+                "am"
+              ],
+              "id": "italian_duke_99"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duke2",
+      "title": "Practice 2",
+      "lessons": [
+        {
+          "id": "duke2l1",
+          "title": "Lesson 11",
+          "exercises": [
+            {
+              "type": "translation",
+              "question": "worst",
+              "answer": "gwaetha",
+              "choices": [
+                "gwaetha",
+                "clyfar",
+                "dadlau"
+              ],
+              "id": "italian_duke_100"
+            },
+            {
+              "type": "sentence",
+              "question": "Ble mae ŵyr Sioned yn mynd i'r ysgol?",
+              "answer": "Where does Sioned's grandson go to school?",
+              "words": [
+                "grandson",
+                "Where",
+                "Sioned's",
+                "school?",
+                "four",
+                "does",
+                "go",
+                "welsh",
+                "to",
+                "sleeping",
+                "ice"
+              ],
+              "id": "italian_duke_101"
+            },
+            {
+              "type": "sentence",
+              "question": "Ble mae brawd Megan?",
+              "answer": "Where is Megan's brother?",
+              "words": [
+                "Where",
+                "want",
+                "brother?",
+                "ice",
+                "drinking",
+                "next",
+                "is",
+                "Megan's"
+              ],
+              "id": "italian_duke_102"
+            },
+            {
+              "type": "sentence",
+              "question": "Mae Owen yn priodi â Dylan yfory.",
+              "answer": "Owen is marrying Dylan tomorrow.",
+              "words": [
+                "is",
+                "have",
+                "tomorrow.",
+                "Dylan",
+                "Owen",
+                "beer",
+                "marrying",
+                "was"
+              ],
+              "id": "italian_duke_103"
+            },
+            {
+              "type": "sentence",
+              "question": "Tad Alys ydy o?",
+              "answer": "Is he Alys's father?",
+              "words": [
+                "father?",
+                "as",
+                "Is",
+                "a bride",
+                "he",
+                "Alys's",
+                "to",
+                "go"
+              ],
+              "id": "italian_duke_104"
+            },
+            {
+              "type": "sentence",
+              "question": "Dylan is my brother-in-law.",
+              "answer": "Dylan ydy fy mrawd yng nghyfraith.",
+              "words": [
+                "fy",
+                "mrawd",
+                "ydy",
+                "yng",
+                "uwd",
+                "ar hyd",
+                "mi",
+                "nghyfraith.",
+                "gaeth",
+                "Dylan"
+              ],
+              "id": "italian_duke_105"
+            },
+            {
+              "type": "sentence",
+              "question": "Celyn is my brother.",
+              "answer": "Celyn yw fy mrawd.",
+              "words": [
+                "bwyta",
+                "fy",
+                "i",
+                "ymweld",
+                "yw",
+                "ni",
+                "mrawd.",
+                "Celyn"
+              ],
+              "id": "italian_duke_106"
+            },
+            {
+              "type": "sentence",
+              "question": "Dylan ydy fy mrawd yng nghyfraith.",
+              "answer": "Dylan is my brother-in-law.",
+              "words": [
+                "my",
+                "brother",
+                "law",
+                "groom",
+                "is",
+                "in",
+                "Dylan",
+                "brother-in-law."
+              ],
+              "id": "italian_duke_107"
+            },
+            {
+              "type": "sentence",
+              "question": "Where does your daughter live, Hefin?",
+              "answer": "Ble mae dy ferch yn byw, Hefin?",
+              "words": [
+                "Hefin?",
+                "dros",
+                "prynu",
+                "mae",
+                "cennin",
+                "dy",
+                "yn",
+                "Ble",
+                "ferch",
+                "byw,"
+              ],
+              "id": "italian_duke_108"
+            },
+            {
+              "type": "sentence",
+              "question": "Wyt ti eisiau mynd efo Megan hefyd?",
+              "answer": "Do you want to go with Megan as well?",
+              "words": [
+                "as",
+                "go",
+                "to",
+                "Do",
+                "with",
+                "bacon",
+                "relatives",
+                "dinner",
+                "well?",
+                "you",
+                "Megan",
+                "want"
+              ],
+              "id": "italian_duke_109"
+            }
+          ]
+        },
+        {
+          "id": "duke2l2",
+          "title": "Lesson 12",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Are you going to Cardiff with my brother?",
+              "answer": "Wyt ti'n mynd i Gaerdydd efo fy mrawd?",
+              "words": [
+                "Wyt",
+                "ti'n",
+                "mrawd?",
+                "efo",
+                "'r",
+                "fy",
+                "gwisgo",
+                "Gaerdydd",
+                "i",
+                "mynd",
+                "nhw"
+              ],
+              "id": "italian_duke_110"
+            },
+            {
+              "type": "sentence",
+              "question": "Mae Megan yn coginio efo Celyn eto.",
+              "answer": "Megan is cooking with Celyn again.",
+              "words": [
+                "again.",
+                "Celyn",
+                "where",
+                "going",
+                "cooking",
+                "is",
+                "Megan",
+                "with",
+                "have"
+              ],
+              "id": "italian_duke_111"
+            },
+            {
+              "type": "sentence",
+              "question": "Gruppen var på tur i august.",
+              "answer": "The group was on a trip in August.",
+              "words": [
+                "trip",
+                "a",
+                "together",
+                "on",
+                "The",
+                "help",
+                "do",
+                "group",
+                "was",
+                "August.",
+                "in"
+              ],
+              "id": "italian_duke_112"
+            },
+            {
+              "type": "sentence",
+              "question": "Den søde dreng kommer aldrig for sent.",
+              "answer": "The sweet boy is never late.",
+              "words": [
+                "late.",
+                "boy",
+                "is",
+                "sweet",
+                "never",
+                "very",
+                "The",
+                "subject",
+                "girl"
+              ],
+              "id": "italian_duke_113"
+            },
+            {
+              "type": "sentence",
+              "question": "Er det en kort eller lang historie?",
+              "answer": "Is it a short or a long story?",
+              "words": [
+                "Is",
+                "short",
+                "subject",
+                "a",
+                "what",
+                "children",
+                "good",
+                "or",
+                "a",
+                "story?",
+                "long",
+                "it"
+              ],
+              "id": "italian_duke_114"
+            },
+            {
+              "type": "sentence",
+              "question": "Lærer du noget geografi?",
+              "answer": "Are you learning some geography?",
+              "words": [
+                "you",
+                "some",
+                "evening",
+                "geography?",
+                "Are",
+                "learning",
+                "old",
+                "only"
+              ],
+              "id": "italian_duke_115"
+            },
+            {
+              "type": "sentence",
+              "question": "Bogen handler om en syvende klasse på tur.",
+              "answer": "The book is about a seventh grade going on a trip.",
+              "words": [
+                "on",
+                "a",
+                "a",
+                "going",
+                "grade",
+                "about",
+                "seventh",
+                "is",
+                "book",
+                "will",
+                "sorry",
+                "trip.",
+                "teacher",
+                "The"
+              ],
+              "id": "italian_duke_116"
+            },
+            {
+              "type": "sentence",
+              "question": "It is the sixth time you are late!",
+              "answer": "Det er sjette gang, du kommer for sent!",
+              "words": [
+                "mit",
+                "gang,",
+                "du",
+                "sjette",
+                "er",
+                "hus",
+                "spiller",
+                "Det",
+                "sent!",
+                "kommer",
+                "for"
+              ],
+              "id": "italian_duke_117"
+            },
+            {
+              "type": "sentence",
+              "question": "Skal vi lave lektier hos mig?",
+              "answer": "Should we do homework at my place?",
+              "words": [
+                "today",
+                "Should",
+                "we",
+                "party",
+                "only",
+                "at",
+                "cozy",
+                "my",
+                "do",
+                "place?",
+                "homework"
+              ],
+              "id": "italian_duke_118"
+            },
+            {
+              "type": "sentence",
+              "question": "The sweet boy is never late.",
+              "answer": "Den søde dreng kommer aldrig for sent.",
+              "words": [
+                "for",
+                "søde",
+                "Den",
+                "dreng",
+                "aldrig",
+                "kommer",
+                "sent.",
+                "dag",
+                "bliver",
+                "hvad"
+              ],
+              "id": "italian_duke_119"
+            }
+          ]
+        },
+        {
+          "id": "duke2l3",
+          "title": "Lesson 13",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Må jeg låne en blyant?",
+              "answer": "May I borrow a pencil?",
+              "words": [
+                "May",
+                "a",
+                "pencil?",
+                "sweet",
+                "have",
+                "ask",
+                "borrow",
+                "it",
+                "I"
+              ],
+              "id": "italian_duke_120"
+            },
+            {
+              "type": "sentence",
+              "question": "Historien handler om syvende klasse.",
+              "answer": "The story is about seventh grade.",
+              "words": [
+                "is",
+                "will",
+                "about",
+                "seventh",
+                "The",
+                "asks",
+                "to tell",
+                "story",
+                "grade."
+              ],
+              "id": "italian_duke_121"
+            },
+            {
+              "type": "sentence",
+              "question": "Du må få mine bøger fra sidste år.",
+              "answer": "You can have my books from last year.",
+              "words": [
+                "can",
+                "year.",
+                "have",
+                "nine",
+                "last",
+                "from",
+                "tomorrow",
+                "books",
+                "You",
+                "grade",
+                "not",
+                "my"
+              ],
+              "id": "italian_duke_122"
+            },
+            {
+              "type": "sentence",
+              "question": "Hun spørger om historien.",
+              "answer": "She asks about the story.",
+              "words": [
+                "august",
+                "fifth",
+                "asks",
+                "about",
+                "She",
+                "the",
+                "too",
+                "story.",
+                "february"
+              ],
+              "id": "italian_duke_123"
+            },
+            {
+              "type": "sentence",
+              "question": "A hatos villamos megy a repülőtérre.",
+              "answer": "Streetcar number six goes to the airport.",
+              "words": [
+                "white",
+                "airport.",
+                "vegetarian",
+                "the",
+                "to",
+                "six",
+                "number",
+                "goes",
+                "Streetcar",
+                "salt"
+              ],
+              "id": "italian_duke_124"
+            },
+            {
+              "type": "sentence",
+              "question": "A második emeletre megyek, és te?",
+              "answer": "I am going to the second floor, and you?",
+              "words": [
+                "to",
+                "and",
+                "second",
+                "going",
+                "hear",
+                "insects",
+                "low",
+                "hungarian",
+                "am",
+                "the",
+                "you?",
+                "I",
+                "floor,"
+              ],
+              "id": "italian_duke_125"
+            },
+            {
+              "type": "sentence",
+              "question": "A székre teszem a táskámat.",
+              "answer": "I put my bag on the chair.",
+              "words": [
+                "my",
+                "bringing",
+                "on",
+                "bag",
+                "put",
+                "I",
+                "chair.",
+                "plates",
+                "insects",
+                "to",
+                "the"
+              ],
+              "id": "italian_duke_126"
+            },
+            {
+              "type": "sentence",
+              "question": "Milyen kiállításra megyünk a hétvégén?",
+              "answer": "What kind of exhibition are we going to on the weekend?",
+              "words": [
+                "wait",
+                "kind",
+                "going",
+                "are",
+                "What",
+                "train",
+                "exhibition",
+                "to",
+                "we",
+                "the",
+                "weekend?",
+                "friend",
+                "on",
+                "beer",
+                "of"
+              ],
+              "id": "italian_duke_127"
+            },
+            {
+              "type": "sentence",
+              "question": "Az asztalra teszem ezt a kék üveget.",
+              "answer": "I'm putting this blue bottle on the table.",
+              "words": [
+                "table.",
+                "putting",
+                "the",
+                "I'm",
+                "blue",
+                "this",
+                "on",
+                "chair",
+                "and",
+                "bottle",
+                "many"
+              ],
+              "id": "italian_duke_128"
+            },
+            {
+              "type": "sentence",
+              "question": "Nem az asztalra ülünk, hanem a székekre.",
+              "answer": "We are not sitting down on the table, but on the chairs.",
+              "words": [
+                "are",
+                "down",
+                "on",
+                "will",
+                "sitting",
+                "but",
+                "table,",
+                "an",
+                "We",
+                "the",
+                "on",
+                "the",
+                "worker",
+                "not",
+                "chairs."
+              ],
+              "id": "italian_duke_129"
+            }
+          ]
+        },
+        {
+          "id": "duke2l4",
+          "title": "Lesson 14",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Hova ugrik az a kicsi fekete kutya?",
+              "answer": "Where is that little black dog jumping to?",
+              "words": [
+                "down",
+                "jumping",
+                "dog",
+                "Where",
+                "is",
+                "black",
+                "want",
+                "little",
+                "that",
+                "to?",
+                "frog"
+              ],
+              "id": "italian_duke_130"
+            },
+            {
+              "type": "sentence",
+              "question": "Vártunk a nyolcas buszra, de a kilences jött.",
+              "answer": "We were waiting for bus number eight, but number nine came.",
+              "words": [
+                "for",
+                "you",
+                "purple",
+                "We",
+                "number",
+                "waiting",
+                "eight,",
+                "nine",
+                "came.",
+                "bus",
+                "number",
+                "but",
+                "were",
+                "here"
+              ],
+              "id": "italian_duke_131"
+            },
+            {
+              "type": "sentence",
+              "question": "Tímea a hétvégén konferenciára utazik.",
+              "answer": "Tímea is traveling to a conference this weekend.",
+              "words": [
+                "to",
+                "this",
+                "a",
+                "weekend.",
+                "lot",
+                "when",
+                "conference",
+                "going",
+                "traveling",
+                "notebook",
+                "is",
+                "Tímea"
+              ],
+              "id": "italian_duke_132"
+            },
+            {
+              "type": "sentence",
+              "question": "Mit teszel az asztalra?",
+              "answer": "What are you putting on the table?",
+              "words": [
+                "putting",
+                "are",
+                "but",
+                "table?",
+                "What",
+                "the",
+                "i'm",
+                "you",
+                "play",
+                "on"
+              ],
+              "id": "italian_duke_133"
+            },
+            {
+              "type": "sentence",
+              "question": "A szép, fiatal ló fut és ugrik.",
+              "answer": "The beautiful, young horse is running and jumping.",
+              "words": [
+                "beautiful,",
+                "running",
+                "lazy",
+                "there",
+                "jumping.",
+                "is",
+                "young",
+                "water",
+                "The",
+                "and",
+                "horse",
+                "painting"
+              ],
+              "id": "italian_duke_134"
+            },
+            {
+              "type": "sentence",
+              "question": "Níl sé costasach!",
+              "answer": "It is not expensive!",
+              "words": [
+                "newspapers",
+                "is",
+                "It",
+                "drink",
+                "i drink",
+                "necessary",
+                "not",
+                "expensive!"
+              ],
+              "id": "italian_duke_135"
+            },
+            {
+              "type": "sentence",
+              "question": "An scéal dearfach.",
+              "answer": "The positive story.",
+              "words": [
+                "story.",
+                "international",
+                "The",
+                "tired",
+                "positive",
+                "apple",
+                "drink"
+              ],
+              "id": "italian_duke_136"
+            },
+            {
+              "type": "sentence",
+              "question": "Is fear míleata é.",
+              "answer": "He is a military man.",
+              "words": [
+                "military",
+                "is",
+                "He",
+                "man.",
+                "a",
+                "and",
+                "special",
+                "i eat"
+              ],
+              "id": "italian_duke_137"
+            },
+            {
+              "type": "sentence",
+              "question": "Léann sí na nuachtáin dheacra.",
+              "answer": "She reads the difficult newspapers.",
+              "words": [
+                "difficult",
+                "with",
+                "She",
+                "newspapers.",
+                "apple",
+                "reads",
+                "the",
+                "price"
+              ],
+              "id": "italian_duke_138"
+            },
+            {
+              "type": "sentence",
+              "question": "Tá an oíche foirfe.",
+              "answer": "The night is perfect.",
+              "words": [
+                "i am",
+                "night",
+                "The",
+                "perfect.",
+                "duration",
+                "is",
+                "drink"
+              ],
+              "id": "italian_duke_139"
+            }
+          ]
+        },
+        {
+          "id": "duke2l5",
+          "title": "Lesson 15",
+          "exercises": [
+            {
+              "type": "translation",
+              "question": "special",
+              "answer": "speisialta",
+              "choices": [
+                "cumann",
+                "céadaoin",
+                "speisialta"
+              ],
+              "id": "italian_duke_140"
+            },
+            {
+              "type": "sentence",
+              "question": "Ní fíor an scéal seo.",
+              "answer": "This story is not true.",
+              "words": [
+                "is",
+                "i speak",
+                "tomorrow",
+                "This",
+                "english",
+                "story",
+                "true.",
+                "not"
+              ],
+              "id": "italian_duke_141"
+            },
+            {
+              "type": "translation",
+              "question": "wrong",
+              "answer": "mícheart",
+              "choices": [
+                "mícheart",
+                "lá",
+                "oibrí"
+              ],
+              "id": "italian_duke_142"
+            },
+            {
+              "type": "sentence",
+              "question": "An bhfuil do chat tuirseach?",
+              "answer": "Is your cat tired?",
+              "words": [
+                "with",
+                "open",
+                "Is",
+                "general",
+                "cat",
+                "your",
+                "tired?",
+                "often"
+              ],
+              "id": "italian_duke_143"
+            },
+            {
+              "type": "translation",
+              "question": "local",
+              "answer": "áitiúil",
+              "choices": [
+                "deartháir",
+                "amárach",
+                "áitiúil"
+              ],
+              "id": "italian_duke_144"
+            },
+            {
+              "type": "sentence",
+              "question": "Codlaím mar tá mé tuirseach.",
+              "answer": "I sleep because I am tired.",
+              "words": [
+                "with",
+                "tired.",
+                "I",
+                "am",
+                "because",
+                "perfect",
+                "I",
+                "but",
+                "sleep"
+              ],
+              "id": "italian_duke_145"
+            },
+            {
+              "type": "translation",
+              "question": "small",
+              "answer": "bheag",
+              "choices": [
+                "cumann",
+                "inniu",
+                "bheag"
+              ],
+              "id": "italian_duke_146"
+            },
+            {
+              "type": "sentence",
+              "question": "Mirri on onnellinen kissa.",
+              "answer": "Mirri is a happy cat.",
+              "words": [
+                "happy",
+                "seldom",
+                "is",
+                "Mirri",
+                "cat.",
+                "kaisa",
+                "a"
+              ],
+              "id": "italian_duke_147"
+            },
+            {
+              "type": "sentence",
+              "question": "Isä itkee harvoin.",
+              "answer": "Father cries rarely.",
+              "words": [
+                "rarely.",
+                "Father",
+                "bear",
+                "cries",
+                "laughing"
+              ],
+              "id": "italian_duke_148"
+            },
+            {
+              "type": "sentence",
+              "question": "Nuori poika istuu.",
+              "answer": "The young boy sits.",
+              "words": [
+                "bear",
+                "boy",
+                "seldom",
+                "The",
+                "sits.",
+                "young"
+              ],
+              "id": "italian_duke_149"
+            }
+          ]
+        },
+        {
+          "id": "duke2l6",
+          "title": "Lesson 16",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Tanssin harvoin.",
+              "answer": "I dance rarely.",
+              "words": [
+                "the",
+                "dancing",
+                "I",
+                "rarely.",
+                "dance"
+              ],
+              "id": "italian_duke_150"
+            },
+            {
+              "type": "sentence",
+              "question": "Ovatko he naimisissa?",
+              "answer": "Are they married?",
+              "words": [
+                "they",
+                "kaisa",
+                "married?",
+                "Are",
+                "behaved"
+              ],
+              "id": "italian_duke_151"
+            },
+            {
+              "type": "sentence",
+              "question": "Mummo on saamelainen.",
+              "answer": "Grandma is a Sámi.",
+              "words": [
+                "a",
+                "is",
+                "Sámi.",
+                "the",
+                "beautiful",
+                "Grandma"
+              ],
+              "id": "italian_duke_152"
+            },
+            {
+              "type": "sentence",
+              "question": "Oletteko te nyt naimisissa?",
+              "answer": "Are you married now?",
+              "words": [
+                "you",
+                "Are",
+                "now?",
+                "happy",
+                "married",
+                "mother"
+              ],
+              "id": "italian_duke_153"
+            },
+            {
+              "type": "sentence",
+              "question": "Mummo ja vaari laulavat usein yhdessä.",
+              "answer": "Grandma and grandpa often sing together.",
+              "words": [
+                "Grandma",
+                "big",
+                "sing",
+                "often",
+                "laugh",
+                "together.",
+                "and",
+                "grandpa"
+              ],
+              "id": "italian_duke_154"
+            },
+            {
+              "type": "sentence",
+              "question": "Tanssivatko he yhdessä?",
+              "answer": "Are they dancing together?",
+              "words": [
+                "dancing",
+                "together?",
+                "girl",
+                "Are",
+                "father",
+                "they"
+              ],
+              "id": "italian_duke_155"
+            },
+            {
+              "type": "sentence",
+              "question": "Mummo on sisukas nainen.",
+              "answer": "Grandma is a woman with sisu.",
+              "words": [
+                "Grandma",
+                "a",
+                "with",
+                "human being",
+                "are",
+                "woman",
+                "is",
+                "sisu."
+              ],
+              "id": "italian_duke_156"
+            },
+            {
+              "type": "sentence",
+              "question": "Te nauratte.",
+              "answer": "You are laughing.",
+              "words": [
+                "grandma",
+                "laughing.",
+                "together",
+                "are",
+                "You"
+              ],
+              "id": "italian_duke_157"
+            },
+            {
+              "type": "sentence",
+              "question": "Musti ja Mirri seisovat yhdessä.",
+              "answer": "Musti and Mirri are standing together.",
+              "words": [
+                "happy",
+                "child",
+                "Mirri",
+                "Musti",
+                "are",
+                "and",
+                "standing",
+                "together."
+              ],
+              "id": "italian_duke_158"
+            },
+            {
+              "type": "sentence",
+              "question": "Buannaichidh Alba an-dràsta 's a-rithist.",
+              "answer": "Scotland win now 'n again.",
+              "words": [
+                "n",
+                "now",
+                "again.",
+                "london",
+                "deserve",
+                "this",
+                "Scotland",
+                "win",
+                "'n"
+              ],
+              "id": "italian_duke_159"
+            }
+          ]
+        },
+        {
+          "id": "duke2l7",
+          "title": "Lesson 17",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "An leugh thu an leabhar ma leughas Iain e an toiseach?",
+              "answer": "Will you read the book if Iain reads it first?",
+              "words": [
+                "Will",
+                "Iain",
+                "the",
+                "if",
+                "it",
+                "him",
+                "book",
+                "read",
+                "reads",
+                "shorts",
+                "first?",
+                "a belt",
+                "you",
+                "doesn't"
+              ],
+              "id": "italian_duke_160"
+            },
+            {
+              "type": "sentence",
+              "question": "Cia mheud leabhar a leughas tu gach bliadhna?",
+              "answer": "How many books do you read each year?",
+              "words": [
+                "it",
+                "year?",
+                "read",
+                "each",
+                "How",
+                "who",
+                "books",
+                "many",
+                "three",
+                "do",
+                "you"
+              ],
+              "id": "italian_duke_161"
+            },
+            {
+              "type": "sentence",
+              "question": "Tha mi an dòchas nach caill sinn a-rithist an t-seachdain seo!",
+              "answer": "I hope that we don't lose again this week!",
+              "words": [
+                "we",
+                "hope",
+                "lily",
+                "lose",
+                "london",
+                "week!",
+                "again",
+                "that",
+                "twenty",
+                "this",
+                "they",
+                "I",
+                "don't"
+              ],
+              "id": "italian_duke_162"
+            },
+            {
+              "type": "sentence",
+              "question": "Leughaidh mise an leabhar mura leugh thusa e.",
+              "answer": "I will read the book if you won't read it.",
+              "words": [
+                "it.",
+                "there",
+                "read",
+                "book",
+                "won't",
+                "read",
+                "if",
+                "you",
+                "an apple",
+                "the",
+                "will",
+                "i need",
+                "I",
+                "she"
+              ],
+              "id": "italian_duke_163"
+            },
+            {
+              "type": "sentence",
+              "question": "Feumaidh 's gun gabh thu rudeigin, nach gabh?",
+              "answer": "You must have something, won't you?",
+              "words": [
+                "have",
+                "won't",
+                "get",
+                "You",
+                "must",
+                "scruffy",
+                "hundred",
+                "something,",
+                "you?"
+              ],
+              "id": "italian_duke_164"
+            },
+            {
+              "type": "sentence",
+              "question": "Saoilidh mi gun caill sinn a-rithist. Chan eil sinn math.",
+              "answer": "I think that we will lose again. We are not good.",
+              "words": [
+                "good.",
+                "think",
+                "thunder",
+                "bad",
+                "that",
+                "are",
+                "lose",
+                "we",
+                "not",
+                "We",
+                "again.",
+                "I",
+                "will",
+                "and"
+              ],
+              "id": "italian_duke_165"
+            },
+            {
+              "type": "sentence",
+              "question": "Ma cheannaicheas tu bàta, gheibh thu a dh'Uibhist!",
+              "answer": "If you buy a boat, you will get to Uist!",
+              "words": [
+                "something",
+                "to",
+                "eggs",
+                "you",
+                "a",
+                "get",
+                "boat,",
+                "If",
+                "you",
+                "Uist!",
+                "tidying",
+                "will",
+                "buy"
+              ],
+              "id": "italian_duke_166"
+            },
+            {
+              "type": "sentence",
+              "question": "Dè ghabhas Iain; pinnt no uisge-beatha?",
+              "answer": "What will Iain take; a pint or a whisky?",
+              "words": [
+                "pint",
+                "or",
+                "take",
+                "What",
+                "internet",
+                "the",
+                "will",
+                "Iain",
+                "a",
+                "a",
+                "if",
+                "whisky?",
+                "take;"
+              ],
+              "id": "italian_duke_167"
+            },
+            {
+              "type": "sentence",
+              "question": "An ceannaich thu deoch dhomh? Ceannaichidh!",
+              "answer": "Will you buy me a drink? Yes!",
+              "words": [
+                "a",
+                "friend",
+                "buy",
+                "Yes!",
+                "scone",
+                "not",
+                "Will",
+                "drink?",
+                "how",
+                "you",
+                "me"
+              ],
+              "id": "italian_duke_168"
+            },
+            {
+              "type": "translation",
+              "question": "against",
+              "answer": "an aghaidh",
+              "choices": [
+                "madainn an-diugh",
+                "mar",
+                "an aghaidh"
+              ],
+              "id": "italian_duke_169"
+            }
+          ]
+        },
+        {
+          "id": "duke2l8",
+          "title": "Lesson 18",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "France will be playing against Germany.",
+              "answer": "Bidh An Fhraing a' cluiche an aghaidh na Gearmailte.",
+              "words": [
+                "balgan-buachair",
+                "an",
+                "aghaidh",
+                "Gearmailte.",
+                "math",
+                "Fhraing",
+                "a",
+                "Bidh",
+                "a'",
+                "cluiche",
+                "An",
+                "còignear",
+                "na"
+              ],
+              "id": "italian_duke_170"
+            },
+            {
+              "type": "sentence",
+              "question": "Càit an robh na Spàinntich a' fuireach?",
+              "answer": "Where were the Spaniards living?",
+              "words": [
+                "were",
+                "living?",
+                "working",
+                "Where",
+                "scotland",
+                "Spaniards",
+                "the",
+                "spain",
+                "up"
+              ],
+              "id": "italian_duke_171"
+            },
+            {
+              "type": "sentence",
+              "question": "Gabhaidh mi leann làidir anns a' Bhruiseal.",
+              "answer": "I will have strong beer in Brussels.",
+              "words": [
+                "in",
+                "beer",
+                "I",
+                "tower",
+                "of",
+                "Brussels.",
+                "gaelic",
+                "have",
+                "speak",
+                "strong",
+                "will"
+              ],
+              "id": "italian_duke_172"
+            },
+            {
+              "type": "sentence",
+              "question": "Prìomh-bhaile beothail.",
+              "answer": "A lively capital city.",
+              "words": [
+                "capital",
+                "A",
+                "lively",
+                "the",
+                "will",
+                "city.",
+                "and"
+              ],
+              "id": "italian_duke_173"
+            },
+            {
+              "type": "sentence",
+              "question": "Chaidh Seòras ainmeil do Chatalòinia.",
+              "answer": "Famous George went to Catalonia.",
+              "words": [
+                "well-behaved",
+                "Catalonia.",
+                "went",
+                "visiting",
+                "George",
+                "to",
+                "week",
+                "Famous"
+              ],
+              "id": "italian_duke_174"
+            },
+            {
+              "type": "sentence",
+              "question": "Chan eil Basgais càirdeach do Ghàidhlig.",
+              "answer": "Basque is not related to Gaelic.",
+              "words": [
+                "is",
+                "Basque",
+                "Gaelic.",
+                "to",
+                "the",
+                "speak",
+                "not",
+                "related",
+                "two",
+                "tomorrow"
+              ],
+              "id": "italian_duke_175"
+            },
+            {
+              "type": "sentence",
+              "question": "Càit am bi na Gearmailtich a' cadal?",
+              "answer": "Where will the Germans be sleeping?",
+              "words": [
+                "will",
+                "this",
+                "Where",
+                "were",
+                "be",
+                "sleeping?",
+                "the",
+                "up",
+                "Germans",
+                "fast"
+              ],
+              "id": "italian_duke_176"
+            },
+            {
+              "type": "sentence",
+              "question": "'S e Eadailteach a th' innte.",
+              "answer": "She is an Italian.",
+              "words": [
+                "Italian.",
+                "living",
+                "a glass",
+                "is",
+                "She",
+                "hungary",
+                "red",
+                "an"
+              ],
+              "id": "italian_duke_177"
+            },
+            {
+              "type": "sentence",
+              "question": "Thèid sinn dhan t-Seic.",
+              "answer": "We will go to Czechia.",
+              "words": [
+                "go",
+                "poland",
+                "to",
+                "Czechia.",
+                "We",
+                "country",
+                "will",
+                "didn't"
+              ],
+              "id": "italian_duke_178"
+            },
+            {
+              "type": "translation",
+              "question": "a backpack",
+              "answer": "poca-droma",
+              "choices": [
+                "a' sgioblachadh",
+                "similear",
+                "poca-droma"
+              ],
+              "id": "italian_duke_179"
+            }
+          ]
+        },
+        {
+          "id": "duke2l9",
+          "title": "Lesson 19",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Burnum akıyor.",
+              "answer": "I have a runny nose.",
+              "words": [
+                "broken",
+                "having",
+                "decreased",
+                "have",
+                "a",
+                "nose.",
+                "runny",
+                "I"
+              ],
+              "id": "italian_duke_180"
+            },
+            {
+              "type": "sentence",
+              "question": "Sırt çantam",
+              "answer": "My backpack",
+              "words": [
+                "children",
+                "an",
+                "when",
+                "My",
+                "backpack",
+                "problem"
+              ],
+              "id": "italian_duke_181"
+            },
+            {
+              "type": "sentence",
+              "question": "Başın ağrıyor mu?",
+              "answer": "Does your head hurt?",
+              "words": [
+                "Does",
+                "for",
+                "your",
+                "hurt?",
+                "eyes",
+                "my",
+                "where",
+                "head"
+              ],
+              "id": "italian_duke_182"
+            },
+            {
+              "type": "sentence",
+              "question": "Canım acıyor!",
+              "answer": "It hurts!",
+              "words": [
+                "It",
+                "and",
+                "this",
+                "let's",
+                "hurts!",
+                "blood"
+              ],
+              "id": "italian_duke_183"
+            },
+            {
+              "type": "sentence",
+              "question": "Kalbim kırıldı.",
+              "answer": "My heart is broken.",
+              "words": [
+                "My",
+                "heart",
+                "little",
+                "broken.",
+                "all",
+                "throat",
+                "is",
+                "daughter"
+              ],
+              "id": "italian_duke_184"
+            },
+            {
+              "type": "sentence",
+              "question": "Kedinin dişleri",
+              "answer": "The cat's teeth",
+              "words": [
+                "and",
+                "cat's",
+                "are",
+                "The",
+                "let's",
+                "necessary",
+                "teeth"
+              ],
+              "id": "italian_duke_185"
+            },
+            {
+              "type": "sentence",
+              "question": "Aşktan kalbim ağrıyor.",
+              "answer": "My heart hurts because of love.",
+              "words": [
+                "the",
+                "am",
+                "of",
+                "hurts",
+                "because",
+                "My",
+                "heart",
+                "two",
+                "all",
+                "love."
+              ],
+              "id": "italian_duke_186"
+            },
+            {
+              "type": "sentence",
+              "question": "Kaç kilo?",
+              "answer": "How many kilos?",
+              "words": [
+                "there",
+                "kilos?",
+                "ear",
+                "lot",
+                "How",
+                "many",
+                "treatments"
+              ],
+              "id": "italian_duke_187"
+            },
+            {
+              "type": "sentence",
+              "question": "Ağzım açık.",
+              "answer": "My mouth is open.",
+              "words": [
+                "yesterday",
+                "is",
+                "skin",
+                "open.",
+                "My",
+                "neck",
+                "mouth",
+                "start"
+              ],
+              "id": "italian_duke_188"
+            },
+            {
+              "type": "translation",
+              "question": "my mouth",
+              "answer": "ağzım",
+              "choices": [
+                "ağzım",
+                "sistem",
+                "kanama"
+              ],
+              "id": "italian_duke_189"
+            }
+          ]
+        },
+        {
+          "id": "duke2l10",
+          "title": "Lesson 20",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Kanama ne zaman başladı?",
+              "answer": "When did the bleeding start?",
+              "words": [
+                "did",
+                "start?",
+                "bleeding",
+                "the",
+                "floor",
+                "give",
+                "When",
+                "hospital",
+                "hurts"
+              ],
+              "id": "italian_duke_190"
+            },
+            {
+              "type": "translation",
+              "question": "bleeding",
+              "answer": "kanama",
+              "choices": [
+                "göz",
+                "kanama",
+                "sonuç"
+              ],
+              "id": "italian_duke_191"
+            },
+            {
+              "type": "sentence",
+              "question": "Meja saya dipenuhi makanan.",
+              "answer": "My desk is filled with food.",
+              "words": [
+                "is",
+                "filled",
+                "by",
+                "food.",
+                "to",
+                "My",
+                "desk",
+                "chair",
+                "with"
+              ],
+              "id": "italian_duke_192"
+            },
+            {
+              "type": "sentence",
+              "question": "Buku ini diawali dengan tiga pertanyaan.",
+              "answer": "This book is opened with three questions.",
+              "words": [
+                "andi",
+                "questions.",
+                "is",
+                "This",
+                "like",
+                "book",
+                "three",
+                "who",
+                "with",
+                "opened"
+              ],
+              "id": "italian_duke_193"
+            },
+            {
+              "type": "sentence",
+              "question": "Langit malam ini dipenuhi bintang.",
+              "answer": "The sky tonight is filled with stars.",
+              "words": [
+                "sky",
+                "stars.",
+                "with",
+                "already",
+                "The",
+                "is",
+                "indonesian",
+                "filled",
+                "healthy",
+                "tonight"
+              ],
+              "id": "italian_duke_194"
+            },
+            {
+              "type": "sentence",
+              "question": "Siswa-siswa kita harus didampingi oleh guru yang pintar.",
+              "answer": "Our students must be accompanied by a smart teacher.",
+              "words": [
+                "discussion",
+                "teacher.",
+                "smart",
+                "by",
+                "Our",
+                "be",
+                "must",
+                "students",
+                "a",
+                "meeting",
+                "accompanied",
+                "them"
+              ],
+              "id": "italian_duke_195"
+            },
+            {
+              "type": "sentence",
+              "question": "Mereka tidak ingin ditemui.",
+              "answer": "They do not want to be visited.",
+              "words": [
+                "my",
+                "known",
+                "to",
+                "be",
+                "not",
+                "They",
+                "surely",
+                "and",
+                "want",
+                "do",
+                "visited."
+              ],
+              "id": "italian_duke_196"
+            },
+            {
+              "type": "sentence",
+              "question": "Di mana jerapah bisa dijumpai?",
+              "answer": "Where can giraffes be found?",
+              "words": [
+                "approved",
+                "can",
+                "be",
+                "Where",
+                "found?",
+                "achieved",
+                "book",
+                "giraffes"
+              ],
+              "id": "italian_duke_197"
+            },
+            {
+              "type": "sentence",
+              "question": "Kapan kamu bisa dihubungi?",
+              "answer": "When can you be contacted?",
+              "words": [
+                "be",
+                "jacket",
+                "my",
+                "can",
+                "mother",
+                "When",
+                "child",
+                "you",
+                "contacted?"
+              ],
+              "id": "italian_duke_198"
+            },
+            {
+              "type": "sentence",
+              "question": "Mereka dijumpai oleh ibumu di sekolah.",
+              "answer": "They are met by your mother at school.",
+              "words": [
+                "school.",
+                "mother",
+                "budget",
+                "met",
+                "are",
+                "at",
+                "him",
+                "your",
+                "They",
+                "found",
+                "without",
+                "by"
+              ],
+              "id": "italian_duke_199"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duke3",
+      "title": "Practice 3",
+      "lessons": [
+        {
+          "id": "duke3l1",
+          "title": "Lesson 21",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Kursi ini sudah ditandai.",
+              "answer": "This chair is already marked.",
+              "words": [
+                "are",
+                "marked.",
+                "what",
+                "already",
+                "is",
+                "my",
+                "This",
+                "chair"
+              ],
+              "id": "italian_duke_200"
+            },
+            {
+              "type": "sentence",
+              "question": "Siapa yang dilayani oleh Dimas?",
+              "answer": "Who is being served by Dimas?",
+              "words": [
+                "served",
+                "nice",
+                "is",
+                "friends",
+                "Dimas?",
+                "by",
+                "his",
+                "being",
+                "Who"
+              ],
+              "id": "italian_duke_201"
+            },
+            {
+              "type": "sentence",
+              "question": "Mereka dilayani seperti raja.",
+              "answer": "They are served like kings.",
+              "words": [
+                "be",
+                "not",
+                "our",
+                "They",
+                "are",
+                "served",
+                "kings.",
+                "what",
+                "like"
+              ],
+              "id": "italian_duke_202"
+            },
+            {
+              "type": "sentence",
+              "question": "Tugas ini akan ditangani oleh Tini.",
+              "answer": "This task will be handled by Tini.",
+              "words": [
+                "doctor",
+                "experienced",
+                "will",
+                "task",
+                "handled",
+                "mother",
+                "your",
+                "This",
+                "Tini.",
+                "be",
+                "by"
+              ],
+              "id": "italian_duke_203"
+            },
+            {
+              "type": "sentence",
+              "question": "Horší by ta situace být nemohla.",
+              "answer": "The situation could not be worse.",
+              "words": [
+                "The",
+                "be",
+                "could",
+                "result",
+                "situation",
+                "bed",
+                "worse.",
+                "shirt",
+                "not"
+              ],
+              "id": "italian_duke_204"
+            },
+            {
+              "type": "sentence",
+              "question": "My věříme v život.",
+              "answer": "We believe in life.",
+              "words": [
+                "in",
+                "happily",
+                "We",
+                "team",
+                "enough",
+                "believe",
+                "was",
+                "life."
+              ],
+              "id": "italian_duke_205"
+            },
+            {
+              "type": "sentence",
+              "question": "Výsledek mohl být i horší.",
+              "answer": "The result could have been even worse.",
+              "words": [
+                "phenomena",
+                "The",
+                "have",
+                "worse.",
+                "trying",
+                "result",
+                "nonsense",
+                "been",
+                "even",
+                "could"
+              ],
+              "id": "italian_duke_206"
+            },
+            {
+              "type": "sentence",
+              "question": "Co bys v mé situaci dělala ty?",
+              "answer": "What would you do in my situation?",
+              "words": [
+                "do",
+                "situation?",
+                "no",
+                "relationship",
+                "my",
+                "in",
+                "would",
+                "What",
+                "you",
+                "result"
+              ],
+              "id": "italian_duke_207"
+            },
+            {
+              "type": "sentence",
+              "question": "Byl to úplně jiný případ.",
+              "answer": "It was a completely different case.",
+              "words": [
+                "a",
+                "probably",
+                "completely",
+                "case.",
+                "different",
+                "It",
+                "everywhere",
+                "almost",
+                "was"
+              ],
+              "id": "italian_duke_208"
+            },
+            {
+              "type": "sentence",
+              "question": "Co ti říká šestý smysl?",
+              "answer": "What is your sixth sense telling you?",
+              "words": [
+                "sixth",
+                "to pay",
+                "the",
+                "you?",
+                "What",
+                "telling",
+                "your",
+                "sense",
+                "is",
+                "two"
+              ],
+              "id": "italian_duke_209"
+            }
+          ]
+        },
+        {
+          "id": "duke3l2",
+          "title": "Lesson 22",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Ztratil všechnu naději.",
+              "answer": "He lost all hope.",
+              "words": [
+                "gives",
+                "false",
+                "many",
+                "lost",
+                "no",
+                "He",
+                "all",
+                "hope."
+              ],
+              "id": "italian_duke_210"
+            },
+            {
+              "type": "sentence",
+              "question": "Snažila bych se svou situaci změnit.",
+              "answer": "I would be trying to change my situation.",
+              "words": [
+                "trying",
+                "I",
+                "my",
+                "change",
+                "expecting",
+                "you",
+                "your",
+                "be",
+                "situation.",
+                "would",
+                "to",
+                "enough"
+              ],
+              "id": "italian_duke_211"
+            },
+            {
+              "type": "sentence",
+              "question": "Nechtěl-li být živý on, jakou naději máme my?",
+              "answer": "If he did not want to be alive, what hope do we have?",
+              "words": [
+                "want",
+                "what",
+                "be",
+                "do",
+                "have?",
+                "did",
+                "going",
+                "we",
+                "maybe",
+                "to",
+                "not",
+                "If",
+                "when",
+                "help",
+                "alive,",
+                "he",
+                "hope"
+              ],
+              "id": "italian_duke_212"
+            },
+            {
+              "type": "sentence",
+              "question": "Nemá smysl poslouchat jeho nesmysly.",
+              "answer": "It makes no sense to listen to his nonsense.",
+              "words": [
+                "sense",
+                "no",
+                "those",
+                "to",
+                "to",
+                "his",
+                "toward",
+                "between",
+                "should",
+                "listen",
+                "It",
+                "nonsense.",
+                "makes"
+              ],
+              "id": "italian_duke_213"
+            },
+            {
+              "type": "sentence",
+              "question": "Nechci tě mít ve vzpomínkách.",
+              "answer": "I don't want to have you in my memories.",
+              "words": [
+                "opinion",
+                "my",
+                "memories.",
+                "more",
+                "did",
+                "you",
+                "don't",
+                "to",
+                "in",
+                "want",
+                "I",
+                "have"
+              ],
+              "id": "italian_duke_214"
+            },
+            {
+              "type": "sentence",
+              "question": "Tha maise-ghnùise oirre.",
+              "answer": "She has makeup on.",
+              "words": [
+                "left",
+                "his",
+                "She",
+                "we",
+                "on.",
+                "has",
+                "makeup"
+              ],
+              "id": "italian_duke_215"
+            },
+            {
+              "type": "sentence",
+              "question": "An drathais bhuidhe.",
+              "answer": "The yellow underpants.",
+              "words": [
+                "underpants.",
+                "The",
+                "eating",
+                "yellow",
+                "pink",
+                "this",
+                "i do not like"
+              ],
+              "id": "italian_duke_216"
+            },
+            {
+              "type": "sentence",
+              "question": "A bhriogais eile.",
+              "answer": "His other trousers.",
+              "words": [
+                "do",
+                "other",
+                "new",
+                "don't",
+                "His",
+                "shoes",
+                "trousers."
+              ],
+              "id": "italian_duke_217"
+            },
+            {
+              "type": "sentence",
+              "question": "Tha thu cho fliuch! Cuir dhìot do chòta.",
+              "answer": "You are so wet. Take off your coat.",
+              "words": [
+                "are",
+                "off",
+                "so",
+                "wet.",
+                "Take",
+                "charles",
+                "hall",
+                "You",
+                "your",
+                "coat.",
+                "salt"
+              ],
+              "id": "italian_duke_218"
+            },
+            {
+              "type": "sentence",
+              "question": "I prefer fashionable clothes to scruffy clothes.",
+              "answer": "Is fheàrr leam aodach fasanta na aodach robach.",
+              "words": [
+                "fasanta",
+                "eileanan",
+                "leam",
+                "aodach",
+                "na",
+                "orm",
+                "fheàrr",
+                "donn",
+                "aodach",
+                "Is",
+                "còta",
+                "robach."
+              ],
+              "id": "italian_duke_219"
+            }
+          ]
+        },
+        {
+          "id": "duke3l3",
+          "title": "Lesson 23",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "The yellow shirt is longer.",
+              "answer": "Tha an lèine bhuidhe nas fhaide.",
+              "words": [
+                "an",
+                "nas",
+                "fhaide.",
+                "Tha",
+                "làmh",
+                "bhuidhe",
+                "lèine",
+                "fàileadh",
+                "sìleas"
+              ],
+              "id": "italian_duke_220"
+            },
+            {
+              "type": "sentence",
+              "question": "An robh seòrsa eile aca?",
+              "answer": "Did they have another type?",
+              "words": [
+                "have",
+                "another",
+                "a baby",
+                "Did",
+                "tomorrow",
+                "they",
+                "in",
+                "type?",
+                "and"
+              ],
+              "id": "italian_duke_221"
+            },
+            {
+              "type": "sentence",
+              "question": "Is there another type?",
+              "answer": "A bheil seòrsa eile ann?",
+              "words": [
+                "bàn",
+                "eile",
+                "A",
+                "bheil",
+                "a' dannsa",
+                "seòrsa",
+                "ann?",
+                "faiceallach",
+                "chloc"
+              ],
+              "id": "italian_duke_222"
+            },
+            {
+              "type": "sentence",
+              "question": "Stocainnean robach.",
+              "answer": "Scruffy socks.",
+              "words": [
+                "are",
+                "a",
+                "ice",
+                "Scruffy",
+                "type",
+                "socks."
+              ],
+              "id": "italian_duke_223"
+            },
+            {
+              "type": "sentence",
+              "question": "Do you have a longer one?",
+              "answer": "A bheil tè nas fhaide agaibh?",
+              "words": [
+                "dathan",
+                "agaibh?",
+                "nas",
+                "A",
+                "fhaide",
+                "dh'ith",
+                "a' gearan",
+                "tè",
+                "bheil"
+              ],
+              "id": "italian_duke_224"
+            },
+            {
+              "type": "sentence",
+              "question": "Tha deise òr orm.",
+              "answer": "I have a golden suit on.",
+              "words": [
+                "purple",
+                "have",
+                "golden",
+                "I",
+                "cap",
+                "a",
+                "your",
+                "on.",
+                "shorts",
+                "suit"
+              ],
+              "id": "italian_duke_225"
+            },
+            {
+              "type": "sentence",
+              "question": "romuluS HIq vItlhutlhpu' 'ach jIchechbe'.",
+              "answer": "I have drunk Romulan ale but I am not drunk.",
+              "words": [
+                "bottle",
+                "have",
+                "a vulcan",
+                "Romulan",
+                "drunk.",
+                "that",
+                "not",
+                "drunk",
+                "but",
+                "I",
+                "ale",
+                "I",
+                "am"
+              ],
+              "id": "italian_duke_226"
+            },
+            {
+              "type": "sentence",
+              "question": "Soj vISop. bIQ vItlhutlh. 'ach chatlh vI'ep.",
+              "answer": "I eat food. I drink water. But I consume soup.",
+              "words": [
+                "to drink",
+                "chocolate",
+                "expensive",
+                "eat",
+                "water.",
+                "drink",
+                "food.",
+                "But",
+                "I",
+                "I",
+                "consume",
+                "soup.",
+                "I"
+              ],
+              "id": "italian_duke_227"
+            },
+            {
+              "type": "sentence",
+              "question": "wej peb'otmey tIyob! DeHbe'!",
+              "answer": "Don't harvest the pebots yet! They are not ripe!",
+              "words": [
+                "yet!",
+                "They",
+                "this",
+                "the",
+                "Don't",
+                "that",
+                "not",
+                "harvest",
+                "contains",
+                "pebots",
+                "am",
+                "are",
+                "ripe!"
+              ],
+              "id": "italian_duke_228"
+            },
+            {
+              "type": "sentence",
+              "question": "wagh romuluS HIq 'ach 'eyqu' 'oH.",
+              "answer": "Romulan ale is expensive but it is very tasty.",
+              "words": [
+                "don't",
+                "and",
+                "expensive",
+                "Romulan",
+                "be tired",
+                "ale",
+                "but",
+                "tasty.",
+                "is",
+                "one",
+                "is",
+                "it",
+                "very"
+              ],
+              "id": "italian_duke_229"
+            }
+          ]
+        },
+        {
+          "id": "duke3l4",
+          "title": "Lesson 24",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Humans can't drink Klingon tea. It's too toxic.",
+              "answer": "tlhIngan Dargh lutlhutlhlaHbe' Humanpu'. tlhoy SuQ.",
+              "words": [
+                "ghaj",
+                "qong",
+                "SuQ.",
+                "lutlhutlhlaHbe'",
+                "Humanpu'.",
+                "Dargh",
+                "ram",
+                "tlhIngan",
+                "tlhoy"
+              ],
+              "id": "italian_duke_230"
+            },
+            {
+              "type": "sentence",
+              "question": "This tea is too hot!",
+              "answer": "tlhoy tuj Darghvam!",
+              "words": [
+                "Darghvam!",
+                "tuj",
+                "tlhutlh",
+                "tlhoy",
+                "pup",
+                "mang"
+              ],
+              "id": "italian_duke_231"
+            },
+            {
+              "type": "sentence",
+              "question": "This tea is toxic but it's delicious!",
+              "answer": "SuQ Darghvam 'ach 'ey!",
+              "words": [
+                "'ey!",
+                "'ej",
+                "mey",
+                "'egh",
+                "'ach",
+                "SuQ",
+                "daj",
+                "Darghvam"
+              ],
+              "id": "italian_duke_232"
+            },
+            {
+              "type": "sentence",
+              "question": "wornagh lungaS balmeyvetlh.",
+              "answer": "Those bottles contain warnog.",
+              "words": [
+                "bottles",
+                "warnog.",
+                "water",
+                "captain",
+                "Those",
+                "contain",
+                "glass"
+              ],
+              "id": "italian_duke_233"
+            },
+            {
+              "type": "sentence",
+              "question": "This fruit is toxic.",
+              "answer": "SuQ naHvam.",
+              "words": [
+                "'a'",
+                "pay'",
+                "naHvam.",
+                "hislah",
+                "vetlh",
+                "SuQ"
+              ],
+              "id": "italian_duke_234"
+            },
+            {
+              "type": "sentence",
+              "question": "SuQ Darghvam 'ach 'ey!",
+              "answer": "This tea is toxic but it's delicious!",
+              "words": [
+                "be",
+                "one",
+                "it's",
+                "my",
+                "is",
+                "delicious!",
+                "toxic",
+                "but",
+                "tea",
+                "cold",
+                "This"
+              ],
+              "id": "italian_duke_235"
+            },
+            {
+              "type": "sentence",
+              "question": "Do fifteen v-ups.",
+              "answer": "E pelu kīkala he ʻumikūmālima manawa.",
+              "words": [
+                "o",
+                "ʻumikūmālima",
+                "ʻō",
+                "manawa.",
+                "E",
+                "pelu",
+                "he",
+                "puʻukani",
+                "kīkala"
+              ],
+              "id": "italian_duke_236"
+            },
+            {
+              "type": "sentence",
+              "question": "E hāpai hao kākou ma hope o ka hana.",
+              "answer": "Let's lift weights after work.",
+              "words": [
+                "weights",
+                "floor",
+                "she",
+                "Let's",
+                "jumping jack",
+                "son",
+                "lift",
+                "work.",
+                "after"
+              ],
+              "id": "italian_duke_237"
+            },
+            {
+              "type": "sentence",
+              "question": "She jogged far.",
+              "answer": "Ua holo mālie ʻo ia a mamao.",
+              "words": [
+                "manakō",
+                "holo",
+                "mamao.",
+                "ia",
+                "a",
+                "ʻehiku",
+                "mālie",
+                "Ua",
+                "he",
+                "au",
+                "ʻo"
+              ],
+              "id": "italian_duke_238"
+            },
+            {
+              "type": "sentence",
+              "question": "Lele kaula nā keiki.",
+              "answer": "Kids jump rope.",
+              "words": [
+                "the",
+                "jump",
+                "far",
+                "Kids",
+                "my",
+                "rope."
+              ],
+              "id": "italian_duke_239"
+            }
+          ]
+        },
+        {
+          "id": "duke3l5",
+          "title": "Lesson 25",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Let's lift weights after work.",
+              "answer": "E hāpai hao kākou ma hope o ka hana.",
+              "words": [
+                "hope",
+                "leo",
+                "kākou",
+                "ka",
+                "pākaukau",
+                "ma",
+                "E",
+                "o",
+                "ʻauhau",
+                "hao",
+                "hāpai",
+                "hana."
+              ],
+              "id": "italian_duke_240"
+            },
+            {
+              "type": "sentence",
+              "question": "Lele kaula au ma mua o ka holo māmā.",
+              "answer": "I jump rope before I do sprints.",
+              "words": [
+                "do",
+                "before",
+                "I",
+                "exercise",
+                "the",
+                "I",
+                "ride bicycle",
+                "sprints.",
+                "jump",
+                "rope"
+              ],
+              "id": "italian_duke_241"
+            },
+            {
+              "type": "sentence",
+              "question": "Did you stretch your legs?",
+              "answer": "Ua hoʻomālō anei ʻoe i kou wāwae?",
+              "words": [
+                "kou",
+                "anei",
+                "Ua",
+                "wai",
+                "i",
+                "ʻoe",
+                "hoʻomālō",
+                "pono",
+                "wāwae?",
+                "keiki"
+              ],
+              "id": "italian_duke_242"
+            },
+            {
+              "type": "sentence",
+              "question": "Lele kaula ʻo ia ma hope o ka hāpai hao.",
+              "answer": "She jump-ropes after lifting weights.",
+              "words": [
+                "lifting",
+                "She",
+                "jump-ropes",
+                "ropes",
+                "weights.",
+                "back",
+                "jump",
+                "daughter",
+                "after"
+              ],
+              "id": "italian_duke_243"
+            },
+            {
+              "type": "sentence",
+              "question": "Dove vendono i formaggi tipici?",
+              "answer": "Where do they sell typical cheeses?",
+              "words": [
+                "typical",
+                "cheeses?",
+                "sell",
+                "they",
+                "why",
+                "do",
+                "Where",
+                "products",
+                "meat"
+              ],
+              "id": "italian_duke_244"
+            },
+            {
+              "type": "sentence",
+              "question": "Mi piace questo, ma è sporco.",
+              "answer": "I like this, but it's dirty.",
+              "words": [
+                "like",
+                "but",
+                "dirty.",
+                "I",
+                "buy",
+                "am",
+                "it's",
+                "prices",
+                "this,"
+              ],
+              "id": "italian_duke_245"
+            },
+            {
+              "type": "sentence",
+              "question": "Voglio un pupazzo per mia sorella, e tu?",
+              "answer": "I want a stuffed toy for my sister, and you?",
+              "words": [
+                "want",
+                "a",
+                "many",
+                "stuffed",
+                "for",
+                "these",
+                "I",
+                "you?",
+                "sister,",
+                "forty",
+                "toy",
+                "my",
+                "and",
+                "thank you"
+              ],
+              "id": "italian_duke_246"
+            },
+            {
+              "type": "sentence",
+              "question": "Preferisco questo perché è rotondo.",
+              "answer": "I prefer this because it is round.",
+              "words": [
+                "because",
+                "is",
+                "it",
+                "or",
+                "prefer",
+                "nine",
+                "would",
+                "round.",
+                "this",
+                "I"
+              ],
+              "id": "italian_duke_247"
+            },
+            {
+              "type": "sentence",
+              "question": "lei spende, loro spendono",
+              "answer": "she spends, they spend",
+              "words": [
+                "spends,",
+                "she",
+                "where",
+                "that",
+                "they",
+                "soccer",
+                "spend"
+              ],
+              "id": "italian_duke_248"
+            },
+            {
+              "type": "sentence",
+              "question": "Questo è troppo caro.",
+              "answer": "This is too expensive.",
+              "words": [
+                "cute",
+                "store",
+                "is",
+                "This",
+                "too",
+                "expensive.",
+                "souvenir"
+              ],
+              "id": "italian_duke_249"
+            }
+          ]
+        },
+        {
+          "id": "duke3l6",
+          "title": "Lesson 26",
+          "exercises": [
+            {
+              "type": "translation",
+              "question": "Questo è economico.",
+              "answer": "questo",
+              "choices": [
+                "My desk is filled with food.",
+                "questo",
+                "Ha già un portachiavi?",
+                "My son has a dog."
+              ],
+              "id": "italian_duke_250"
+            },
+            {
+              "type": "sentence",
+              "question": "The candle costs only one euro.",
+              "answer": "La candela costa solo un euro.",
+              "words": [
+                "un",
+                "La",
+                "candela",
+                "costa",
+                "ecco",
+                "euro.",
+                "partire",
+                "l'",
+                "solo",
+                "blu"
+              ],
+              "id": "italian_duke_251"
+            },
+            {
+              "type": "sentence",
+              "question": "We don't need another candle.",
+              "answer": "Non abbiamo bisogno di un'altra candela.",
+              "words": [
+                "di",
+                "saranno",
+                "candela.",
+                "bisogno",
+                "Non",
+                "due",
+                "un'altra",
+                "grazie",
+                "abbiamo",
+                "colleziona"
+              ],
+              "id": "italian_duke_252"
+            },
+            {
+              "type": "sentence",
+              "question": "I want a red candle.",
+              "answer": "Voglio una candela rossa.",
+              "words": [
+                "candela",
+                "sono",
+                "rossa.",
+                "ci sono",
+                "euro",
+                "una",
+                "Voglio",
+                "tovaglie"
+              ],
+              "id": "italian_duke_253"
+            },
+            {
+              "type": "sentence",
+              "question": "un uccello piccolo",
+              "answer": "a small bird",
+              "words": [
+                "only",
+                "small",
+                "a",
+                "keychain",
+                "thirty",
+                "bird"
+              ],
+              "id": "italian_duke_254"
+            },
+            {
+              "type": "sentence",
+              "question": "l'uccello, gli uccelli",
+              "answer": "the bird, the birds",
+              "words": [
+                "we",
+                "the",
+                "and",
+                "birds",
+                "the",
+                "will",
+                "one",
+                "bird,"
+              ],
+              "id": "italian_duke_255"
+            },
+            {
+              "type": "sentence",
+              "question": "un uccello blu",
+              "answer": "a blue bird",
+              "words": [
+                "blue",
+                "a",
+                "need",
+                "candle",
+                "cute",
+                "bird"
+              ],
+              "id": "italian_duke_256"
+            },
+            {
+              "type": "sentence",
+              "question": "Le candele sono molto carine!",
+              "answer": "The candles are very pretty!",
+              "words": [
+                "The",
+                "interesting",
+                "pretty!",
+                "very",
+                "clothes",
+                "are",
+                "also",
+                "candles"
+              ],
+              "id": "italian_duke_257"
+            },
+            {
+              "type": "sentence",
+              "question": "Quello costa due euro e venti centesimi!",
+              "answer": "That costs two euros and twenty cents!",
+              "words": [
+                "two",
+                "costs",
+                "green",
+                "cents!",
+                "and",
+                "need",
+                "twenty",
+                "euros",
+                "fifty",
+                "That",
+                "bird"
+              ],
+              "id": "italian_duke_258"
+            },
+            {
+              "type": "sentence",
+              "question": "Quelle costano nove euro!",
+              "answer": "Those cost nine euros!",
+              "words": [
+                "Those",
+                "cost",
+                "ten",
+                "in cash",
+                "nine",
+                "would",
+                "euros!",
+                "very"
+              ],
+              "id": "italian_duke_259"
+            }
+          ]
+        },
+        {
+          "id": "duke3l7",
+          "title": "Lesson 27",
+          "exercises": [
+            {
+              "type": "translation",
+              "question": "forty",
+              "answer": "quaranta",
+              "choices": [
+                "quaranta",
+                "portachiavi",
+                "provare"
+              ],
+              "id": "italian_duke_260"
+            },
+            {
+              "type": "sentence",
+              "question": "Ho quaranta euro.",
+              "answer": "I have forty euros.",
+              "words": [
+                "I",
+                "these",
+                "have",
+                "because",
+                "forty",
+                "nine",
+                "twenty",
+                "euros."
+              ],
+              "id": "italian_duke_261"
+            },
+            {
+              "type": "sentence",
+              "question": "La calamita rotonda è carina.",
+              "answer": "The round magnet is cute.",
+              "words": [
+                "cute.",
+                "round",
+                "souvenirs",
+                "they",
+                "interesting",
+                "is",
+                "magnet",
+                "euros",
+                "The"
+              ],
+              "id": "italian_duke_262"
+            },
+            {
+              "type": "sentence",
+              "question": "un piatto rotondo",
+              "answer": "a round plate",
+              "words": [
+                "interesting",
+                "round",
+                "perfect",
+                "because",
+                "a",
+                "plate"
+              ],
+              "id": "italian_duke_263"
+            },
+            {
+              "type": "translation",
+              "question": "candle",
+              "answer": "candela",
+              "choices": [
+                "volo",
+                "poesia",
+                "candela"
+              ],
+              "id": "italian_duke_264"
+            },
+            {
+              "type": "translation",
+              "question": "bird",
+              "answer": "uccello",
+              "choices": [
+                "da sola",
+                "socievole",
+                "uccello"
+              ],
+              "id": "italian_duke_265"
+            },
+            {
+              "type": "sentence",
+              "question": "Buy something typical, not that one!",
+              "answer": "Compra qualcosa di tipico, non quello!",
+              "words": [
+                "sarò",
+                "una",
+                "quello!",
+                "Compra",
+                "qualcosa",
+                "non",
+                "di",
+                "qui",
+                "tipico,",
+                "portare"
+              ],
+              "id": "italian_duke_266"
+            },
+            {
+              "type": "sentence",
+              "question": "Buy something typical instead.",
+              "answer": "Compra qualcosa di tipico invece.",
+              "words": [
+                "all'",
+                "io",
+                "invece.",
+                "cerimonia",
+                "Compra",
+                "fragole",
+                "tipico",
+                "qualcosa",
+                "di"
+              ],
+              "id": "italian_duke_267"
+            },
+            {
+              "type": "sentence",
+              "question": "Those are better.",
+              "answer": "Quelli sono migliori.",
+              "words": [
+                "musica",
+                "la",
+                "migliori.",
+                "sono",
+                "fratello",
+                "Quelli",
+                "diciassette"
+              ],
+              "id": "italian_duke_268"
+            },
+            {
+              "type": "sentence",
+              "question": "Vuoi quelli o questi?",
+              "answer": "Do you want those or these?",
+              "words": [
+                "instead",
+                "want",
+                "typical",
+                "Do",
+                "those",
+                "or",
+                "you",
+                "computer",
+                "these?",
+                "another"
+              ],
+              "id": "italian_duke_269"
+            }
+          ]
+        },
+        {
+          "id": "duke3l8",
+          "title": "Lesson 28",
+          "exercises": [
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "parent",
+                  "genitore"
+                ],
+                [
+                  "cutlery",
+                  "posata"
+                ],
+                [
+                  "light",
+                  "luce"
+                ],
+                [
+                  "typical",
+                  "tipico"
+                ],
+                [
+                  "to spend",
+                  "spendere"
+                ]
+              ],
+              "id": "italian_duke_270"
+            },
+            {
+              "type": "sentence",
+              "question": "Quelle sono peggiori.",
+              "answer": "Those are worse.",
+              "words": [
+                "are",
+                "sixteen",
+                "worse.",
+                "forty",
+                "spend",
+                "Those"
+              ],
+              "id": "italian_duke_271"
+            },
+            {
+              "type": "sentence",
+              "question": "una bambola tipica",
+              "answer": "a typical doll",
+              "words": [
+                "a",
+                "useful",
+                "doll",
+                "typical",
+                "three",
+                "cute",
+                "blue"
+              ],
+              "id": "italian_duke_272"
+            },
+            {
+              "type": "sentence",
+              "question": "Tu preferisci queste o quelle?",
+              "answer": "Do you prefer these or those?",
+              "words": [
+                "to",
+                "these",
+                "horrible",
+                "will",
+                "Do",
+                "prefer",
+                "those?",
+                "or",
+                "you"
+              ],
+              "id": "italian_duke_273"
+            },
+            {
+              "type": "translation",
+              "question": "to spend",
+              "answer": "spendere",
+              "choices": [
+                "accendino",
+                "spendere",
+                "diciannove"
+              ],
+              "id": "italian_duke_274"
+            },
+            {
+              "type": "sentence",
+              "question": "Io preferisco quelle.",
+              "answer": "I prefer those.",
+              "words": [
+                "buy",
+                "I",
+                "euros",
+                "prefer",
+                "milan",
+                "those.",
+                "for"
+              ],
+              "id": "italian_duke_275"
+            },
+            {
+              "type": "sentence",
+              "question": "Posso spendere tre euro.",
+              "answer": "I can spend three euros.",
+              "words": [
+                "spend",
+                "products",
+                "something",
+                "can",
+                "euros.",
+                "I",
+                "i also",
+                "three"
+              ],
+              "id": "italian_duke_276"
+            },
+            {
+              "type": "sentence",
+              "question": "Quelli sono troppo cari.",
+              "answer": "Those are too expensive.",
+              "words": [
+                "expensive.",
+                "Those",
+                "too",
+                "that",
+                "ok",
+                "buy",
+                "are"
+              ],
+              "id": "italian_duke_277"
+            },
+            {
+              "type": "translation",
+              "question": "lighter",
+              "answer": "accendino",
+              "choices": [
+                "musicista",
+                "da solo",
+                "accendino"
+              ],
+              "id": "italian_duke_278"
+            },
+            {
+              "type": "translation",
+              "question": "Quelli sono nuovi.",
+              "answer": "quelli",
+              "choices": [
+                "quelli",
+                "My desk is filled with food.",
+                "My son has a dog.",
+                "Alessandro, vuoi comprare questo?"
+              ],
+              "id": "italian_duke_279"
+            }
+          ]
+        },
+        {
+          "id": "duke3l9",
+          "title": "Lesson 29",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Non comprate accendini.",
+              "answer": "Do not buy lighters.",
+              "words": [
+                "buy",
+                "typical",
+                "Do",
+                "my",
+                "cheeses",
+                "not",
+                "lighters."
+              ],
+              "id": "italian_duke_280"
+            },
+            {
+              "type": "sentence",
+              "question": "Compra qualcosa di tipico, non quello!",
+              "answer": "Buy something typical, not that one!",
+              "words": [
+                "typical,",
+                "we",
+                "that",
+                "one!",
+                "not",
+                "all",
+                "Buy",
+                "spends",
+                "something"
+              ],
+              "id": "italian_duke_281"
+            },
+            {
+              "type": "sentence",
+              "question": "un dolce tipico",
+              "answer": "a typical dessert",
+              "words": [
+                "typical",
+                "are",
+                "a",
+                "dessert",
+                "fantastic",
+                "money"
+              ],
+              "id": "italian_duke_282"
+            },
+            {
+              "type": "sentence",
+              "question": "Girls, that one is scary!",
+              "answer": "Ragazze, quella è spaventosa!",
+              "words": [
+                "quella",
+                "è",
+                "spaventosa!",
+                "Ragazze,",
+                "io",
+                "bianca",
+                "gli",
+                "lei"
+              ],
+              "id": "italian_duke_283"
+            },
+            {
+              "type": "sentence",
+              "question": "That is a bit strange.",
+              "answer": "Quella è un po' strana.",
+              "words": [
+                "lì",
+                "strana.",
+                "po'",
+                "galleria",
+                "all'una",
+                "un",
+                "Quella",
+                "è"
+              ],
+              "id": "italian_duke_284"
+            },
+            {
+              "type": "sentence",
+              "question": "That is horrible!",
+              "answer": "Quella è orribile!",
+              "words": [
+                "spagnolo",
+                "è",
+                "Quella",
+                "compreremo",
+                "orribile!",
+                "solo"
+              ],
+              "id": "italian_duke_285"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "much",
+                  "tanta"
+                ],
+                [
+                  "pin",
+                  "spilla"
+                ],
+                [
+                  "to taste",
+                  "provare"
+                ],
+                [
+                  "guest",
+                  "ospite"
+                ],
+                [
+                  "sea",
+                  "mare"
+                ]
+              ],
+              "id": "italian_duke_286"
+            },
+            {
+              "type": "sentence",
+              "question": "una spilla brutta",
+              "answer": "an ugly pin",
+              "words": [
+                "an",
+                "they",
+                "ugly",
+                "blue",
+                "are",
+                "pin"
+              ],
+              "id": "italian_duke_287"
+            },
+            {
+              "type": "sentence",
+              "question": "Quello è rotto.",
+              "answer": "That is broken.",
+              "words": [
+                "broken.",
+                "eight",
+                "That",
+                "hate",
+                "is",
+                "he",
+                "cost"
+              ],
+              "id": "italian_duke_288"
+            },
+            {
+              "type": "sentence",
+              "question": "Mario, anche quello è disgustoso.",
+              "answer": "Mario, that’s disgusting too.",
+              "words": [
+                "want",
+                "you",
+                "too.",
+                "that’s",
+                "Mario,",
+                "seems",
+                "disgusting",
+                "but"
+              ],
+              "id": "italian_duke_289"
+            }
+          ]
+        },
+        {
+          "id": "duke3l10",
+          "title": "Lesson 30",
+          "exercises": [
+            {
+              "type": "translation",
+              "question": "magnet",
+              "answer": "calamita",
+              "choices": [
+                "in orario",
+                "calamita",
+                "buon divertimento"
+              ],
+              "id": "italian_duke_290"
+            },
+            {
+              "type": "sentence",
+              "question": "la calamita, le calamite",
+              "answer": "the magnet, the magnets",
+              "words": [
+                "is",
+                "the",
+                "stuffed",
+                "magnet,",
+                "magnets",
+                "the",
+                "pins"
+              ],
+              "id": "italian_duke_291"
+            },
+            {
+              "type": "sentence",
+              "question": "Quella sembra carina, ma è inutile.",
+              "answer": "That one seems cute, but it is useless.",
+              "words": [
+                "That",
+                "but",
+                "don't",
+                "useless.",
+                "seems",
+                "it",
+                "is",
+                "cute,",
+                "here",
+                "they",
+                "another",
+                "one"
+              ],
+              "id": "italian_duke_292"
+            },
+            {
+              "type": "sentence",
+              "question": "Quello è molto brutto.",
+              "answer": "That is very ugly.",
+              "words": [
+                "broken",
+                "That",
+                "very",
+                "ugly.",
+                "is",
+                "he",
+                "but"
+              ],
+              "id": "italian_duke_293"
+            },
+            {
+              "type": "sentence",
+              "question": "Quella è orribile!",
+              "answer": "That is horrible!",
+              "words": [
+                "is",
+                "That",
+                "pin",
+                "pins",
+                "horrible!",
+                "cheap",
+                "magnet"
+              ],
+              "id": "italian_duke_294"
+            },
+            {
+              "type": "translation",
+              "question": "Quello è nuovo.",
+              "answer": "quello",
+              "choices": [
+                "La candela costa solo un euro.",
+                "My son has a dog.",
+                "quello",
+                "These shapes are very beautiful."
+              ],
+              "id": "italian_duke_295"
+            },
+            {
+              "type": "translation",
+              "question": "pin",
+              "answer": "spilla",
+              "choices": [
+                "villa",
+                "musicista",
+                "spilla"
+              ],
+              "id": "italian_duke_296"
+            },
+            {
+              "type": "sentence",
+              "question": "Odio le spille.",
+              "answer": "I hate pins.",
+              "words": [
+                "pins.",
+                "horrible",
+                "disgusting",
+                "meat",
+                "find",
+                "I",
+                "hate"
+              ],
+              "id": "italian_duke_297"
+            },
+            {
+              "type": "translation",
+              "question": "nineteen",
+              "answer": "diciannove",
+              "choices": [
+                "strumento",
+                "affittare",
+                "diciannove"
+              ],
+              "id": "italian_duke_298"
+            },
+            {
+              "type": "sentence",
+              "question": "Do you already have a keychain?",
+              "answer": "Ha già un portachiavi?",
+              "words": [
+                "troppe",
+                "già",
+                "portachiavi?",
+                "un",
+                "Ha",
+                "porterà",
+                "grazie",
+                "porteremo"
+              ],
+              "id": "italian_duke_299"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duke4",
+      "title": "Practice 4",
+      "lessons": [
+        {
+          "id": "duke4l1",
+          "title": "Lesson 31",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Let's find a better keychain.",
+              "answer": "Troviamo un portachiavi migliore.",
+              "words": [
+                "Troviamo",
+                "migliore.",
+                "portachiavi",
+                "sapete",
+                "ora",
+                "partirò",
+                "un"
+              ],
+              "id": "italian_duke_300"
+            },
+            {
+              "type": "sentence",
+              "question": "I do not like these.",
+              "answer": "Non mi piacciono queste.",
+              "words": [
+                "posso",
+                "queste.",
+                "Non",
+                "piacciono",
+                "italiane",
+                "timida",
+                "mi",
+                "in contanti"
+              ],
+              "id": "italian_duke_301"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "to know",
+                  "sapere"
+                ],
+                [
+                  "sixteen",
+                  "sedici"
+                ],
+                [
+                  "poetry",
+                  "poesia"
+                ],
+                [
+                  "eighteen",
+                  "diciotto"
+                ],
+                [
+                  "much",
+                  "tanta"
+                ]
+              ],
+              "id": "italian_duke_302"
+            },
+            {
+              "type": "sentence",
+              "question": "Non comprare questi.",
+              "answer": "Don't buy these.",
+              "words": [
+                "Don't",
+                "arabic",
+                "shouldn't",
+                "why",
+                "these.",
+                "buy",
+                "it's"
+              ],
+              "id": "italian_duke_303"
+            },
+            {
+              "type": "sentence",
+              "question": "Questi sono brutti!",
+              "answer": "These are ugly!",
+              "words": [
+                "These",
+                "another",
+                "already",
+                "here",
+                "ugly!",
+                "disgusting",
+                "are"
+              ],
+              "id": "italian_duke_304"
+            },
+            {
+              "type": "sentence",
+              "question": "È un pupazzo spaventoso.",
+              "answer": "It is a scary stuffed toy.",
+              "words": [
+                "immediately",
+                "a",
+                "horrible",
+                "It",
+                "toys",
+                "man",
+                "stuffed",
+                "is",
+                "toy.",
+                "scary"
+              ],
+              "id": "italian_duke_305"
+            },
+            {
+              "type": "sentence",
+              "question": "Questi sono disgustosi, Matteo!",
+              "answer": "These are disgusting, Matteo!",
+              "words": [
+                "Matteo!",
+                "disgusting,",
+                "are",
+                "These",
+                "no",
+                "seventeen",
+                "only",
+                "dollars"
+              ],
+              "id": "italian_duke_306"
+            },
+            {
+              "type": "sentence",
+              "question": "Preferisco questi.",
+              "answer": "I prefer these.",
+              "words": [
+                "no",
+                "want",
+                "expensive",
+                "like",
+                "these.",
+                "I",
+                "prefer"
+              ],
+              "id": "italian_duke_307"
+            },
+            {
+              "type": "sentence",
+              "question": "Queste sono orribili!",
+              "answer": "These are horrible!",
+              "words": [
+                "are",
+                "another",
+                "horrible!",
+                "my",
+                "These",
+                "home"
+              ],
+              "id": "italian_duke_308"
+            },
+            {
+              "type": "sentence",
+              "question": "Vuoi queste?",
+              "answer": "Do you want these?",
+              "words": [
+                "Do",
+                "you",
+                "these?",
+                "sister",
+                "in cash",
+                "want",
+                "too",
+                "ugly"
+              ],
+              "id": "italian_duke_309"
+            }
+          ]
+        },
+        {
+          "id": "duke4l2",
+          "title": "Lesson 32",
+          "exercises": [
+            {
+              "type": "translation",
+              "question": "stuffed toy",
+              "answer": "pupazzo",
+              "choices": [
+                "quattordici",
+                "strumento",
+                "pupazzo"
+              ],
+              "id": "italian_duke_310"
+            },
+            {
+              "type": "sentence",
+              "question": "Ti piacciono i pupazzi?",
+              "answer": "Do you like stuffed toys?",
+              "words": [
+                "toys?",
+                "like",
+                "stuffed",
+                "you",
+                "keychain",
+                "need",
+                "Do",
+                "euros"
+              ],
+              "id": "italian_duke_311"
+            },
+            {
+              "type": "translation",
+              "question": "keychain",
+              "answer": "portachiavi",
+              "choices": [
+                "clown",
+                "portachiavi",
+                "fa brutto tempo"
+              ],
+              "id": "italian_duke_312"
+            },
+            {
+              "type": "sentence",
+              "question": "un portachiavi",
+              "answer": "a keychain",
+              "words": [
+                "need",
+                "not",
+                "is",
+                "it",
+                "keychain",
+                "a"
+              ],
+              "id": "italian_duke_313"
+            },
+            {
+              "type": "translation",
+              "question": "eighteen",
+              "answer": "diciotto",
+              "choices": [
+                "diciotto",
+                "posata",
+                "in orario"
+              ],
+              "id": "italian_duke_314"
+            },
+            {
+              "type": "sentence",
+              "question": "Alessandro, do you want to buy this?",
+              "answer": "Alessandro, vuoi comprare questo?",
+              "words": [
+                "vuoi",
+                "in",
+                "andremo",
+                "Alessandro,",
+                "comprare",
+                "hobby",
+                "macchina",
+                "questo?"
+              ],
+              "id": "italian_duke_315"
+            },
+            {
+              "type": "sentence",
+              "question": "I like this, but it's dirty.",
+              "answer": "Mi piace questo, ma è sporco.",
+              "words": [
+                "questo,",
+                "Mi",
+                "è",
+                "per",
+                "piace",
+                "ma",
+                "sporco.",
+                "ghiaccio",
+                "sciarpe"
+              ],
+              "id": "italian_duke_316"
+            },
+            {
+              "type": "sentence",
+              "question": "Yes, this one is beautiful.",
+              "answer": "Sì, questa è bella.",
+              "words": [
+                "disgustoso",
+                "camicia",
+                "questa",
+                "è",
+                "mani",
+                "Sì,",
+                "bella."
+              ],
+              "id": "italian_duke_317"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "light",
+                  "luce"
+                ],
+                [
+                  "parent",
+                  "genitore"
+                ],
+                [
+                  "poetry",
+                  "poesia"
+                ],
+                [
+                  "guest",
+                  "ospite"
+                ],
+                [
+                  "boat",
+                  "barca"
+                ]
+              ],
+              "id": "italian_duke_318"
+            },
+            {
+              "type": "translation",
+              "question": "parent",
+              "answer": "genitore",
+              "choices": [
+                "mare",
+                "socievole",
+                "genitore"
+              ],
+              "id": "italian_duke_319"
+            }
+          ]
+        },
+        {
+          "id": "duke4l3",
+          "title": "Lesson 33",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Sì, questa è bella.",
+              "answer": "Yes, this one is beautiful.",
+              "words": [
+                "Yes,",
+                "keychain",
+                "this",
+                "and",
+                "beautiful.",
+                "how",
+                "the",
+                "one",
+                "is"
+              ],
+              "id": "italian_duke_320"
+            },
+            {
+              "type": "sentence",
+              "question": "Questa è carina.",
+              "answer": "This is cute.",
+              "words": [
+                "together",
+                "looking",
+                "This",
+                "bag",
+                "cute.",
+                "is"
+              ],
+              "id": "italian_duke_321"
+            },
+            {
+              "type": "sentence",
+              "question": "Cerca qualche maglietta carina.",
+              "answer": "Look for some cute T-shirts.",
+              "words": [
+                "T-shirts.",
+                "some",
+                "Look",
+                "together",
+                "for",
+                "want",
+                "cute",
+                "do"
+              ],
+              "id": "italian_duke_322"
+            },
+            {
+              "type": "sentence",
+              "question": "Vuoi qualche cartolina?",
+              "answer": "Do you want some postcards?",
+              "words": [
+                "postcards?",
+                "six",
+                "some",
+                "watch out",
+                "want",
+                "bag",
+                "i",
+                "you",
+                "Do"
+              ],
+              "id": "italian_duke_323"
+            },
+            {
+              "type": "sentence",
+              "question": "Io vorrei questo.",
+              "answer": "I would like this.",
+              "words": [
+                "what",
+                "this.",
+                "would",
+                "I",
+                "have",
+                "mother",
+                "like"
+              ],
+              "id": "italian_duke_324"
+            },
+            {
+              "type": "sentence",
+              "question": "Mi piace questa.",
+              "answer": "I like this one.",
+              "words": [
+                "this",
+                "can",
+                "I",
+                "like",
+                "one.",
+                "want",
+                "am"
+              ],
+              "id": "italian_duke_325"
+            },
+            {
+              "type": "sentence",
+              "question": "Questo è bello!",
+              "answer": "This is beautiful!",
+              "words": [
+                "nice",
+                "but",
+                "you",
+                "beautiful!",
+                "This",
+                "is"
+              ],
+              "id": "italian_duke_326"
+            },
+            {
+              "type": "translation",
+              "question": "Questa è nuova.",
+              "answer": "questa",
+              "choices": [
+                "These shapes are very beautiful.",
+                "The group was on a trip in August.",
+                "questa",
+                "My desk is filled with food."
+              ],
+              "id": "italian_duke_327"
+            },
+            {
+              "type": "translation",
+              "question": "to watch",
+              "answer": "guardare",
+              "choices": [
+                "che tipo di",
+                "strumento",
+                "guardare"
+              ],
+              "id": "italian_duke_328"
+            },
+            {
+              "type": "translation",
+              "question": "parents",
+              "answer": "genitori",
+              "choices": [
+                "posata",
+                "genitori",
+                "strumento"
+              ],
+              "id": "italian_duke_329"
+            }
+          ]
+        },
+        {
+          "id": "duke4l4",
+          "title": "Lesson 34",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "io guardo, tu guardi",
+              "answer": "I watch, you watch",
+              "words": [
+                "the",
+                "mother",
+                "watch,",
+                "my",
+                "you",
+                "I",
+                "yes",
+                "watch"
+              ],
+              "id": "italian_duke_330"
+            },
+            {
+              "type": "sentence",
+              "question": "i miei genitori",
+              "answer": "my parents",
+              "words": [
+                "parents",
+                "want",
+                "see",
+                "my",
+                "find",
+                "first"
+              ],
+              "id": "italian_duke_331"
+            }
+          ]
+        }
+      ]
     }
   ],
   "lang": "it-IT"

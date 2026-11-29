@@ -4,7 +4,7 @@
   "category": "languages",
   "icon": "fa-solid fa-earth-asia",
   "level": "Beginner",
-  "version": 5,
+  "version": 6,
   "units": [
     {
       "id": "u1",
@@ -2443,6 +2443,594 @@
           "Where does it hurt?",
           "哪裡痛?"
         ]
+      ]
+    },
+    {
+      "id": "duke1",
+      "title": "Practice 1",
+      "lessons": [
+        {
+          "id": "duke1l1",
+          "title": "Lesson 1",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "わたしのあかいコートはここです。",
+              "answer": "My red coat is here.",
+              "words": [
+                "My",
+                "convenience store",
+                "red",
+                "coat",
+                "here.",
+                "is",
+                "hotel"
+              ],
+              "id": "chinese_duke_0"
+            },
+            {
+              "type": "sentence",
+              "question": "わたしのくつはどこですか。",
+              "answer": "Where is my shoe?",
+              "words": [
+                "my",
+                "these",
+                "shoe?",
+                "Where",
+                "pizza",
+                "is"
+              ],
+              "id": "chinese_duke_1"
+            },
+            {
+              "type": "translation",
+              "question": "医生",
+              "answer": "yīshēng",
+              "choices": [
+                "lǎoshī",
+                "yīshēng",
+                "zhōngguó"
+              ],
+              "id": "chinese_duke_2"
+            },
+            {
+              "type": "sentence",
+              "question": "いいえ、これはわたしのコートじゃないです。",
+              "answer": "No, this is not my coat.",
+              "words": [
+                "pizza",
+                "No,",
+                "is",
+                "my",
+                "these",
+                "not",
+                "coat.",
+                "this"
+              ],
+              "id": "chinese_duke_3"
+            },
+            {
+              "type": "sentence",
+              "question": "はい、しろいコートはここです。",
+              "answer": "Yes, the white coats are here.",
+              "words": [
+                "white",
+                "coats",
+                "no",
+                "Yes,",
+                "green",
+                "here.",
+                "are",
+                "the"
+              ],
+              "id": "chinese_duke_4"
+            },
+            {
+              "type": "translation",
+              "question": "white",
+              "answer": "しろい",
+              "choices": [
+                "ブラジル",
+                "しろい",
+                "カナダじん"
+              ],
+              "id": "chinese_duke_5"
+            },
+            {
+              "type": "sentence",
+              "question": "わたしのくつはあかいです。",
+              "answer": "My shoe is red.",
+              "words": [
+                "cake",
+                "naomi's",
+                "red.",
+                "My",
+                "is",
+                "shoe"
+              ],
+              "id": "chinese_duke_6"
+            },
+            {
+              "type": "sentence",
+              "question": "あかいかばんはここです。",
+              "answer": "The red bag is here.",
+              "words": [
+                "here.",
+                "salad",
+                "university",
+                "bag",
+                "The",
+                "is",
+                "red"
+              ],
+              "id": "chinese_duke_7"
+            },
+            {
+              "type": "sentence",
+              "question": "わたしのかばんはここです。",
+              "answer": "My bag is here.",
+              "words": [
+                "here.",
+                "bus stop",
+                "is",
+                "bag",
+                "My",
+                "where"
+              ],
+              "id": "chinese_duke_8"
+            },
+            {
+              "type": "translation",
+              "question": "red",
+              "answer": "あかい",
+              "choices": [
+                "ベトナム",
+                "カナダ",
+                "あかい"
+              ],
+              "id": "chinese_duke_9"
+            }
+          ]
+        },
+        {
+          "id": "duke1l2",
+          "title": "Lesson 2",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "けんさんのてぶくろ",
+              "answer": "Ken's gloves",
+              "words": [
+                "red",
+                "the",
+                "Ken's",
+                "gloves"
+              ],
+              "id": "chinese_duke_10"
+            },
+            {
+              "type": "sentence",
+              "question": "いいえ、これはわたしのくつじゃないです。",
+              "answer": "No, these are not my shoes.",
+              "words": [
+                "are",
+                "No,",
+                "my",
+                "shoes.",
+                "red",
+                "not",
+                "these",
+                "salad"
+              ],
+              "id": "chinese_duke_11"
+            },
+            {
+              "type": "sentence",
+              "question": "しろいてぶくろ",
+              "answer": "white gloves",
+              "words": [
+                "are",
+                "white",
+                "green",
+                "gloves"
+              ],
+              "id": "chinese_duke_12"
+            },
+            {
+              "type": "sentence",
+              "question": "わたしのコートはあかいです！",
+              "answer": "My coat is red!",
+              "words": [
+                "water",
+                "these",
+                "coat",
+                "My",
+                "red!",
+                "is"
+              ],
+              "id": "chinese_duke_13"
+            },
+            {
+              "type": "sentence",
+              "question": "わたしのてぶくろはここです。",
+              "answer": "My gloves are here.",
+              "words": [
+                "My",
+                "sushi",
+                "here.",
+                "are",
+                "these",
+                "gloves"
+              ],
+              "id": "chinese_duke_14"
+            },
+            {
+              "type": "sentence",
+              "question": "これはわたしのてぶくろじゃないです.",
+              "answer": "This is not my glove.",
+              "words": [
+                "glove.",
+                "white",
+                "bus stop",
+                "not",
+                "my",
+                "is",
+                "This"
+              ],
+              "id": "chinese_duke_15"
+            },
+            {
+              "type": "sentence",
+              "question": "しろいてぶくろはここです。",
+              "answer": "The white gloves are here.",
+              "words": [
+                "The",
+                "coat",
+                "are",
+                "white",
+                "here.",
+                "cake",
+                "gloves"
+              ],
+              "id": "chinese_duke_16"
+            },
+            {
+              "type": "sentence",
+              "question": "これはけんさんのてぶくろです。",
+              "answer": "These are Ken's gloves.",
+              "words": [
+                "are",
+                "see you tomorrow",
+                "naomi's",
+                "These",
+                "Ken's",
+                "gloves."
+              ],
+              "id": "chinese_duke_17"
+            },
+            {
+              "type": "sentence",
+              "question": "これはわたしのコートです。",
+              "answer": "This is my coat.",
+              "words": [
+                "big",
+                "coat.",
+                "is",
+                "my",
+                "This",
+                "coats"
+              ],
+              "id": "chinese_duke_18"
+            },
+            {
+              "type": "sentence",
+              "question": "はなさんのかばん",
+              "answer": "Hana's bag",
+              "words": [
+                "bag",
+                "gloves",
+                "Hana's",
+                "naomi's"
+              ],
+              "id": "chinese_duke_19"
+            }
+          ]
+        },
+        {
+          "id": "duke1l3",
+          "title": "Lesson 3",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "あかいてぶくろはここです。",
+              "answer": "The red gloves are here.",
+              "words": [
+                "naomi's",
+                "The",
+                "here.",
+                "are",
+                "red",
+                "gloves",
+                "where"
+              ],
+              "id": "chinese_duke_20"
+            },
+            {
+              "type": "sentence",
+              "question": "なおみさんのてぶくろ",
+              "answer": "Naomi's gloves",
+              "words": [
+                "Naomi's",
+                "gloves",
+                "where",
+                "bag"
+              ],
+              "id": "chinese_duke_21"
+            },
+            {
+              "type": "sentence",
+              "question": "はい、わたしのかばんはあかいです。",
+              "answer": "Yes, my bag is red.",
+              "words": [
+                "red.",
+                "Yes,",
+                "my",
+                "cake",
+                "bag",
+                "is",
+                "rice"
+              ],
+              "id": "chinese_duke_22"
+            },
+            {
+              "type": "sentence",
+              "question": "けんさんのかばん",
+              "answer": "Ken's bag",
+              "words": [
+                "bag",
+                "and",
+                "Ken's",
+                "this"
+              ],
+              "id": "chinese_duke_23"
+            },
+            {
+              "type": "sentence",
+              "question": "しろいくつはどこですか。",
+              "answer": "Where are the white shoes?",
+              "words": [
+                "and",
+                "Where",
+                "are",
+                "shoes?",
+                "the",
+                "green tea",
+                "white"
+              ],
+              "id": "chinese_duke_24"
+            },
+            {
+              "type": "sentence",
+              "question": "わたしのしろいてぶくろはどこですか。",
+              "answer": "Where are my white gloves?",
+              "words": [
+                "pizza",
+                "rice",
+                "are",
+                "white",
+                "gloves?",
+                "my",
+                "Where"
+              ],
+              "id": "chinese_duke_25"
+            },
+            {
+              "type": "sentence",
+              "question": "しろいてぶくろとあかいかばん",
+              "answer": "white gloves and a red bag",
+              "words": [
+                "red",
+                "bag",
+                "not",
+                "white",
+                "gloves",
+                "a",
+                "and",
+                "water"
+              ],
+              "id": "chinese_duke_26"
+            },
+            {
+              "type": "sentence",
+              "question": "いいえ、これはわたしのてぶくろじゃないです！",
+              "answer": "No, this isn't my glove!",
+              "words": [
+                "No,",
+                "rice",
+                "my",
+                "glove!",
+                "this",
+                "isn't",
+                "sushi"
+              ],
+              "id": "chinese_duke_27"
+            },
+            {
+              "type": "sentence",
+              "question": "しろいてぶくろはどこですか。",
+              "answer": "Where are the white gloves?",
+              "words": [
+                "and",
+                "gloves?",
+                "Where",
+                "are",
+                "the",
+                "salad",
+                "white"
+              ],
+              "id": "chinese_duke_28"
+            },
+            {
+              "type": "translation",
+              "question": "shoe",
+              "answer": "くつ",
+              "choices": [
+                "デパート",
+                "あかい",
+                "くつ"
+              ],
+              "id": "chinese_duke_29"
+            }
+          ]
+        },
+        {
+          "id": "duke1l4",
+          "title": "Lesson 4",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "öğrencilere bir soru",
+              "answer": "a question to the students",
+              "words": [
+                "question",
+                "we drink",
+                "students",
+                "why",
+                "the",
+                "me",
+                "a",
+                "to"
+              ],
+              "id": "chinese_duke_30"
+            },
+            {
+              "type": "sentence",
+              "question": "Şimdi kedim benimle konuşuyor.",
+              "answer": "Now my cat is talking to me.",
+              "words": [
+                "is",
+                "talking",
+                "cat",
+                "my",
+                "spoken",
+                "were",
+                "Now",
+                "to",
+                "she",
+                "me."
+              ],
+              "id": "chinese_duke_31"
+            },
+            {
+              "type": "cloze",
+              "question": "Öğretmen öğrencilere bir soru ___.",
+              "answer": "soruyor",
+              "choices": [
+                "soruyor",
+                "sormuyorum",
+                "sormuyoruz"
+              ],
+              "id": "chinese_duke_32"
+            },
+            {
+              "type": "cloze",
+              "question": "Bu otobüs postaneden sağa ___.",
+              "answer": "dönmüyor",
+              "choices": [
+                "dönmüyor",
+                "dön",
+                "dönüyoruz"
+              ],
+              "id": "chinese_duke_33"
+            },
+            {
+              "type": "sentence",
+              "question": "Gün başlamıyor, bitiyor.",
+              "answer": "The day is not beginning, it is ending.",
+              "words": [
+                "i'm",
+                "it",
+                "is",
+                "trip",
+                "where",
+                "not",
+                "The",
+                "day",
+                "beginning,",
+                "is",
+                "mother's",
+                "ending."
+              ],
+              "id": "chinese_duke_34"
+            },
+            {
+              "type": "sentence",
+              "question": "Çocuğum için çok iyi bir doktor arıyorum.",
+              "answer": "I am looking for a very good doctor for my child.",
+              "words": [
+                "doctor",
+                "a",
+                "still",
+                "good",
+                "for",
+                "very",
+                "difficult",
+                "for",
+                "I",
+                "my",
+                "am",
+                "milk",
+                "child.",
+                "looking",
+                "speaking"
+              ],
+              "id": "chinese_duke_35"
+            },
+            {
+              "type": "sentence",
+              "question": "Is he still speaking?",
+              "answer": "Hala konuşuyor mu?",
+              "words": [
+                "yanında",
+                "mu?",
+                "kalmak",
+                "konuşuyor",
+                "oku",
+                "Hala"
+              ],
+              "id": "chinese_duke_36"
+            },
+            {
+              "type": "sentence",
+              "question": "Annemin çayı bitiyor.",
+              "answer": "My mother's tea is running out.",
+              "words": [
+                "mother's",
+                "tea",
+                "out.",
+                "running",
+                "they",
+                "now",
+                "it",
+                "My",
+                "is",
+                "restaurant"
+              ],
+              "id": "chinese_duke_37"
+            },
+            {
+              "type": "translation",
+              "question": "加拿大",
+              "answer": "jiānádà",
+              "choices": [
+                "dàxuéshēng",
+                "jiānádà",
+                "lǜshī"
+              ],
+              "id": "chinese_duke_38"
+            }
+          ]
+        }
       ]
     }
   ],

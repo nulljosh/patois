@@ -147,6 +147,174 @@
           "level": "Beginner",
           "packPath": "/content/courses/swedish.json",
           "lang": "sv-SE"
+        },
+        {
+          "id": "czech",
+          "name": "Czech",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner",
+          "packPath": "/content/courses/czech.json",
+          "lang": "cs"
+        },
+        {
+          "id": "welsh",
+          "name": "Welsh",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner to Intermediate",
+          "packPath": "/content/courses/welsh.json",
+          "lang": "cy"
+        },
+        {
+          "id": "danish",
+          "name": "Danish",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner",
+          "packPath": "/content/courses/danish.json",
+          "lang": "da"
+        },
+        {
+          "id": "esperanto",
+          "name": "Esperanto",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner to Intermediate",
+          "packPath": "/content/courses/esperanto.json",
+          "lang": "eo"
+        },
+        {
+          "id": "finnish",
+          "name": "Finnish",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner",
+          "packPath": "/content/courses/finnish.json",
+          "lang": "fi"
+        },
+        {
+          "id": "irish",
+          "name": "Irish",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner to Intermediate",
+          "packPath": "/content/courses/irish.json",
+          "lang": "ga"
+        },
+        {
+          "id": "scottish_gaelic",
+          "name": "Scottish Gaelic",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner to Intermediate",
+          "packPath": "/content/courses/scottish_gaelic.json",
+          "lang": "gd"
+        },
+        {
+          "id": "guarani",
+          "name": "Guarani",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner to Intermediate",
+          "packPath": "/content/courses/guarani.json",
+          "lang": "gn"
+        },
+        {
+          "id": "hebrew",
+          "name": "Hebrew",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner",
+          "packPath": "/content/courses/hebrew.json",
+          "lang": "he"
+        },
+        {
+          "id": "haitian_creole",
+          "name": "Haitian Creole",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner to Intermediate",
+          "packPath": "/content/courses/haitian_creole.json",
+          "lang": "ht"
+        },
+        {
+          "id": "hungarian",
+          "name": "Hungarian",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner",
+          "packPath": "/content/courses/hungarian.json",
+          "lang": "hu"
+        },
+        {
+          "id": "hawaiian",
+          "name": "Hawaiian",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner to Intermediate",
+          "packPath": "/content/courses/hawaiian.json",
+          "lang": "hw"
+        },
+        {
+          "id": "indonesian",
+          "name": "Indonesian",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner",
+          "packPath": "/content/courses/indonesian.json",
+          "lang": "id"
+        },
+        {
+          "id": "latin",
+          "name": "Latin",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner to Intermediate",
+          "packPath": "/content/courses/latin.json",
+          "lang": "la"
+        },
+        {
+          "id": "navajo",
+          "name": "Navajo",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner to Intermediate",
+          "packPath": "/content/courses/navajo.json",
+          "lang": "nv"
+        },
+        {
+          "id": "romanian",
+          "name": "Romanian",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner",
+          "packPath": "/content/courses/romanian.json",
+          "lang": "ro"
+        },
+        {
+          "id": "swahili",
+          "name": "Swahili",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner to Intermediate",
+          "packPath": "/content/courses/swahili.json",
+          "lang": "sw"
+        },
+        {
+          "id": "tagalog",
+          "name": "Tagalog",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner to Intermediate",
+          "packPath": "/content/courses/tagalog.json",
+          "lang": "tl"
+        },
+        {
+          "id": "ukrainian",
+          "name": "Ukrainian",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner",
+          "packPath": "/content/courses/ukrainian.json",
+          "lang": "uk"
+        },
+        {
+          "id": "vietnamese",
+          "name": "Vietnamese",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner",
+          "packPath": "/content/courses/vietnamese.json",
+          "lang": "vi"
+        },
+        {
+          "id": "zulu",
+          "name": "Zulu",
+          "icon": "fa-solid fa-language",
+          "level": "Beginner to Intermediate",
+          "packPath": "/content/courses/zulu.json",
+          "lang": "zu"
         }
       ]
     },
@@ -968,284 +1136,6 @@
           "icon": "fa-solid fa-dice",
           "level": "Texas Hold em Strategy",
           "packPath": "/content/courses/poker.json"
-        }
-      ]
-    },
-    "duke": {
-      "title": "From Duke",
-      "subjects": [
-        {
-          "id": "duke_ar",
-          "name": "Arabic",
-          "icon": "fa-solid fa-robot",
-          "level": "14 exercises",
-          "packPath": "/content/duke/ar.json"
-        },
-        {
-          "id": "duke_cs",
-          "name": "Czech",
-          "icon": "fa-solid fa-robot",
-          "level": "2639 exercises",
-          "packPath": "/content/duke/cs.json"
-        },
-        {
-          "id": "duke_cy",
-          "name": "Welsh",
-          "icon": "fa-solid fa-robot",
-          "level": "2606 exercises",
-          "packPath": "/content/duke/cy.json"
-        },
-        {
-          "id": "duke_da",
-          "name": "Danish",
-          "icon": "fa-solid fa-robot",
-          "level": "2606 exercises",
-          "packPath": "/content/duke/da.json"
-        },
-        {
-          "id": "duke_de",
-          "name": "German",
-          "icon": "fa-solid fa-robot",
-          "level": "2292 exercises",
-          "packPath": "/content/duke/de.json"
-        },
-        {
-          "id": "duke_el",
-          "name": "Greek",
-          "icon": "fa-solid fa-robot",
-          "level": "2990 exercises",
-          "packPath": "/content/duke/el.json"
-        },
-        {
-          "id": "duke_eo",
-          "name": "Esperanto",
-          "icon": "fa-solid fa-robot",
-          "level": "2630 exercises",
-          "packPath": "/content/duke/eo.json"
-        },
-        {
-          "id": "duke_es",
-          "name": "Spanish",
-          "icon": "fa-solid fa-robot",
-          "level": "442 exercises",
-          "packPath": "/content/duke/es.json"
-        },
-        {
-          "id": "duke_fi",
-          "name": "Finnish",
-          "icon": "fa-solid fa-robot",
-          "level": "2654 exercises",
-          "packPath": "/content/duke/fi.json"
-        },
-        {
-          "id": "duke_fr",
-          "name": "French",
-          "icon": "fa-solid fa-robot",
-          "level": "1576 exercises",
-          "packPath": "/content/duke/fr.json"
-        },
-        {
-          "id": "duke_ga",
-          "name": "Irish",
-          "icon": "fa-solid fa-robot",
-          "level": "2449 exercises",
-          "packPath": "/content/duke/ga.json"
-        },
-        {
-          "id": "duke_gd",
-          "name": "Scottish Gaelic",
-          "icon": "fa-solid fa-robot",
-          "level": "2709 exercises",
-          "packPath": "/content/duke/gd.json"
-        },
-        {
-          "id": "duke_gn",
-          "name": "Guarani",
-          "icon": "fa-solid fa-robot",
-          "level": "2740 exercises",
-          "packPath": "/content/duke/gn.json"
-        },
-        {
-          "id": "duke_he",
-          "name": "Hebrew",
-          "icon": "fa-solid fa-robot",
-          "level": "3000 exercises",
-          "packPath": "/content/duke/he.json"
-        },
-        {
-          "id": "duke_hi",
-          "name": "Hindi",
-          "icon": "fa-solid fa-robot",
-          "level": "2865 exercises",
-          "packPath": "/content/duke/hi.json"
-        },
-        {
-          "id": "duke_ht",
-          "name": "Haitian Creole",
-          "icon": "fa-solid fa-robot",
-          "level": "2389 exercises",
-          "packPath": "/content/duke/ht.json"
-        },
-        {
-          "id": "duke_hu",
-          "name": "Hungarian",
-          "icon": "fa-solid fa-robot",
-          "level": "2539 exercises",
-          "packPath": "/content/duke/hu.json"
-        },
-        {
-          "id": "duke_hw",
-          "name": "Hawaiian",
-          "icon": "fa-solid fa-robot",
-          "level": "2650 exercises",
-          "packPath": "/content/duke/hw.json"
-        },
-        {
-          "id": "duke_id",
-          "name": "Indonesian",
-          "icon": "fa-solid fa-robot",
-          "level": "3000 exercises",
-          "packPath": "/content/duke/id.json"
-        },
-        {
-          "id": "duke_it",
-          "name": "Italian",
-          "icon": "fa-solid fa-robot",
-          "level": "332 exercises",
-          "packPath": "/content/duke/it.json"
-        },
-        {
-          "id": "duke_ja",
-          "name": "Japanese",
-          "icon": "fa-solid fa-robot",
-          "level": "1843 exercises",
-          "packPath": "/content/duke/ja.json"
-        },
-        {
-          "id": "duke_ko",
-          "name": "Korean",
-          "icon": "fa-solid fa-robot",
-          "level": "869 exercises",
-          "packPath": "/content/duke/ko.json"
-        },
-        {
-          "id": "duke_la",
-          "name": "Latin",
-          "icon": "fa-solid fa-robot",
-          "level": "2612 exercises",
-          "packPath": "/content/duke/la.json"
-        },
-        {
-          "id": "duke_nl",
-          "name": "Dutch",
-          "icon": "fa-solid fa-robot",
-          "level": "2376 exercises",
-          "packPath": "/content/duke/nl.json"
-        },
-        {
-          "id": "duke_nv",
-          "name": "Navajo",
-          "icon": "fa-solid fa-robot",
-          "level": "644 exercises",
-          "packPath": "/content/duke/nv.json"
-        },
-        {
-          "id": "duke_pl",
-          "name": "Polish",
-          "icon": "fa-solid fa-robot",
-          "level": "2535 exercises",
-          "packPath": "/content/duke/pl.json"
-        },
-        {
-          "id": "duke_pt",
-          "name": "Portuguese",
-          "icon": "fa-solid fa-robot",
-          "level": "21 exercises",
-          "packPath": "/content/duke/pt.json"
-        },
-        {
-          "id": "duke_ro",
-          "name": "Romanian",
-          "icon": "fa-solid fa-robot",
-          "level": "2620 exercises",
-          "packPath": "/content/duke/ro.json"
-        },
-        {
-          "id": "duke_ru",
-          "name": "Russian",
-          "icon": "fa-solid fa-robot",
-          "level": "306 exercises",
-          "packPath": "/content/duke/ru.json"
-        },
-        {
-          "id": "duke_sv",
-          "name": "Swedish",
-          "icon": "fa-solid fa-robot",
-          "level": "2399 exercises",
-          "packPath": "/content/duke/sv.json"
-        },
-        {
-          "id": "duke_sw",
-          "name": "Swahili",
-          "icon": "fa-solid fa-robot",
-          "level": "2901 exercises",
-          "packPath": "/content/duke/sw.json"
-        },
-        {
-          "id": "duke_tl",
-          "name": "Tagalog",
-          "icon": "fa-solid fa-robot",
-          "level": "2768 exercises",
-          "packPath": "/content/duke/tl.json"
-        },
-        {
-          "id": "duke_tlh",
-          "name": "Klingon",
-          "icon": "fa-solid fa-robot",
-          "level": "2744 exercises",
-          "packPath": "/content/duke/tlh.json"
-        },
-        {
-          "id": "duke_tr",
-          "name": "Turkish",
-          "icon": "fa-solid fa-robot",
-          "level": "2477 exercises",
-          "packPath": "/content/duke/tr.json"
-        },
-        {
-          "id": "duke_uk",
-          "name": "Ukrainian",
-          "icon": "fa-solid fa-robot",
-          "level": "3000 exercises",
-          "packPath": "/content/duke/uk.json"
-        },
-        {
-          "id": "duke_vi",
-          "name": "Vietnamese",
-          "icon": "fa-solid fa-robot",
-          "level": "2793 exercises",
-          "packPath": "/content/duke/vi.json"
-        },
-        {
-          "id": "duke_yi",
-          "name": "Yiddish",
-          "icon": "fa-solid fa-robot",
-          "level": "2797 exercises",
-          "packPath": "/content/duke/yi.json"
-        },
-        {
-          "id": "duke_zh",
-          "name": "Chinese",
-          "icon": "fa-solid fa-robot",
-          "level": "39 exercises",
-          "packPath": "/content/duke/zh.json"
-        },
-        {
-          "id": "duke_zu",
-          "name": "Zulu",
-          "icon": "fa-solid fa-robot",
-          "level": "2471 exercises",
-          "packPath": "/content/duke/zu.json"
         }
       ]
     }

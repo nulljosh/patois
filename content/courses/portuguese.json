@@ -4,7 +4,7 @@
   "category": "languages",
   "icon": "fa-solid fa-earth-americas",
   "level": "Beginner",
-  "version": 5,
+  "version": 6,
   "units": [
     {
       "id": "u1",
@@ -2689,6 +2689,334 @@
         ]
       ],
       "tip": "Pain uses estar com dor de or doer: estou com dor de cabeca."
+    },
+    {
+      "id": "duke1",
+      "title": "Practice 1",
+      "lessons": [
+        {
+          "id": "duke1l1",
+          "title": "Lesson 1",
+          "exercises": [
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "dog",
+                  "cachorro"
+                ],
+                [
+                  "cat",
+                  "gato"
+                ],
+                [
+                  "mom",
+                  "mãe"
+                ],
+                [
+                  "water",
+                  "água"
+                ],
+                [
+                  "car",
+                  "carro"
+                ]
+              ],
+              "id": "portuguese_duke_0"
+            },
+            {
+              "type": "translation",
+              "question": "dad",
+              "answer": "pai",
+              "choices": [
+                "pai",
+                "mãe",
+                "cachorro"
+              ],
+              "id": "portuguese_duke_1"
+            },
+            {
+              "type": "translation",
+              "question": "mom",
+              "answer": "mãe",
+              "choices": [
+                "mãe",
+                "água",
+                "cachorro"
+              ],
+              "id": "portuguese_duke_2"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "water",
+                  "água"
+                ],
+                [
+                  "cat",
+                  "gato"
+                ],
+                [
+                  "dog",
+                  "cachorro"
+                ],
+                [
+                  "car",
+                  "carro"
+                ]
+              ],
+              "id": "portuguese_duke_3"
+            },
+            {
+              "type": "translation",
+              "question": "car",
+              "answer": "carro",
+              "choices": [
+                "carro",
+                "cachorro",
+                "mãe"
+              ],
+              "id": "portuguese_duke_4"
+            },
+            {
+              "type": "translation",
+              "question": "water",
+              "answer": "água",
+              "choices": [
+                "cachorro",
+                "carro",
+                "água"
+              ],
+              "id": "portuguese_duke_5"
+            },
+            {
+              "type": "translation",
+              "question": "dog",
+              "answer": "cachorro",
+              "choices": [
+                "gato",
+                "água",
+                "cachorro"
+              ],
+              "id": "portuguese_duke_6"
+            },
+            {
+              "type": "translation",
+              "question": "cat",
+              "answer": "gato",
+              "choices": [
+                "água",
+                "carro",
+                "gato"
+              ],
+              "id": "portuguese_duke_7"
+            },
+            {
+              "type": "sentence",
+              "question": "Oi, tudo.",
+              "answer": "Hi, all good.",
+              "words": [
+                "Hi,",
+                "good.",
+                "to",
+                "see",
+                "all"
+              ],
+              "id": "portuguese_duke_8"
+            },
+            {
+              "type": "sentence",
+              "question": "Bom dia, tudo bem?",
+              "answer": "Good morning, how are you?",
+              "words": [
+                "are",
+                "is",
+                "how",
+                "meet",
+                "Good",
+                "you?",
+                "morning,"
+              ],
+              "id": "portuguese_duke_9"
+            }
+          ]
+        },
+        {
+          "id": "duke1l2",
+          "title": "Lesson 2",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Ele é o Luís.",
+              "answer": "He is Luis.",
+              "words": [
+                "is",
+                "good",
+                "He",
+                "you",
+                "Luis."
+              ],
+              "id": "portuguese_duke_10"
+            },
+            {
+              "type": "sentence",
+              "question": "Bom dia, eu sou a Ana.",
+              "answer": "Good morning, I am Ana.",
+              "words": [
+                "see you soon",
+                "I",
+                "Good",
+                "nice to meet you",
+                "Ana.",
+                "morning,",
+                "am"
+              ],
+              "id": "portuguese_duke_11"
+            },
+            {
+              "type": "sentence",
+              "question": "Oi, eu sou o Luís.",
+              "answer": "Hi, I'm Luís.",
+              "words": [
+                "bye",
+                "I'm",
+                "Luís.",
+                "with milk",
+                "Hi,"
+              ],
+              "id": "portuguese_duke_12"
+            },
+            {
+              "type": "sentence",
+              "question": "I'm Maria, how are you?",
+              "answer": "Eu sou a Maria, tudo bem?",
+              "words": [
+                "obrigado",
+                "Eu",
+                "bem?",
+                "Maria,",
+                "sou",
+                "ótimo",
+                "a",
+                "tudo"
+              ],
+              "id": "portuguese_duke_13"
+            },
+            {
+              "type": "sentence",
+              "question": "Até logo, obrigado.",
+              "answer": "See you later, thanks.",
+              "words": [
+                "i'm",
+                "she",
+                "See",
+                "you",
+                "later,",
+                "thanks."
+              ],
+              "id": "portuguese_duke_14"
+            },
+            {
+              "type": "sentence",
+              "question": "Eu sou o Luís.",
+              "answer": "I am Luís.",
+              "words": [
+                "is",
+                "to",
+                "am",
+                "Luís.",
+                "I"
+              ],
+              "id": "portuguese_duke_15"
+            },
+            {
+              "type": "sentence",
+              "question": "I'm Ana, how are you?",
+              "answer": "Eu sou a Ana, tudo bem?",
+              "words": [
+                "sou",
+                "Ana,",
+                "bom dia",
+                "tudo",
+                "a",
+                "sorvete",
+                "Eu",
+                "bem?"
+              ],
+              "id": "portuguese_duke_16"
+            },
+            {
+              "type": "sentence",
+              "question": "Nice to meet you, see you later.",
+              "answer": "Muito prazer, até logo.",
+              "words": [
+                "logo.",
+                "prazer,",
+                "até",
+                "Muito",
+                "com gelo",
+                "água"
+              ],
+              "id": "portuguese_duke_17"
+            },
+            {
+              "type": "sentence",
+              "question": "Muito prazer, até logo!",
+              "answer": "Nice to meet you, see you later!",
+              "words": [
+                "Nice",
+                "see",
+                "all",
+                "you",
+                "later!",
+                "meet",
+                "good",
+                "you,",
+                "to"
+              ],
+              "id": "portuguese_duke_18"
+            },
+            {
+              "type": "sentence",
+              "question": "Bom dia, muito prazer!",
+              "answer": "Good morning, nice to meet you!",
+              "words": [
+                "meet",
+                "i'm",
+                "morning,",
+                "he",
+                "Good",
+                "you!",
+                "to",
+                "nice"
+              ],
+              "id": "portuguese_duke_19"
+            }
+          ]
+        },
+        {
+          "id": "duke1l3",
+          "title": "Lesson 3",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "o Luís",
+              "answer": "Luis",
+              "words": [
+                "Luis",
+                "good",
+                "and"
+              ],
+              "id": "portuguese_duke_20"
+            }
+          ]
+        }
+      ]
     }
   ],
   "lang": "pt-BR"

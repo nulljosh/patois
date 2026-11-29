@@ -1,19 +1,21 @@
 #!/usr/bin/env python3
-"""Turn Duke's Duolingo lesson log into private Patois packs, one per language.
+"""Ingest Duke's Duolingo lesson log into Patois's language courses.
 
 Duke logs every exercise it solves (prompt, answer, choices) in duke/scripts/lessons*.jsonl.
-This dedupes them, writes Patois packs to content/duke/, and lists them under the
-"From Duke" tab in content/catalog.json. Rerun after Duke has played more, then deploy.
+This dedupes them and appends them as units (ids `duke1`, `duke2`, ...) to the matching
+content/courses/<language>.json, creating the course and its Languages catalog entry when Patois
+has none. Held-off Tatoeba packs are replaced by the Duke units alone (Duolingo's sentences are
+checked; the Tatoeba ones were not). Rerunnable: old duke units are dropped first. Then deploy.
 
   python3 scripts/duke-packs.py
 """
 import glob, gzip, json, os, random
 
 DUKE = os.path.join(os.path.dirname(__file__), "../../duke/scripts")
-OUT = os.path.join(os.path.dirname(__file__), "../content/duke")
+COURSES = os.path.join(os.path.dirname(__file__), "../content/courses")
 CATALOG = os.path.join(os.path.dirname(__file__), "../content/catalog.json")
 PER_LESSON, PER_UNIT = 10, 10
-CAP = 3000  # ponytail: newest 3000 per language keeps a pack ~1MB; raise if the skill tree copes
+CAP = 3000  # ponytail: newest 3000 per language adds 30 units and ~1MB; raise if the skill tree copes
 NAMES = {"es": "Spanish", "fr": "French", "de": "German", "it": "Italian", "pt": "Portuguese", "ja": "Japanese",
          "zh": "Chinese", "ko": "Korean", "ru": "Russian", "ar": "Arabic", "hi": "Hindi", "nl": "Dutch",
          "sv": "Swedish", "tr": "Turkish", "el": "Greek", "pl": "Polish", "cy": "Welsh", "ga": "Irish",
@@ -76,34 +78,49 @@ def build():
             continue
         key = (r.get("prompt"), r.get("answer"), json.dumps(r.get("pairs")))
         by_lang.setdefault(c, {})[key] = r  # dict keeps first-seen order; re-seen rows keep their slot
-    os.makedirs(OUT, exist_ok=True)
-    index = []
+    with open(CATALOG) as fh:
+        cat = json.load(fh)
+    cat["categories"].pop("duke", None)
+    listed = cat["categories"]["languages"]["subjects"]
+    by_name = {x["name"]: x for x in listed}
+    total = 0
     for c, seen in sorted(by_lang.items()):
         recent = list(seen.values())[-CAP:][::-1]  # newest first
         answers = [r["answer"] for r in recent if r.get("answer") and r.get("via", "").startswith("type")]
         exs = [e for e in (exercise(r, answers) for r in recent) if e]
         if not exs:
             continue
-        sid = f"duke_{c}"
+        name = NAMES[c]
+        sid = by_name[name]["id"] if name in by_name else name.lower().replace(" ", "_")
+        path = f"{COURSES}/{sid}.json"
+        pack = json.load(open(path)) if os.path.exists(path) else {}
+        if name not in by_name:
+            pack["units"] = []  # new course, or a held-off Tatoeba pack: Duke's checked sentences only
+        units = [u for u in pack.get("units", []) if not u["id"].startswith("duke")]
         for i, e in enumerate(exs):
-            e["id"] = f"{sid}_{i}"
+            e["id"] = f"{sid}_duke_{i}"
         lessons = [exs[i:i + PER_LESSON] for i in range(0, len(exs), PER_LESSON)]
-        units = [{"id": f"u{u + 1}", "title": f"Set {u + 1}",
-                  "lessons": [{"id": f"u{u + 1}l{j + 1}", "title": f"Lesson {u * PER_UNIT + j + 1}", "exercises": ex}
-                              for j, ex in enumerate(lessons[u * PER_UNIT:(u + 1) * PER_UNIT])]}
-                 for u in range((len(lessons) + PER_UNIT - 1) // PER_UNIT)]
-        pack = {"id": sid, "name": f"{NAMES[c]} (from Duke)", "category": "duke", "units": units}
-        with open(f"{OUT}/{c}.json", "w") as fh:
-            json.dump(pack, fh, ensure_ascii=False, separators=(",", ":"))
-        index.append({"id": sid, "name": NAMES[c], "icon": "fa-solid fa-robot", "level": f"{len(exs)} exercises",
-                      "packPath": f"/content/duke/{c}.json"})
-    with open(CATALOG) as fh:
-        cat = json.load(fh)
-    cat["categories"]["duke"] = {"title": "From Duke", "subjects": index}
+        for u in range((len(lessons) + PER_UNIT - 1) // PER_UNIT):
+            units.append({"id": f"duke{u + 1}", "title": f"Practice {u + 1}",
+                          "lessons": [{"id": f"duke{u + 1}l{j + 1}", "title": f"Lesson {u * PER_UNIT + j + 1}", "exercises": ex}
+                                      for j, ex in enumerate(lessons[u * PER_UNIT:(u + 1) * PER_UNIT])]})
+        pack.update({"id": sid, "name": name, "category": "languages", "units": units})
+        pack.setdefault("icon", "fa-solid fa-language")
+        pack.setdefault("level", "Beginner to Intermediate")
+        pack.setdefault("lang", c)
+        pack["version"] = pack.get("version", 0) + 1
+        with open(path, "w") as fh:
+            json.dump(pack, fh, ensure_ascii=False, indent=2)
+            fh.write("\n")
+        if name not in by_name:
+            by_name[name] = {"id": sid, "name": name, "icon": pack["icon"], "level": pack["level"],
+                             "packPath": f"/content/courses/{sid}.json", "lang": pack["lang"]}
+            listed.append(by_name[name])
+        total += len(exs)
     with open(CATALOG, "w") as fh:
         json.dump(cat, fh, ensure_ascii=False, indent=2)
         fh.write("\n")
-    return index
+    return total
 
 
 def selfcheck():
@@ -120,5 +137,4 @@ def selfcheck():
 
 if __name__ == "__main__":
     selfcheck()
-    idx = build()
-    print(f"{len(idx)} packs, {sum(int(i['level'].split()[0]) for i in idx)} exercises -> content/duke/")
+    print(f"{build()} Duke exercises merged into content/courses/")

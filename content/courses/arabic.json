@@ -4,7 +4,7 @@
   "category": "languages",
   "icon": "fa-solid fa-earth-africa",
   "level": "Beginner",
-  "version": 6,
+  "version": 7,
   "units": [
     {
       "id": "u1",
@@ -2830,6 +2830,181 @@
           "I'm the doctor.",
           "أنا هو الطّبيب."
         ]
+      ]
+    },
+    {
+      "id": "duke1",
+      "title": "Practice 1",
+      "lessons": [
+        {
+          "id": "duke1l1",
+          "title": "Lesson 1",
+          "exercises": [
+            {
+              "type": "translation",
+              "question": "hal",
+              "answer": "هَل",
+              "choices": [
+                "نَهَل",
+                "هَرُح",
+                "حَل",
+                "هَل"
+              ],
+              "id": "arabic_duke_0"
+            },
+            {
+              "type": "translation",
+              "question": "حَمة",
+              "answer": "hama",
+              "choices": [
+                "hal",
+                "hama",
+                "nahal"
+              ],
+              "id": "arabic_duke_1"
+            },
+            {
+              "type": "translation",
+              "question": "هَل",
+              "answer": "hal",
+              "choices": [
+                "nahal",
+                "hal"
+              ],
+              "id": "arabic_duke_2"
+            },
+            {
+              "type": "translation",
+              "question": "nahal",
+              "answer": "نَهَل",
+              "choices": [
+                "حَل",
+                "هَمزة",
+                "نَهَل",
+                "حَمة"
+              ],
+              "id": "arabic_duke_3"
+            },
+            {
+              "type": "translation",
+              "question": "hamza",
+              "answer": "هَمزة",
+              "choices": [
+                "نَحَل",
+                "نَهَل",
+                "حَل",
+                "هَمزة"
+              ],
+              "id": "arabic_duke_4"
+            },
+            {
+              "type": "translation",
+              "question": "هَمزة",
+              "answer": "hamza",
+              "choices": [
+                "hama",
+                "haruh",
+                "hamza"
+              ],
+              "id": "arabic_duke_5"
+            },
+            {
+              "type": "translation",
+              "question": "haruH",
+              "answer": "هَرُح",
+              "choices": [
+                "هَل",
+                "نَحَل",
+                "حَمة",
+                "هَرُح"
+              ],
+              "id": "arabic_duke_6"
+            },
+            {
+              "type": "translation",
+              "question": "naHal",
+              "answer": "نَحَل",
+              "choices": [
+                "حَل",
+                "نَحَل",
+                "هَل",
+                "هَرُح"
+              ],
+              "id": "arabic_duke_7"
+            },
+            {
+              "type": "translation",
+              "question": "حَل",
+              "answer": "hal",
+              "choices": [
+                "nahal",
+                "hal"
+              ],
+              "id": "arabic_duke_8"
+            },
+            {
+              "type": "translation",
+              "question": "نَحَل",
+              "answer": "nahal",
+              "choices": [
+                "nahal",
+                "hal"
+              ],
+              "id": "arabic_duke_9"
+            }
+          ]
+        },
+        {
+          "id": "duke1l2",
+          "title": "Lesson 2",
+          "exercises": [
+            {
+              "type": "translation",
+              "question": "Hal",
+              "answer": "حَل",
+              "choices": [
+                "حَل",
+                "هَل",
+                "نَحَل",
+                "حَمة"
+              ],
+              "id": "arabic_duke_10"
+            },
+            {
+              "type": "translation",
+              "question": "هَرُح",
+              "answer": "haruh",
+              "choices": [
+                "hamza",
+                "hama",
+                "haruh"
+              ],
+              "id": "arabic_duke_11"
+            },
+            {
+              "type": "translation",
+              "question": "Hama",
+              "answer": "حَمة",
+              "choices": [
+                "حَمة",
+                "هَمزة",
+                "نَحَل",
+                "هَرُح"
+              ],
+              "id": "arabic_duke_12"
+            },
+            {
+              "type": "translation",
+              "question": "نَهَل",
+              "answer": "nahal",
+              "choices": [
+                "nahal",
+                "hal"
+              ],
+              "id": "arabic_duke_13"
+            }
+          ]
+        }
       ]
     }
   ],

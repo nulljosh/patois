@@ -4,7 +4,7 @@
   "category": "languages",
   "icon": "fa-solid fa-earth-europe",
   "level": "Beginner",
-  "version": 7,
+  "version": 8,
   "units": [
     {
       "id": "u1",
@@ -3439,6 +3439,5477 @@
           "Are you like her?",
           "Вы как она?"
         ]
+      ]
+    },
+    {
+      "id": "duke1",
+      "title": "Practice 1",
+      "lessons": [
+        {
+          "id": "duke1l1",
+          "title": "Lesson 1",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Моя девушка живёт на этой улице.",
+              "answer": "My girlfriend lives on this street.",
+              "words": [
+                "on",
+                "lives",
+                "not",
+                "america",
+                "now",
+                "girlfriend",
+                "this",
+                "street.",
+                "My",
+                "they"
+              ],
+              "id": "russian_duke_0"
+            },
+            {
+              "type": "sentence",
+              "question": "У вас одна минута.",
+              "answer": "You have one minute.",
+              "words": [
+                "him",
+                "thirty",
+                "one",
+                "You",
+                "have",
+                "minute.",
+                "eight"
+              ],
+              "id": "russian_duke_1"
+            },
+            {
+              "type": "sentence",
+              "question": "Моя машина стоит на улице.",
+              "answer": "My car is on the street.",
+              "words": [
+                "street.",
+                "bag",
+                "My",
+                "car",
+                "place",
+                "is",
+                "lying",
+                "passport",
+                "on",
+                "the"
+              ],
+              "id": "russian_duke_2"
+            },
+            {
+              "type": "sentence",
+              "question": "Мой дом на этой улице.",
+              "answer": "My house is on this street.",
+              "words": [
+                "on",
+                "white",
+                "this",
+                "is",
+                "the",
+                "russia",
+                "My",
+                "house",
+                "germany",
+                "street."
+              ],
+              "id": "russian_duke_3"
+            },
+            {
+              "type": "sentence",
+              "question": "These rooms are mine.",
+              "answer": "Эти комнаты - мои.",
+              "words": [
+                "аэропорту",
+                "у",
+                "Эти",
+                "комнаты",
+                "опаздываешь",
+                "мои.",
+                "-"
+              ],
+              "id": "russian_duke_4"
+            },
+            {
+              "type": "sentence",
+              "question": "В этом доме четыре комнаты.",
+              "answer": "There are four rooms in this house.",
+              "words": [
+                "are",
+                "in",
+                "There",
+                "house.",
+                "rooms",
+                "this",
+                "am",
+                "soft",
+                "such",
+                "don't",
+                "four"
+              ],
+              "id": "russian_duke_5"
+            },
+            {
+              "type": "sentence",
+              "question": "Мы выбрали чёрную кошку.",
+              "answer": "We chose the black cat.",
+              "words": [
+                "cat.",
+                "black",
+                "chose",
+                "taxi",
+                "the",
+                "We",
+                "should",
+                "do"
+              ],
+              "id": "russian_duke_6"
+            },
+            {
+              "type": "sentence",
+              "question": "Мой сын потерял свою игрушку.",
+              "answer": "My son lost his toy.",
+              "words": [
+                "his",
+                "maria",
+                "My",
+                "lost",
+                "son",
+                "keys",
+                "toy.",
+                "was",
+                "house"
+              ],
+              "id": "russian_duke_7"
+            },
+            {
+              "type": "sentence",
+              "question": "Она не ест шоколад.",
+              "answer": "She does not eat chocolate.",
+              "words": [
+                "does",
+                "chocolate.",
+                "who",
+                "She",
+                "not",
+                "apple",
+                "don't",
+                "eat"
+              ],
+              "id": "russian_duke_8"
+            },
+            {
+              "type": "sentence",
+              "question": "площадь треугольника",
+              "answer": "the area of the triangle",
+              "words": [
+                "find",
+                "the",
+                "area",
+                "of",
+                "four",
+                "green",
+                "triangle",
+                "small",
+                "the"
+              ],
+              "id": "russian_duke_9"
+            }
+          ]
+        },
+        {
+          "id": "duke1l2",
+          "title": "Lesson 2",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "I need to find a big triangular box.",
+              "answer": "Мне нужно найти большую треугольную коробку.",
+              "words": [
+                "Мне",
+                "сок",
+                "слово",
+                "по-немецки",
+                "коробку.",
+                "найти",
+                "большую",
+                "треугольную",
+                "может",
+                "нужно"
+              ],
+              "id": "russian_duke_10"
+            },
+            {
+              "type": "cloze",
+              "question": "Мне нужно найти большую ___ коробку.",
+              "answer": "треугольную",
+              "choices": [
+                "треугольное",
+                "треугольную",
+                "треугольная"
+              ],
+              "id": "russian_duke_11"
+            },
+            {
+              "type": "sentence",
+              "question": "Мне нужно найти большую треугольную коробку.",
+              "answer": "I need to find a big triangular box.",
+              "words": [
+                "to",
+                "triangular",
+                "I",
+                "need",
+                "find",
+                "round",
+                "been",
+                "has",
+                "square",
+                "big",
+                "a",
+                "box."
+              ],
+              "id": "russian_duke_12"
+            },
+            {
+              "type": "sentence",
+              "question": "Эта фигура называется \"треугольник\".",
+              "answer": "This shape is called a \"triangle\".",
+              "words": [
+                "pencil",
+                "begin",
+                "This",
+                "shape",
+                "circles",
+                "a",
+                "\"triangle\".",
+                "triangle",
+                "called",
+                "is"
+              ],
+              "id": "russian_duke_13"
+            },
+            {
+              "type": "sentence",
+              "question": "Какая это фигура?",
+              "answer": "What shape is it?",
+              "words": [
+                "teacher",
+                "do",
+                "What",
+                "it?",
+                "triangle",
+                "and",
+                "is",
+                "shape"
+              ],
+              "id": "russian_duke_14"
+            },
+            {
+              "type": "sentence",
+              "question": "Пожалуйста, купи шоколад.",
+              "answer": "Please, buy chocolate.",
+              "words": [
+                "dessert",
+                "don't",
+                "goodbye",
+                "is",
+                "buy",
+                "Please,",
+                "chocolate."
+              ],
+              "id": "russian_duke_15"
+            },
+            {
+              "type": "sentence",
+              "question": "Я хочу шоколад.",
+              "answer": "I want chocolate.",
+              "words": [
+                "want",
+                "I",
+                "fish",
+                "boil",
+                "chocolate.",
+                "need"
+              ],
+              "id": "russian_duke_16"
+            },
+            {
+              "type": "sentence",
+              "question": "Mom learned what cats I like.",
+              "answer": "Мама узнала, какие мне нравятся кошки.",
+              "words": [
+                "какие",
+                "едет",
+                "директор",
+                "кошки.",
+                "говорить",
+                "свой",
+                "мне",
+                "Мама",
+                "нравятся",
+                "узнала,"
+              ],
+              "id": "russian_duke_17"
+            },
+            {
+              "type": "sentence",
+              "question": "Что ты узнала?",
+              "answer": "What have you learned?",
+              "words": [
+                "learned?",
+                "candy",
+                "this",
+                "forgot",
+                "you",
+                "have",
+                "What",
+                "grandfather"
+              ],
+              "id": "russian_duke_18"
+            },
+            {
+              "type": "sentence",
+              "question": "Нам надо помыть вилки.",
+              "answer": "We need to wash the forks.",
+              "words": [
+                "wash",
+                "are",
+                "my",
+                "of",
+                "have",
+                "We",
+                "to",
+                "need",
+                "forks.",
+                "the"
+              ],
+              "id": "russian_duke_19"
+            }
+          ]
+        },
+        {
+          "id": "duke1l3",
+          "title": "Lesson 3",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Could you wash the knives and forks?",
+              "answer": "Можете помыть ножи и вилки?",
+              "words": [
+                "ножи",
+                "вилки?",
+                "да",
+                "и",
+                "помыть",
+                "кошки",
+                "мой",
+                "Можете"
+              ],
+              "id": "russian_duke_20"
+            },
+            {
+              "type": "sentence",
+              "question": "Можете помыть ножи и вилки?",
+              "answer": "Could you wash the knives and forks?",
+              "words": [
+                "fish",
+                "Could",
+                "you",
+                "the",
+                "knives",
+                "wash",
+                "give",
+                "and",
+                "forks?",
+                "both",
+                "your name is"
+              ],
+              "id": "russian_duke_21"
+            },
+            {
+              "type": "sentence",
+              "question": "the great Volga river",
+              "answer": "великая река Волга",
+              "words": [
+                "Волга",
+                "отчество",
+                "нашем",
+                "река",
+                "великая",
+                "тридцать"
+              ],
+              "id": "russian_duke_22"
+            },
+            {
+              "type": "sentence",
+              "question": "This is the price in Russian rubles.",
+              "answer": "Это цена в российских рублях.",
+              "words": [
+                "дом",
+                "рублях.",
+                "российских",
+                "в",
+                "круто",
+                "цена",
+                "Это",
+                "деревянный",
+                "иван"
+              ],
+              "id": "russian_duke_23"
+            },
+            {
+              "type": "sentence",
+              "question": "Иван — это имя, Иванович — это отчество.",
+              "answer": "Ivan is the name, Ivanovich is the patronymic.",
+              "words": [
+                "outside",
+                "the",
+                "or",
+                "islands",
+                "patronymic.",
+                "Ivanovich",
+                "is",
+                "the",
+                "name,",
+                "Ivan",
+                "is"
+              ],
+              "id": "russian_duke_24"
+            },
+            {
+              "type": "sentence",
+              "question": "Волга — самая длинная река в Европе.",
+              "answer": "The Volga is the longest river in Europe.",
+              "words": [
+                "is",
+                "sandwich",
+                "first",
+                "seagull",
+                "The",
+                "Volga",
+                "river",
+                "longest",
+                "Europe.",
+                "the",
+                "in"
+              ],
+              "id": "russian_duke_25"
+            },
+            {
+              "type": "sentence",
+              "question": "Я — гражданин Российской Федерации, я — россиянин.",
+              "answer": "I am a citizen of the Russian Federation, I am Russian.",
+              "words": [
+                "I",
+                "Federation,",
+                "a",
+                "teaching",
+                "grandma",
+                "Russian",
+                "flag",
+                "am",
+                "Russian.",
+                "the",
+                "am",
+                "I",
+                "of",
+                "here",
+                "citizen"
+              ],
+              "id": "russian_duke_26"
+            },
+            {
+              "type": "sentence",
+              "question": "Кто твой любимый герой из русских народных сказок?",
+              "answer": "Who is your favorite character from Russian folk tales?",
+              "words": [
+                "Russian",
+                "dad",
+                "tales?",
+                "window",
+                "grows",
+                "folk",
+                "from",
+                "is",
+                "eats",
+                "your",
+                "Who",
+                "favorite",
+                "character"
+              ],
+              "id": "russian_duke_27"
+            },
+            {
+              "type": "sentence",
+              "question": "Я не ем икру.",
+              "answer": "I do not eat caviar.",
+              "words": [
+                "I",
+                "mom",
+                "politician",
+                "own",
+                "caviar.",
+                "often",
+                "eat",
+                "not",
+                "do"
+              ],
+              "id": "russian_duke_28"
+            },
+            {
+              "type": "sentence",
+              "question": "У меня на даче много берёз.",
+              "answer": "I have a lot of birches at my dacha.",
+              "words": [
+                "the",
+                "dacha.",
+                "lot",
+                "I",
+                "your",
+                "kazan",
+                "at",
+                "own",
+                "a",
+                "birches",
+                "my",
+                "have",
+                "of"
+              ],
+              "id": "russian_duke_29"
+            }
+          ]
+        },
+        {
+          "id": "duke1l4",
+          "title": "Lesson 4",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "В деревне мы моемся в бане.",
+              "answer": "In the village we wash ourselves in a banya.",
+              "words": [
+                "we",
+                "In",
+                "sister",
+                "musical",
+                "a",
+                "banya.",
+                "the",
+                "wash",
+                "village",
+                "butter",
+                "in",
+                "on",
+                "ourselves"
+              ],
+              "id": "russian_duke_30"
+            },
+            {
+              "type": "sentence",
+              "question": "Ёж живёт в этом парке.",
+              "answer": "The hedgehog lives in this park.",
+              "words": [
+                "evening",
+                "lives",
+                "bear",
+                "The",
+                "this",
+                "hedgehog",
+                "has",
+                "park.",
+                "in"
+              ],
+              "id": "russian_duke_31"
+            },
+            {
+              "type": "sentence",
+              "question": "В парке живёт лиса.",
+              "answer": "A fox lives in the park.",
+              "words": [
+                "A",
+                "fox",
+                "lives",
+                "lions",
+                "park.",
+                "cafe",
+                "snakes",
+                "the",
+                "in"
+              ],
+              "id": "russian_duke_32"
+            },
+            {
+              "type": "sentence",
+              "question": "В парке есть медведь!",
+              "answer": "There is a bear in the park!",
+              "words": [
+                "bear",
+                "the",
+                "park!",
+                "sisters",
+                "is",
+                "in",
+                "lives",
+                "There",
+                "a",
+                "milk"
+              ],
+              "id": "russian_duke_33"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "uncle",
+                  "дядя"
+                ],
+                [
+                  "money",
+                  "деньги"
+                ],
+                [
+                  "people",
+                  "люди"
+                ],
+                [
+                  "carrot",
+                  "морковь"
+                ],
+                [
+                  "without",
+                  "без"
+                ]
+              ],
+              "id": "russian_duke_34"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "magazine",
+                  "журнал"
+                ],
+                [
+                  "people",
+                  "люди"
+                ],
+                [
+                  "husband",
+                  "муж"
+                ],
+                [
+                  "aunt",
+                  "тётя"
+                ],
+                [
+                  "money",
+                  "деньги"
+                ]
+              ],
+              "id": "russian_duke_35"
+            },
+            {
+              "type": "translation",
+              "question": "pig",
+              "answer": "свинья",
+              "choices": [
+                "свинья",
+                "птица",
+                "мышь"
+              ],
+              "id": "russian_duke_36"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "never",
+                  "никогда"
+                ],
+                [
+                  "people",
+                  "люди"
+                ],
+                [
+                  "aunt",
+                  "тётя"
+                ],
+                [
+                  "magazine",
+                  "журнал"
+                ],
+                [
+                  "piano",
+                  "пианино"
+                ]
+              ],
+              "id": "russian_duke_37"
+            },
+            {
+              "type": "translation",
+              "question": "grandson",
+              "answer": "внука",
+              "choices": [
+                "внука",
+                "люди",
+                "пианино"
+              ],
+              "id": "russian_duke_38"
+            },
+            {
+              "type": "sentence",
+              "question": "Мой сын очень хорошо понимает английский.",
+              "answer": "My son understands English very well.",
+              "words": [
+                "does",
+                "son",
+                "My",
+                "well.",
+                "not",
+                "he",
+                "very",
+                "English",
+                "understands"
+              ],
+              "id": "russian_duke_39"
+            }
+          ]
+        },
+        {
+          "id": "duke1l5",
+          "title": "Lesson 5",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "My uncle is my mother's brother.",
+              "answer": "Мой дядя - это брат моей матери.",
+              "words": [
+                "видим",
+                "-",
+                "Мой",
+                "моей",
+                "уже",
+                "это",
+                "мне",
+                "матери.",
+                "брат",
+                "дядя"
+              ],
+              "id": "russian_duke_40"
+            },
+            {
+              "type": "sentence",
+              "question": "He does not have water.",
+              "answer": "У него нет воды.",
+              "words": [
+                "яблоко",
+                "мы",
+                "него",
+                "пьёт",
+                "У",
+                "фильм",
+                "нет",
+                "воды."
+              ],
+              "id": "russian_duke_41"
+            },
+            {
+              "type": "sentence",
+              "question": "У него нет воды.",
+              "answer": "He does not have water.",
+              "words": [
+                "have",
+                "He",
+                "cafe",
+                "not",
+                "sister",
+                "water.",
+                "does",
+                "plan",
+                "pizza"
+              ],
+              "id": "russian_duke_42"
+            },
+            {
+              "type": "sentence",
+              "question": "У мамы есть хлеб?",
+              "answer": "Does Mom have bread?",
+              "words": [
+                "bread?",
+                "the",
+                "have",
+                "Does",
+                "Mom",
+                "taxi",
+                "dad"
+              ],
+              "id": "russian_duke_43"
+            },
+            {
+              "type": "sentence",
+              "question": "У мамы дома есть стол.",
+              "answer": "Mom has a table at home.",
+              "words": [
+                "a",
+                "child",
+                "has",
+                "table",
+                "Mom",
+                "excuse me",
+                "at",
+                "theater",
+                "sister",
+                "home."
+              ],
+              "id": "russian_duke_44"
+            },
+            {
+              "type": "sentence",
+              "question": "Учитель здесь.",
+              "answer": "The teacher is here.",
+              "words": [
+                "bread",
+                "is",
+                "The",
+                "here.",
+                "wine",
+                "teacher",
+                "coffee"
+              ],
+              "id": "russian_duke_45"
+            },
+            {
+              "type": "sentence",
+              "question": "доктор и учитель",
+              "answer": "the doctor and the teacher",
+              "words": [
+                "yes",
+                "the",
+                "actor",
+                "teacher",
+                "the",
+                "doctor",
+                "hi",
+                "and",
+                "welcome"
+              ],
+              "id": "russian_duke_46"
+            },
+            {
+              "type": "sentence",
+              "question": "Кофе здесь?",
+              "answer": "Is the coffee here?",
+              "words": [
+                "nina",
+                "juice",
+                "drink",
+                "the",
+                "coffee",
+                "here?",
+                "Is",
+                "bread"
+              ],
+              "id": "russian_duke_47"
+            },
+            {
+              "type": "sentence",
+              "question": "Александра пьёт кофе?",
+              "answer": "Does Alexandra drink coffee?",
+              "words": [
+                "actor",
+                "drink",
+                "Alexandra",
+                "Does",
+                "coffee?",
+                "anton",
+                "victoria",
+                "victor"
+              ],
+              "id": "russian_duke_48"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "store",
+                  "магазин"
+                ],
+                [
+                  "hare",
+                  "заяц"
+                ],
+                [
+                  "office",
+                  "офис"
+                ],
+                [
+                  "brother",
+                  "брат"
+                ],
+                [
+                  "cow",
+                  "корова"
+                ]
+              ],
+              "id": "russian_duke_49"
+            }
+          ]
+        },
+        {
+          "id": "duke1l6",
+          "title": "Lesson 6",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "заяц и волк",
+              "answer": "a hare and a wolf",
+              "words": [
+                "theater",
+                "on",
+                "and",
+                "wolf",
+                "am",
+                "a",
+                "a",
+                "milk",
+                "hare"
+              ],
+              "id": "russian_duke_50"
+            },
+            {
+              "type": "sentence",
+              "question": "My brother is eating an apple.",
+              "answer": "Мой брат ест яблоко.",
+              "words": [
+                "брат",
+                "мама",
+                "яблоко.",
+                "здесь",
+                "ест",
+                "Мой",
+                "она"
+              ],
+              "id": "russian_duke_51"
+            },
+            {
+              "type": "sentence",
+              "question": "Он мой брат.",
+              "answer": "He is my brother.",
+              "words": [
+                "is",
+                "my",
+                "and",
+                "brother.",
+                "He",
+                "doctor",
+                "plan"
+              ],
+              "id": "russian_duke_52"
+            },
+            {
+              "type": "cloze",
+              "question": "Я ___ сыр.",
+              "answer": "ем",
+              "choices": [
+                "кто",
+                "ем",
+                "ест"
+              ],
+              "id": "russian_duke_53"
+            },
+            {
+              "type": "sentence",
+              "question": "I eat.",
+              "answer": "Я ем.",
+              "words": [
+                "Я",
+                "ем.",
+                "не",
+                "здесь",
+                "учитель",
+                "молоко"
+              ],
+              "id": "russian_duke_54"
+            },
+            {
+              "type": "sentence",
+              "question": "Я ем.",
+              "answer": "I eat.",
+              "words": [
+                "not",
+                "anton",
+                "I",
+                "isn't",
+                "here",
+                "eat."
+              ],
+              "id": "russian_duke_55"
+            },
+            {
+              "type": "sentence",
+              "question": "Билеты здесь.",
+              "answer": "The tickets are here.",
+              "words": [
+                "teacher",
+                "are",
+                "doctor",
+                "here.",
+                "The",
+                "tickets",
+                "our"
+              ],
+              "id": "russian_duke_56"
+            },
+            {
+              "type": "sentence",
+              "question": "У нас нет конфет.",
+              "answer": "We do not have candy.",
+              "words": [
+                "mom",
+                "not",
+                "have",
+                "We",
+                "ice",
+                "candy.",
+                "do",
+                "you"
+              ],
+              "id": "russian_duke_57"
+            },
+            {
+              "type": "sentence",
+              "question": "Извините, у меня нет конфет.",
+              "answer": "Excuse me, I don't have any candy.",
+              "words": [
+                "candy.",
+                "have",
+                "egg",
+                "me,",
+                "wants",
+                "any",
+                "of",
+                "Excuse",
+                "I",
+                "table",
+                "don't"
+              ],
+              "id": "russian_duke_58"
+            },
+            {
+              "type": "sentence",
+              "question": "Это не наши билеты!",
+              "answer": "These aren't our tickets!",
+              "words": [
+                "our",
+                "tickets!",
+                "not",
+                "here's",
+                "These",
+                "teacher",
+                "and",
+                "aren't"
+              ],
+              "id": "russian_duke_59"
+            }
+          ]
+        },
+        {
+          "id": "duke1l7",
+          "title": "Lesson 7",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Марк уже продал свою машину.",
+              "answer": "Mark already sold his car.",
+              "words": [
+                "his",
+                "sell",
+                "already",
+                "Mark",
+                "do",
+                "sold",
+                "car.",
+                "passport"
+              ],
+              "id": "russian_duke_60"
+            },
+            {
+              "type": "sentence",
+              "question": "мои билеты",
+              "answer": "my tickets",
+              "words": [
+                "bank",
+                "my",
+                "aren't",
+                "tickets",
+                "is"
+              ],
+              "id": "russian_duke_61"
+            },
+            {
+              "type": "sentence",
+              "question": "Мой дедушка любит меня.",
+              "answer": "My grandfather loves me.",
+              "words": [
+                "eating",
+                "resting",
+                "show",
+                "nephew",
+                "me.",
+                "loves",
+                "My",
+                "grandfather"
+              ],
+              "id": "russian_duke_62"
+            },
+            {
+              "type": "sentence",
+              "question": "My grandfather loves me.",
+              "answer": "Мой дедушка любит меня.",
+              "words": [
+                "моей",
+                "её",
+                "Мой",
+                "дедушка",
+                "меня.",
+                "тарелке",
+                "любит",
+                "мухи"
+              ],
+              "id": "russian_duke_63"
+            },
+            {
+              "type": "sentence",
+              "question": "Дедушка открывает газету.",
+              "answer": "Grandfather is opening the newspaper.",
+              "words": [
+                "nephews",
+                "your",
+                "is",
+                "the",
+                "opening",
+                "Grandfather",
+                "newspaper.",
+                "dima",
+                "mom"
+              ],
+              "id": "russian_duke_64"
+            },
+            {
+              "type": "sentence",
+              "question": "Мой дедушка сейчас играет на скрипке.",
+              "answer": "My grandfather is playing the violin now.",
+              "words": [
+                "playing",
+                "store",
+                "the",
+                "My",
+                "dad",
+                "violin",
+                "now.",
+                "bed",
+                "grandfather",
+                "lives",
+                "is"
+              ],
+              "id": "russian_duke_65"
+            },
+            {
+              "type": "sentence",
+              "question": "Dima was late to the lecture again.",
+              "answer": "Дима опять опоздал на лекцию.",
+              "words": [
+                "как",
+                "опоздал",
+                "человек",
+                "здесь",
+                "лекцию.",
+                "на",
+                "Дима",
+                "опять"
+              ],
+              "id": "russian_duke_66"
+            },
+            {
+              "type": "sentence",
+              "question": "Он опять бросил в меня мяч.",
+              "answer": "He threw a ball at me again.",
+              "words": [
+                "He",
+                "helped",
+                "a",
+                "ball",
+                "threw",
+                "floor",
+                "water",
+                "again.",
+                "at",
+                "were",
+                "me"
+              ],
+              "id": "russian_duke_67"
+            },
+            {
+              "type": "sentence",
+              "question": "Почему ты опять опоздала на лекцию?",
+              "answer": "Why were you late to the lecture again?",
+              "words": [
+                "the",
+                "discussed",
+                "Why",
+                "you",
+                "was",
+                "students",
+                "late",
+                "were",
+                "to",
+                "lecture",
+                "when",
+                "again?"
+              ],
+              "id": "russian_duke_68"
+            },
+            {
+              "type": "sentence",
+              "question": "I am reading about this street.",
+              "answer": "Я читаю об этой улице.",
+              "words": [
+                "Я",
+                "тарелка",
+                "улице.",
+                "читаю",
+                "об",
+                "живут",
+                "завод",
+                "этой"
+              ],
+              "id": "russian_duke_69"
+            }
+          ]
+        },
+        {
+          "id": "duke1l8",
+          "title": "Lesson 8",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Я узнал об этом сегодня утром.",
+              "answer": "I learned about it this morning.",
+              "words": [
+                "mouse",
+                "about",
+                "morning.",
+                "it",
+                "but",
+                "I",
+                "this",
+                "learned",
+                "too"
+              ],
+              "id": "russian_duke_70"
+            },
+            {
+              "type": "sentence",
+              "question": "Я учусь в юридической академии.",
+              "answer": "I study in a law academy.",
+              "words": [
+                "from",
+                "in",
+                "academy.",
+                "study",
+                "a",
+                "dictionary",
+                "shelf",
+                "law",
+                "I",
+                "to"
+              ],
+              "id": "russian_duke_71"
+            },
+            {
+              "type": "sentence",
+              "question": "На столе лежит лист бумаги.",
+              "answer": "A sheet of paper lies on the desk.",
+              "words": [
+                "the",
+                "lies",
+                "books",
+                "A",
+                "here",
+                "of",
+                "sheet",
+                "we",
+                "desk.",
+                "paper",
+                "on",
+                "there"
+              ],
+              "id": "russian_duke_72"
+            },
+            {
+              "type": "sentence",
+              "question": "На столе лежат листы бумаги и карандаши.",
+              "answer": "There are sheets of paper and pencils on the table.",
+              "words": [
+                "the",
+                "doctor",
+                "There",
+                "on",
+                "table.",
+                "center",
+                "academy",
+                "is",
+                "are",
+                "and",
+                "pencils",
+                "sheets",
+                "of",
+                "paper"
+              ],
+              "id": "russian_duke_73"
+            },
+            {
+              "type": "sentence",
+              "question": "He wants to buy this shirt.",
+              "answer": "Он хочет купить эту рубашку.",
+              "words": [
+                "справа",
+                "кот",
+                "Он",
+                "эту",
+                "купить",
+                "хочет",
+                "как",
+                "рубашку."
+              ],
+              "id": "russian_duke_74"
+            },
+            {
+              "type": "sentence",
+              "question": "Он хочет купить эту рубашку.",
+              "answer": "He wants to buy this shirt.",
+              "words": [
+                "He",
+                "and",
+                "shirt.",
+                "to",
+                "buy",
+                "wants",
+                "this",
+                "overcoat",
+                "bigger"
+              ],
+              "id": "russian_duke_75"
+            },
+            {
+              "type": "sentence",
+              "question": "There are many long poems in this book.",
+              "answer": "В этой книге много длинных стихов.",
+              "words": [
+                "В",
+                "много",
+                "этой",
+                "стихов.",
+                "мысль",
+                "книге",
+                "меня",
+                "купим",
+                "длинных",
+                "не"
+              ],
+              "id": "russian_duke_76"
+            },
+            {
+              "type": "sentence",
+              "question": "В этой книге много длинных стихов.",
+              "answer": "There are many long poems in this book.",
+              "words": [
+                "in",
+                "writing",
+                "poems",
+                "many",
+                "There",
+                "do",
+                "are",
+                "know",
+                "book.",
+                "this",
+                "long"
+              ],
+              "id": "russian_duke_77"
+            },
+            {
+              "type": "sentence",
+              "question": "I like skating.",
+              "answer": "Мне нравится кататься на коньках.",
+              "words": [
+                "кататься",
+                "нравится",
+                "коньках.",
+                "похожи",
+                "главный",
+                "мы",
+                "японцев",
+                "Мне",
+                "на"
+              ],
+              "id": "russian_duke_78"
+            },
+            {
+              "type": "sentence",
+              "question": "Мне нравится кататься на коньках.",
+              "answer": "I like skating.",
+              "words": [
+                "buy",
+                "sister",
+                "I",
+                "like",
+                "skating.",
+                "school",
+                "o'clock"
+              ],
+              "id": "russian_duke_79"
+            }
+          ]
+        },
+        {
+          "id": "duke1l9",
+          "title": "Lesson 9",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Пусть она читает книги.",
+              "answer": "Let her read books.",
+              "words": [
+                "books.",
+                "rice",
+                "my",
+                "her",
+                "have",
+                "Let",
+                "we",
+                "read"
+              ],
+              "id": "russian_duke_80"
+            },
+            {
+              "type": "sentence",
+              "question": "Пусть думает что хочет.",
+              "answer": "Let him think what he wants.",
+              "words": [
+                "him",
+                "what",
+                "apples",
+                "he",
+                "Let",
+                "think",
+                "rice",
+                "wants.",
+                "milk",
+                "to"
+              ],
+              "id": "russian_duke_81"
+            },
+            {
+              "type": "sentence",
+              "question": "У меня нет таких ботинок.",
+              "answer": "I do not have such boots.",
+              "words": [
+                "have",
+                "such",
+                "boots.",
+                "do",
+                "you",
+                "not",
+                "we",
+                "I",
+                "are"
+              ],
+              "id": "russian_duke_82"
+            },
+            {
+              "type": "sentence",
+              "question": "Таня хочет фрукты.",
+              "answer": "Tanya wants fruit.",
+              "words": [
+                "italy",
+                "wants",
+                "fruit.",
+                "Tanya",
+                "has",
+                "bag",
+                "everything"
+              ],
+              "id": "russian_duke_83"
+            },
+            {
+              "type": "sentence",
+              "question": "Я думаю, что Юлия скажет правду.",
+              "answer": "I think that Yulia will tell the truth.",
+              "words": [
+                "I",
+                "where",
+                "better",
+                "how",
+                "that",
+                "the",
+                "will",
+                "Yulia",
+                "think",
+                "truth.",
+                "tell"
+              ],
+              "id": "russian_duke_84"
+            },
+            {
+              "type": "sentence",
+              "question": "Эта студентка любит свою лошадь.",
+              "answer": "This student loves her horse.",
+              "words": [
+                "two",
+                "horse.",
+                "live",
+                "This",
+                "loves",
+                "student",
+                "her",
+                "son",
+                "do"
+              ],
+              "id": "russian_duke_85"
+            },
+            {
+              "type": "sentence",
+              "question": "Она студентка и много учится.",
+              "answer": "She is a student and she studies a lot.",
+              "words": [
+                "and",
+                "student",
+                "a",
+                "She",
+                "a",
+                "she",
+                "is",
+                "please",
+                "lot.",
+                "ahead",
+                "why",
+                "studies"
+              ],
+              "id": "russian_duke_86"
+            },
+            {
+              "type": "sentence",
+              "question": "I need fruit.",
+              "answer": "Мне нужны фрукты.",
+              "words": [
+                "Мне",
+                "быстро",
+                "мамы",
+                "сейчас",
+                "фрукты.",
+                "нужны",
+                "он"
+              ],
+              "id": "russian_duke_87"
+            },
+            {
+              "type": "sentence",
+              "question": "У вас тут есть фрукты?",
+              "answer": "Do you have any fruit here?",
+              "words": [
+                "you",
+                "here?",
+                "fruit",
+                "any",
+                "Do",
+                "have",
+                "water",
+                "has",
+                "morning",
+                "and"
+              ],
+              "id": "russian_duke_88"
+            },
+            {
+              "type": "cloze",
+              "question": "___ туалет",
+              "answer": "женский",
+              "choices": [
+                "женской",
+                "женский",
+                "женского"
+              ],
+              "id": "russian_duke_89"
+            }
+          ]
+        },
+        {
+          "id": "duke1l10",
+          "title": "Lesson 10",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Женский туалет",
+              "answer": "the women's bathroom",
+              "words": [
+                "magazine",
+                "bathroom",
+                "women's",
+                "see",
+                "slow",
+                "the"
+              ],
+              "id": "russian_duke_90"
+            },
+            {
+              "type": "sentence",
+              "question": "женский журнал",
+              "answer": "women's magazine",
+              "words": [
+                "father",
+                "bought",
+                "songs",
+                "women's",
+                "magazine"
+              ],
+              "id": "russian_duke_91"
+            },
+            {
+              "type": "sentence",
+              "question": "В понедельник мы начнём готовиться к экзамену.",
+              "answer": "On Monday we will start preparing for the exam.",
+              "words": [
+                "Monday",
+                "preparing",
+                "for",
+                "will",
+                "start",
+                "what",
+                "On",
+                "exam.",
+                "the",
+                "everything",
+                "not",
+                "we"
+              ],
+              "id": "russian_duke_92"
+            },
+            {
+              "type": "sentence",
+              "question": "This movie has a sad ending.",
+              "answer": "У этого фильма грустный конец.",
+              "words": [
+                "грустный",
+                "девочка",
+                "сыновей",
+                "конец.",
+                "фильма",
+                "этого",
+                "У",
+                "тетради"
+              ],
+              "id": "russian_duke_93"
+            },
+            {
+              "type": "sentence",
+              "question": "У этого фильма грустный конец.",
+              "answer": "This movie has a sad ending.",
+              "words": [
+                "draw",
+                "This",
+                "sad",
+                "movie",
+                "a",
+                "has",
+                "friend",
+                "ending.",
+                "guitar"
+              ],
+              "id": "russian_duke_94"
+            },
+            {
+              "type": "sentence",
+              "question": "Куда летит орёл?",
+              "answer": "Where is the eagle flying?",
+              "words": [
+                "and",
+                "Where",
+                "already",
+                "flying?",
+                "cannot",
+                "is",
+                "the",
+                "eagle",
+                "run"
+              ],
+              "id": "russian_duke_95"
+            },
+            {
+              "type": "sentence",
+              "question": "Where is the eagle flying?",
+              "answer": "Куда летит орёл?",
+              "words": [
+                "Куда",
+                "рассказы",
+                "со",
+                "одевается",
+                "летит",
+                "орёл?"
+              ],
+              "id": "russian_duke_96"
+            },
+            {
+              "type": "sentence",
+              "question": "Этот самолёт летит в Москву.",
+              "answer": "This plane is flying to Moscow.",
+              "words": [
+                "is",
+                "where",
+                "to",
+                "flies",
+                "person",
+                "plane",
+                "can't",
+                "This",
+                "flying",
+                "Moscow."
+              ],
+              "id": "russian_duke_97"
+            },
+            {
+              "type": "sentence",
+              "question": "жёлтая крыша",
+              "answer": "a yellow roof",
+              "words": [
+                "big",
+                "roof",
+                "a",
+                "yellow",
+                "tea",
+                "street",
+                "on"
+              ],
+              "id": "russian_duke_98"
+            },
+            {
+              "type": "sentence",
+              "question": "деревянная крыша",
+              "answer": "wooden roof",
+              "words": [
+                "wooden",
+                "from",
+                "yard",
+                "bought",
+                "roof",
+                "and"
+              ],
+              "id": "russian_duke_99"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duke2",
+      "title": "Practice 2",
+      "lessons": [
+        {
+          "id": "duke2l1",
+          "title": "Lesson 11",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "The soccer players are already at the stadium.",
+              "answer": "Футболисты уже на стадионе.",
+              "words": [
+                "яблоки",
+                "его",
+                "школе",
+                "Футболисты",
+                "на",
+                "стадионе.",
+                "добрый",
+                "уже"
+              ],
+              "id": "russian_duke_100"
+            },
+            {
+              "type": "sentence",
+              "question": "Это не баскетболисты, а футболисты.",
+              "answer": "These are not basketball players, but soccer players.",
+              "words": [
+                "but",
+                "not",
+                "give",
+                "basketball",
+                "players.",
+                "where",
+                "on",
+                "players,",
+                "soccer",
+                "that",
+                "are",
+                "These"
+              ],
+              "id": "russian_duke_101"
+            },
+            {
+              "type": "sentence",
+              "question": "Нет, у неё нет собаки.",
+              "answer": "No, she doesn't have a dog.",
+              "words": [
+                "have",
+                "she",
+                "a",
+                "dog.",
+                "doesn't",
+                "No,",
+                "bird",
+                "girl",
+                "or",
+                "we"
+              ],
+              "id": "russian_duke_102"
+            },
+            {
+              "type": "sentence",
+              "question": "У него нет собаки.",
+              "answer": "He doesn't have a dog.",
+              "words": [
+                "a",
+                "not",
+                "have",
+                "sister",
+                "bird",
+                "He",
+                "doesn't",
+                "dog."
+              ],
+              "id": "russian_duke_103"
+            },
+            {
+              "type": "sentence",
+              "question": "He is drinking tea in the kitchen.",
+              "answer": "Он пьёт чай на кухне.",
+              "words": [
+                "Он",
+                "на",
+                "в",
+                "я",
+                "пьёт",
+                "чай",
+                "задание",
+                "кухне."
+              ],
+              "id": "russian_duke_104"
+            },
+            {
+              "type": "sentence",
+              "question": "Ножи и ложки на кухне.",
+              "answer": "Knives and spoons are in the kitchen.",
+              "words": [
+                "spoons",
+                "the",
+                "playing",
+                "and",
+                "kitchen.",
+                "doctor",
+                "are",
+                "you",
+                "Knives",
+                "is",
+                "in"
+              ],
+              "id": "russian_duke_105"
+            },
+            {
+              "type": "sentence",
+              "question": "Во дворце нет места.",
+              "answer": "There is no room in the palace.",
+              "words": [
+                "There",
+                "the",
+                "in",
+                "shoes",
+                "is",
+                "and",
+                "room",
+                "palace.",
+                "never",
+                "no"
+              ],
+              "id": "russian_duke_106"
+            },
+            {
+              "type": "sentence",
+              "question": "В этой комнате много места.",
+              "answer": "There is lots of room in this room.",
+              "words": [
+                "There",
+                "room",
+                "very",
+                "did",
+                "rent",
+                "lots",
+                "room.",
+                "with",
+                "of",
+                "this",
+                "in",
+                "is"
+              ],
+              "id": "russian_duke_107"
+            },
+            {
+              "type": "sentence",
+              "question": "Это ваши дети?",
+              "answer": "Are these your children?",
+              "words": [
+                "cafe",
+                "mine",
+                "Are",
+                "engineer",
+                "where",
+                "children?",
+                "your",
+                "these"
+              ],
+              "id": "russian_duke_108"
+            },
+            {
+              "type": "sentence",
+              "question": "your horses",
+              "answer": "ваши лошади",
+              "words": [
+                "как дела",
+                "откуда",
+                "здесь",
+                "лошади",
+                "до завтра",
+                "ваши"
+              ],
+              "id": "russian_duke_109"
+            }
+          ]
+        },
+        {
+          "id": "duke2l2",
+          "title": "Lesson 12",
+          "exercises": [
+            {
+              "type": "cloze",
+              "question": "Где ___ тетради?",
+              "answer": "ваши",
+              "choices": [
+                "ваши",
+                "ваш",
+                "вас"
+              ],
+              "id": "russian_duke_110"
+            },
+            {
+              "type": "sentence",
+              "question": "Ваши дети в такси.",
+              "answer": "Your children are in the taxi.",
+              "words": [
+                "taxi.",
+                "where",
+                "children",
+                "Your",
+                "sister",
+                "in",
+                "the",
+                "excuse",
+                "water",
+                "are"
+              ],
+              "id": "russian_duke_111"
+            },
+            {
+              "type": "sentence",
+              "question": "Эти лошади бегут быстро.",
+              "answer": "These horses are running fast.",
+              "words": [
+                "sometimes",
+                "going",
+                "around",
+                "running",
+                "horses",
+                "quick",
+                "are",
+                "These",
+                "fast."
+              ],
+              "id": "russian_duke_112"
+            },
+            {
+              "type": "sentence",
+              "question": "Сметана для салата в холодильнике.",
+              "answer": "Sour cream for the salad is in the refrigerator.",
+              "words": [
+                "cream",
+                "Sour",
+                "christians",
+                "for",
+                "all",
+                "the",
+                "is",
+                "salad",
+                "time",
+                "in",
+                "the",
+                "refrigerator."
+              ],
+              "id": "russian_duke_113"
+            },
+            {
+              "type": "sentence",
+              "question": "Летом я часто езжу на дачу.",
+              "answer": "In summer I often go to my dacha.",
+              "words": [
+                "rarely",
+                "your",
+                "often",
+                "my",
+                "dacha.",
+                "to",
+                "relatives",
+                "I",
+                "bus",
+                "go",
+                "summer",
+                "In"
+              ],
+              "id": "russian_duke_114"
+            },
+            {
+              "type": "sentence",
+              "question": "Он учится в Московском государственном университете.",
+              "answer": "He studies at Moscow State University.",
+              "words": [
+                "new",
+                "cream",
+                "at",
+                "actor",
+                "University.",
+                "Moscow",
+                "He",
+                "State",
+                "studies"
+              ],
+              "id": "russian_duke_115"
+            },
+            {
+              "type": "cloze",
+              "question": "___ делают из молока.",
+              "answer": "сметану",
+              "choices": [
+                "сметаной",
+                "сметана",
+                "сметану"
+              ],
+              "id": "russian_duke_116"
+            },
+            {
+              "type": "sentence",
+              "question": "Мой дальний родственник живёт на Дальнем Востоке.",
+              "answer": "My distant relative lives in the Far East.",
+              "words": [
+                "russian",
+                "in",
+                "distant",
+                "lives",
+                "Far",
+                "the",
+                "My",
+                "father's",
+                "East.",
+                "too",
+                "relative"
+              ],
+              "id": "russian_duke_117"
+            },
+            {
+              "type": "cloze",
+              "question": "Они не ___.",
+              "answer": "россияне",
+              "choices": [
+                "россиянина",
+                "россияне",
+                "россиянка"
+              ],
+              "id": "russian_duke_118"
+            },
+            {
+              "type": "cloze",
+              "question": "У меня на даче много ___.",
+              "answer": "берёз",
+              "choices": [
+                "берёзы",
+                "берёз",
+                "берёза"
+              ],
+              "id": "russian_duke_119"
+            }
+          ]
+        },
+        {
+          "id": "duke2l3",
+          "title": "Lesson 13",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "state language",
+              "answer": "государственный язык",
+              "words": [
+                "всегда",
+                "для",
+                "приговорил",
+                "занят",
+                "государственный",
+                "язык"
+              ],
+              "id": "russian_duke_120"
+            },
+            {
+              "type": "sentence",
+              "question": "the State Flag of the Russian Federation",
+              "answer": "Государственный флаг Российской Федерации",
+              "words": [
+                "парке",
+                "Российской",
+                "них",
+                "ли",
+                "флаг",
+                "день",
+                "Государственный",
+                "Федерации"
+              ],
+              "id": "russian_duke_121"
+            },
+            {
+              "type": "sentence",
+              "question": "Они православные христиане.",
+              "answer": "They are Orthodox Christians.",
+              "words": [
+                "this",
+                "Orthodox",
+                "state",
+                "They",
+                "are",
+                "Christians.",
+                "cook"
+              ],
+              "id": "russian_duke_122"
+            },
+            {
+              "type": "sentence",
+              "question": "Is he Russian?",
+              "answer": "Он россиянин?",
+              "words": [
+                "расследование",
+                "россиянин?",
+                "не",
+                "происхождение",
+                "дочь",
+                "Он"
+              ],
+              "id": "russian_duke_123"
+            },
+            {
+              "type": "sentence",
+              "question": "Кошка съела всю сметану.",
+              "answer": "The cat ate all the sour cream.",
+              "words": [
+                "sour",
+                "russian",
+                "the",
+                "cat",
+                "eat",
+                "university",
+                "ate",
+                "cream.",
+                "sweater",
+                "The",
+                "all"
+              ],
+              "id": "russian_duke_124"
+            },
+            {
+              "type": "sentence",
+              "question": "Российская Федерация",
+              "answer": "the Russian Federation",
+              "words": [
+                "isn't",
+                "the",
+                "city",
+                "Russian",
+                "baikal",
+                "Federation"
+              ],
+              "id": "russian_duke_125"
+            },
+            {
+              "type": "sentence",
+              "question": "Он россиянин?",
+              "answer": "Is he Russian?",
+              "words": [
+                "Is",
+                "Russian?",
+                "he",
+                "grandma",
+                "thank you",
+                "need",
+                "cooking"
+              ],
+              "id": "russian_duke_126"
+            },
+            {
+              "type": "sentence",
+              "question": "Это цена в российских рублях.",
+              "answer": "This is the price in Russian rubles.",
+              "words": [
+                "you",
+                "distant",
+                "price",
+                "is",
+                "citizen",
+                "Russian",
+                "the",
+                "all",
+                "rubles.",
+                "in",
+                "This"
+              ],
+              "id": "russian_duke_127"
+            },
+            {
+              "type": "sentence",
+              "question": "город на Дальнем Востоке",
+              "answer": "a city in the Far East",
+              "words": [
+                "in",
+                "the",
+                "a",
+                "to",
+                "city",
+                "father's",
+                "citizen",
+                "East",
+                "Far",
+                "sciences"
+              ],
+              "id": "russian_duke_128"
+            },
+            {
+              "type": "sentence",
+              "question": "Это самый большой регион Российской Федерации.",
+              "answer": "This is the largest region of the Russian Federation.",
+              "words": [
+                "largest",
+                "the",
+                "thank you",
+                "is",
+                "Federation.",
+                "of",
+                "teacher",
+                "dinner",
+                "Russian",
+                "drawing",
+                "This",
+                "the",
+                "region"
+              ],
+              "id": "russian_duke_129"
+            }
+          ]
+        },
+        {
+          "id": "duke2l4",
+          "title": "Lesson 14",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "У моих родственников в деревне есть своя баня.",
+              "answer": "My relatives in the village have their own banya.",
+              "words": [
+                "children",
+                "in",
+                "have",
+                "city",
+                "the",
+                "My",
+                "their",
+                "village",
+                "musical",
+                "banya.",
+                "relatives",
+                "own",
+                "child"
+              ],
+              "id": "russian_duke_130"
+            },
+            {
+              "type": "sentence",
+              "question": "Это красная икра.",
+              "answer": "This is red caviar.",
+              "words": [
+                "caviar.",
+                "is",
+                "cheese",
+                "longest",
+                "red",
+                "This",
+                "birch"
+              ],
+              "id": "russian_duke_131"
+            },
+            {
+              "type": "sentence",
+              "question": "В Казани два государственных языка.",
+              "answer": "Kazan has two state languages.",
+              "words": [
+                "Kazan",
+                "state",
+                "has",
+                "table",
+                "buy",
+                "seagull",
+                "two",
+                "languages.",
+                "do"
+              ],
+              "id": "russian_duke_132"
+            },
+            {
+              "type": "sentence",
+              "question": "Казань — это \"третья столица России\".",
+              "answer": "Kazan is the \"Third Capital of Russia\".",
+              "words": [
+                "of",
+                "Capital",
+                "\"Third",
+                "who",
+                "Kazan",
+                "russia",
+                "the",
+                "third",
+                "Russia\".",
+                "is",
+                "tree"
+              ],
+              "id": "russian_duke_133"
+            },
+            {
+              "type": "sentence",
+              "question": "На картине — три берёзы и река.",
+              "answer": "There are three birches and a river in the picture.",
+              "words": [
+                "picture.",
+                "tales",
+                "to",
+                "are",
+                "not",
+                "in",
+                "three",
+                "the",
+                "a",
+                "and",
+                "cheese",
+                "birches",
+                "river",
+                "There"
+              ],
+              "id": "russian_duke_134"
+            },
+            {
+              "type": "sentence",
+              "question": "There are a lot of churches and mosques in Kazan.",
+              "answer": "В Казани много церквей и мечетей.",
+              "words": [
+                "мечетей.",
+                "растёт",
+                "много",
+                "яблоко",
+                "приговорил",
+                "и",
+                "церквей",
+                "Казани",
+                "приготовить",
+                "В"
+              ],
+              "id": "russian_duke_135"
+            },
+            {
+              "type": "sentence",
+              "question": "In the village we wash ourselves in a banya.",
+              "answer": "В деревне мы моемся в бане.",
+              "words": [
+                "бане.",
+                "В",
+                "билет",
+                "завтра",
+                "друзья",
+                "в",
+                "деревне",
+                "надо",
+                "моемся",
+                "мы"
+              ],
+              "id": "russian_duke_136"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "never",
+                  "никогда"
+                ],
+                [
+                  "daughter",
+                  "дочь"
+                ],
+                [
+                  "grandson",
+                  "внука"
+                ],
+                [
+                  "article",
+                  "статья"
+                ],
+                [
+                  "carrot",
+                  "морковь"
+                ]
+              ],
+              "id": "russian_duke_137"
+            },
+            {
+              "type": "cloze",
+              "question": "У ___ дочерей хорошие учителя.",
+              "answer": "моих",
+              "choices": [
+                "моём",
+                "моих",
+                "моей"
+              ],
+              "id": "russian_duke_138"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "husband",
+                  "муж"
+                ],
+                [
+                  "together",
+                  "вместе"
+                ],
+                [
+                  "never",
+                  "никогда"
+                ],
+                [
+                  "soccer",
+                  "футбол"
+                ],
+                [
+                  "tennis",
+                  "теннис"
+                ]
+              ],
+              "id": "russian_duke_139"
+            }
+          ]
+        },
+        {
+          "id": "duke2l5",
+          "title": "Lesson 15",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Нам трудно есть мясо без ножей.",
+              "answer": "It's hard for us to eat meat without knives.",
+              "words": [
+                "to",
+                "without",
+                "for",
+                "eat",
+                "we",
+                "hard",
+                "knives.",
+                "meat",
+                "desks",
+                "It's",
+                "bread",
+                "us"
+              ],
+              "id": "russian_duke_140"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "violin",
+                  "скрипка"
+                ],
+                [
+                  "uncle",
+                  "дядя"
+                ],
+                [
+                  "carrot",
+                  "морковь"
+                ],
+                [
+                  "article",
+                  "статья"
+                ],
+                [
+                  "soccer",
+                  "футбол"
+                ]
+              ],
+              "id": "russian_duke_141"
+            },
+            {
+              "type": "translation",
+              "question": "grandfather",
+              "answer": "дедушка",
+              "choices": [
+                "бабушка",
+                "родители",
+                "дедушка"
+              ],
+              "id": "russian_duke_142"
+            },
+            {
+              "type": "cloze",
+              "question": "У ___ брата дома нет кровати.",
+              "answer": "моего",
+              "choices": [
+                "моей",
+                "мой",
+                "моего"
+              ],
+              "id": "russian_duke_143"
+            },
+            {
+              "type": "sentence",
+              "question": "There is nothing about it in my book.",
+              "answer": "В моей книге ничего об этом нет.",
+              "words": [
+                "я",
+                "В",
+                "об",
+                "нет.",
+                "этом",
+                "ничего",
+                "комната",
+                "моей",
+                "кто",
+                "книге"
+              ],
+              "id": "russian_duke_144"
+            },
+            {
+              "type": "translation",
+              "question": "grandmother",
+              "answer": "бабушка",
+              "choices": [
+                "дедушка",
+                "бабушка",
+                "семья"
+              ],
+              "id": "russian_duke_145"
+            },
+            {
+              "type": "sentence",
+              "question": "Муж и жена очень любят друг друга.",
+              "answer": "The husband and wife love each other very much.",
+              "words": [
+                "forgive",
+                "wife",
+                "mom",
+                "much.",
+                "engineer",
+                "love",
+                "very",
+                "and",
+                "each",
+                "The",
+                "husband",
+                "other"
+              ],
+              "id": "russian_duke_146"
+            },
+            {
+              "type": "translation",
+              "question": "daughter",
+              "answer": "дочь",
+              "choices": [
+                "быстро",
+                "дочь",
+                "баскетбол"
+              ],
+              "id": "russian_duke_147"
+            },
+            {
+              "type": "sentence",
+              "question": "His aunt is his father's sister.",
+              "answer": "Его тётя - сестра его отца.",
+              "words": [
+                "газета",
+                "слева",
+                "тётя",
+                "Его",
+                "сестра",
+                "-",
+                "его",
+                "отца.",
+                "улице"
+              ],
+              "id": "russian_duke_148"
+            },
+            {
+              "type": "translation",
+              "question": "son",
+              "answer": "сын",
+              "choices": [
+                "морковь",
+                "газета",
+                "сын"
+              ],
+              "id": "russian_duke_149"
+            }
+          ]
+        },
+        {
+          "id": "duke2l6",
+          "title": "Lesson 16",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Чья это семья?",
+              "answer": "Whose family is it?",
+              "words": [
+                "family",
+                "our",
+                "piano",
+                "drinking",
+                "Whose",
+                "thank you",
+                "it?",
+                "is"
+              ],
+              "id": "russian_duke_150"
+            },
+            {
+              "type": "translation",
+              "question": "aunt",
+              "answer": "тётя",
+              "choices": [
+                "деньги",
+                "тётя",
+                "статья"
+              ],
+              "id": "russian_duke_151"
+            },
+            {
+              "type": "sentence",
+              "question": "Тут моя улица.",
+              "answer": "My street is here.",
+              "words": [
+                "My",
+                "nothing",
+                "here.",
+                "is",
+                "russia",
+                "street",
+                "poet",
+                "too"
+              ],
+              "id": "russian_duke_152"
+            },
+            {
+              "type": "sentence",
+              "question": "Завтра десятое февраля.",
+              "answer": "Tomorrow is the tenth of February.",
+              "words": [
+                "big",
+                "exercise",
+                "the",
+                "is",
+                "of",
+                "used",
+                "Tomorrow",
+                "tenth",
+                "February.",
+                "was"
+              ],
+              "id": "russian_duke_153"
+            },
+            {
+              "type": "sentence",
+              "question": "Тут у них кровать.",
+              "answer": "Here they have a bed.",
+              "words": [
+                "have",
+                "Here",
+                "brother",
+                "left",
+                "bed.",
+                "a",
+                "they",
+                "bicycle"
+              ],
+              "id": "russian_duke_154"
+            },
+            {
+              "type": "sentence",
+              "question": "I like to have lunch here.",
+              "answer": "Я люблю тут обедать.",
+              "words": [
+                "обедать.",
+                "Я",
+                "люблю",
+                "билеты",
+                "тут",
+                "в",
+                "классической"
+              ],
+              "id": "russian_duke_155"
+            },
+            {
+              "type": "sentence",
+              "question": "Тут ничего нет.",
+              "answer": "There is nothing here.",
+              "words": [
+                "There",
+                "on",
+                "is",
+                "ukraine",
+                "here.",
+                "she",
+                "nothing",
+                "my"
+              ],
+              "id": "russian_duke_156"
+            },
+            {
+              "type": "sentence",
+              "question": "Тут живёт мой брат.",
+              "answer": "My brother lives here.",
+              "words": [
+                "who",
+                "country",
+                "lives",
+                "table",
+                "brother",
+                "My",
+                "here.",
+                "russia"
+              ],
+              "id": "russian_duke_157"
+            },
+            {
+              "type": "sentence",
+              "question": "На столе стоит огромная тарелка.",
+              "answer": "There is a huge plate on the table.",
+              "words": [
+                "who",
+                "There",
+                "very",
+                "store",
+                "the",
+                "novels",
+                "plate",
+                "table.",
+                "a",
+                "on",
+                "is",
+                "huge"
+              ],
+              "id": "russian_duke_158"
+            },
+            {
+              "type": "sentence",
+              "question": "огромная туча",
+              "answer": "a huge rain cloud",
+              "words": [
+                "rain",
+                "player",
+                "doctor",
+                "husband",
+                "a",
+                "huge",
+                "cloud",
+                "do"
+              ],
+              "id": "russian_duke_159"
+            }
+          ]
+        },
+        {
+          "id": "duke2l7",
+          "title": "Lesson 17",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Ну, эта кофточка ничего.",
+              "answer": "Well, this top is not bad.",
+              "words": [
+                "everything",
+                "bad.",
+                "this",
+                "Well,",
+                "top",
+                "jacket",
+                "is",
+                "pencil",
+                "not",
+                "suit"
+              ],
+              "id": "russian_duke_160"
+            },
+            {
+              "type": "sentence",
+              "question": "My skirt is on the chair.",
+              "answer": "Моя юбка на стуле.",
+              "words": [
+                "он",
+                "на",
+                "стуле.",
+                "юбка",
+                "тихо",
+                "вечер",
+                "одежду",
+                "Моя"
+              ],
+              "id": "russian_duke_161"
+            },
+            {
+              "type": "sentence",
+              "question": "Моя юбка на стуле.",
+              "answer": "My skirt is on the chair.",
+              "words": [
+                "My",
+                "the",
+                "chair.",
+                "on",
+                "looking",
+                "what",
+                "skirt",
+                "are",
+                "an",
+                "is"
+              ],
+              "id": "russian_duke_162"
+            },
+            {
+              "type": "sentence",
+              "question": "жёлтая юбка",
+              "answer": "a yellow skirt",
+              "words": [
+                "yellow",
+                "white",
+                "mom",
+                "a",
+                "skirt",
+                "tables",
+                "daughter"
+              ],
+              "id": "russian_duke_163"
+            },
+            {
+              "type": "sentence",
+              "question": "красные цветы",
+              "answer": "red flowers",
+              "words": [
+                "red",
+                "his",
+                "what",
+                "flowers",
+                "healthy",
+                "city"
+              ],
+              "id": "russian_duke_164"
+            },
+            {
+              "type": "sentence",
+              "question": "Which city is he going to?",
+              "answer": "В какой город он едет?",
+              "words": [
+                "вы",
+                "В",
+                "нас",
+                "это",
+                "какой",
+                "он",
+                "город",
+                "едет?"
+              ],
+              "id": "russian_duke_165"
+            },
+            {
+              "type": "sentence",
+              "question": "Какой телефон он хочет?",
+              "answer": "Which phone does he want?",
+              "words": [
+                "new",
+                "want?",
+                "engineer",
+                "it",
+                "Which",
+                "does",
+                "he",
+                "four",
+                "phone"
+              ],
+              "id": "russian_duke_166"
+            },
+            {
+              "type": "sentence",
+              "question": "It is muddy and cold there.",
+              "answer": "Там грязно и холодно.",
+              "words": [
+                "и",
+                "ты",
+                "мой",
+                "Там",
+                "часа",
+                "грязно",
+                "холодно.",
+                "она"
+              ],
+              "id": "russian_duke_167"
+            },
+            {
+              "type": "sentence",
+              "question": "Почему здесь так грязно?",
+              "answer": "Why is it so muddy here?",
+              "words": [
+                "it",
+                "is",
+                "so",
+                "hi",
+                "Why",
+                "muddy",
+                "here?",
+                "of",
+                "how"
+              ],
+              "id": "russian_duke_168"
+            },
+            {
+              "type": "sentence",
+              "question": "Возле реки очень грязно.",
+              "answer": "It is very muddy near the river.",
+              "words": [
+                "she",
+                "the",
+                "is",
+                "near",
+                "muddy",
+                "very",
+                "grow",
+                "It",
+                "river.",
+                "there"
+              ],
+              "id": "russian_duke_169"
+            }
+          ]
+        },
+        {
+          "id": "duke2l8",
+          "title": "Lesson 18",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Victoria is sometimes late for school.",
+              "answer": "Виктория иногда опаздывает в школу.",
+              "words": [
+                "видят",
+                "хочу",
+                "школу.",
+                "вас",
+                "сыр",
+                "в",
+                "иногда",
+                "Виктория",
+                "опаздывает"
+              ],
+              "id": "russian_duke_170"
+            },
+            {
+              "type": "sentence",
+              "question": "Она всегда опаздывает.",
+              "answer": "She is always late.",
+              "words": [
+                "man",
+                "late.",
+                "always",
+                "and",
+                "are",
+                "victoria",
+                "is",
+                "She"
+              ],
+              "id": "russian_duke_171"
+            },
+            {
+              "type": "sentence",
+              "question": "Виктория иногда опаздывает в школу.",
+              "answer": "Victoria is sometimes late for school.",
+              "words": [
+                "school.",
+                "for",
+                "when",
+                "Victoria",
+                "is",
+                "store",
+                "here",
+                "late",
+                "sometimes"
+              ],
+              "id": "russian_duke_172"
+            },
+            {
+              "type": "sentence",
+              "question": "Я хочу такой же велосипед.",
+              "answer": "I want the same bicycle.",
+              "words": [
+                "plan",
+                "this",
+                "go",
+                "bicycle.",
+                "want",
+                "same",
+                "my",
+                "I",
+                "the"
+              ],
+              "id": "russian_duke_173"
+            },
+            {
+              "type": "sentence",
+              "question": "Он купил такой же свитер.",
+              "answer": "He bought the same sweater.",
+              "words": [
+                "the",
+                "writes",
+                "apple",
+                "He",
+                "house",
+                "go",
+                "sweater.",
+                "bought",
+                "same"
+              ],
+              "id": "russian_duke_174"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "why",
+                  "почему"
+                ],
+                [
+                  "when",
+                  "когда"
+                ],
+                [
+                  "writer",
+                  "писатель"
+                ],
+                [
+                  "soccer",
+                  "футбол"
+                ],
+                [
+                  "tennis",
+                  "теннис"
+                ]
+              ],
+              "id": "russian_duke_175"
+            },
+            {
+              "type": "cloze",
+              "question": "Привет, ты здесь до ___?",
+              "answer": "ночи",
+              "choices": [
+                "ночи",
+                "ночь",
+                "свидания"
+              ],
+              "id": "russian_duke_176"
+            },
+            {
+              "type": "sentence",
+              "question": "Юлия играет в теннис?",
+              "answer": "Does Yulia play tennis?",
+              "words": [
+                "tennis?",
+                "to",
+                "book",
+                "Does",
+                "play",
+                "Yulia",
+                "america",
+                "washing"
+              ],
+              "id": "russian_duke_177"
+            },
+            {
+              "type": "sentence",
+              "question": "Do you smoke?",
+              "answer": "Вы курите?",
+              "words": [
+                "Вы",
+                "курят",
+                "ней",
+                "курите?",
+                "иногда"
+              ],
+              "id": "russian_duke_178"
+            },
+            {
+              "type": "sentence",
+              "question": "Вы курите?",
+              "answer": "Do you smoke?",
+              "words": [
+                "smoke?",
+                "magazine",
+                "Do",
+                "and",
+                "sitting",
+                "you"
+              ],
+              "id": "russian_duke_179"
+            }
+          ]
+        },
+        {
+          "id": "duke2l9",
+          "title": "Lesson 19",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Команда проиграла.",
+              "answer": "The team lost.",
+              "words": [
+                "The",
+                "know",
+                "eating",
+                "team",
+                "they",
+                "lost."
+              ],
+              "id": "russian_duke_180"
+            },
+            {
+              "type": "sentence",
+              "question": "В последнее время я поздно завтракаю.",
+              "answer": "Recently, I have my breakfast late.",
+              "words": [
+                "have",
+                "my",
+                "I",
+                "days",
+                "Recently,",
+                "breakfast",
+                "p.m.",
+                "late.",
+                "been"
+              ],
+              "id": "russian_duke_181"
+            },
+            {
+              "type": "sentence",
+              "question": "Can you get up late?",
+              "answer": "Вы можете вставать поздно?",
+              "words": [
+                "можете",
+                "поздно?",
+                "Вы",
+                "вставать",
+                "наш",
+                "надо",
+                "я"
+              ],
+              "id": "russian_duke_182"
+            },
+            {
+              "type": "sentence",
+              "question": "Вы можете вставать поздно?",
+              "answer": "Can you get up late?",
+              "words": [
+                "late?",
+                "up",
+                "home",
+                "often",
+                "you",
+                "new",
+                "Can",
+                "get",
+                "need"
+              ],
+              "id": "russian_duke_183"
+            },
+            {
+              "type": "sentence",
+              "question": "Where is Ivan Chernov?",
+              "answer": "Где Иван Чернов?",
+              "words": [
+                "Чернов?",
+                "ты",
+                "Где",
+                "пилот",
+                "повар",
+                "Иван",
+                "яблоко"
+              ],
+              "id": "russian_duke_184"
+            },
+            {
+              "type": "sentence",
+              "question": "две чашки и одна ложка",
+              "answer": "two cups and one spoon",
+              "words": [
+                "cups",
+                "and",
+                "or",
+                "two",
+                "one",
+                "week",
+                "milk",
+                "teacher",
+                "spoon"
+              ],
+              "id": "russian_duke_185"
+            },
+            {
+              "type": "sentence",
+              "question": "Здравствуйте, Иван.",
+              "answer": "Hello, Ivan.",
+              "words": [
+                "your",
+                "chernov",
+                "where",
+                "Hello,",
+                "Ivan."
+              ],
+              "id": "russian_duke_186"
+            },
+            {
+              "type": "sentence",
+              "question": "Здравствуйте, я Иван Чернов.",
+              "answer": "Hello, I am Ivan Chernov.",
+              "words": [
+                "I",
+                "Hello,",
+                "am",
+                "Ivan",
+                "Chernov.",
+                "excuse",
+                "ivanovna",
+                "actor",
+                "and"
+              ],
+              "id": "russian_duke_187"
+            },
+            {
+              "type": "sentence",
+              "question": "Две ночи или одна ночь?",
+              "answer": "Two nights or one night?",
+              "words": [
+                "hour",
+                "night?",
+                "bird",
+                "or",
+                "one",
+                "backpack",
+                "nights",
+                "Two"
+              ],
+              "id": "russian_duke_188"
+            },
+            {
+              "type": "sentence",
+              "question": "две недели",
+              "answer": "two weeks",
+              "words": [
+                "eating",
+                "guitar",
+                "night",
+                "or",
+                "weeks",
+                "two"
+              ],
+              "id": "russian_duke_189"
+            }
+          ]
+        },
+        {
+          "id": "duke2l10",
+          "title": "Lesson 20",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "On Wednesday she does not need to go to school.",
+              "answer": "В среду ей не надо идти в школу.",
+              "words": [
+                "школу.",
+                "надо",
+                "ей",
+                "в",
+                "В",
+                "выключил",
+                "вчера",
+                "мамы",
+                "идти",
+                "не",
+                "среду"
+              ],
+              "id": "russian_duke_190"
+            },
+            {
+              "type": "sentence",
+              "question": "Мой друг пришёл в среду.",
+              "answer": "My friend came on Wednesday.",
+              "words": [
+                "early",
+                "will",
+                "she",
+                "friend",
+                "Wednesday.",
+                "came",
+                "on",
+                "My",
+                "captain"
+              ],
+              "id": "russian_duke_191"
+            },
+            {
+              "type": "sentence",
+              "question": "Нет, моя школа слева.",
+              "answer": "No, my school is on the left.",
+              "words": [
+                "table",
+                "on",
+                "your",
+                "my",
+                "school",
+                "boris",
+                "is",
+                "No,",
+                "the",
+                "left."
+              ],
+              "id": "russian_duke_192"
+            },
+            {
+              "type": "sentence",
+              "question": "Кто там слева?",
+              "answer": "Who is there on the left?",
+              "words": [
+                "please",
+                "the",
+                "no",
+                "actor",
+                "is",
+                "yulia",
+                "there",
+                "Who",
+                "left?",
+                "on"
+              ],
+              "id": "russian_duke_193"
+            },
+            {
+              "type": "sentence",
+              "question": "Что слева?",
+              "answer": "What is on the left?",
+              "words": [
+                "left?",
+                "What",
+                "the",
+                "your",
+                "child",
+                "korea",
+                "norway",
+                "is",
+                "on"
+              ],
+              "id": "russian_duke_194"
+            },
+            {
+              "type": "sentence",
+              "question": "Кто из Норвегии?",
+              "answer": "Who is from Norway?",
+              "words": [
+                "Who",
+                "captain",
+                "on the left",
+                "dad",
+                "from",
+                "is",
+                "friend",
+                "Norway?"
+              ],
+              "id": "russian_duke_195"
+            },
+            {
+              "type": "sentence",
+              "question": "Я объясняю детям, о чём фильм.",
+              "answer": "I am explaining what the movie is about to the children.",
+              "words": [
+                "towards",
+                "want",
+                "children.",
+                "to",
+                "is",
+                "explaining",
+                "the",
+                "what",
+                "time",
+                "plays",
+                "about",
+                "the",
+                "I",
+                "am",
+                "movie"
+              ],
+              "id": "russian_duke_196"
+            },
+            {
+              "type": "sentence",
+              "question": "Мы идём к реке.",
+              "answer": "We are walking toward the river.",
+              "words": [
+                "We",
+                "will",
+                "from",
+                "the",
+                "river.",
+                "walking",
+                "are",
+                "toward",
+                "tree",
+                "but"
+              ],
+              "id": "russian_duke_197"
+            },
+            {
+              "type": "sentence",
+              "question": "Где ваши братья?",
+              "answer": "Where are your brothers?",
+              "words": [
+                "your",
+                "of course",
+                "Where",
+                "are",
+                "and",
+                "goodbye",
+                "brothers?",
+                "parents'"
+              ],
+              "id": "russian_duke_198"
+            },
+            {
+              "type": "sentence",
+              "question": "Смотрите во всех кинотеатрах страны!",
+              "answer": "See it in every movie theater in the country!",
+              "words": [
+                "closed",
+                "it",
+                "movie",
+                "theater",
+                "every",
+                "See",
+                "in",
+                "in",
+                "good",
+                "country!",
+                "building",
+                "the"
+              ],
+              "id": "russian_duke_199"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duke3",
+      "title": "Practice 3",
+      "lessons": [
+        {
+          "id": "duke3l1",
+          "title": "Lesson 21",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "наши братья и сёстры",
+              "answer": "our brothers and sisters",
+              "words": [
+                "family",
+                "and",
+                "brothers",
+                "victoria",
+                "big",
+                "our",
+                "have",
+                "sisters"
+              ],
+              "id": "russian_duke_200"
+            },
+            {
+              "type": "sentence",
+              "question": "My brothers play piano.",
+              "answer": "Мои братья играют на пианино.",
+              "words": [
+                "яйцо",
+                "пианино.",
+                "на",
+                "Мои",
+                "наше",
+                "братья",
+                "полотенце",
+                "играют"
+              ],
+              "id": "russian_duke_201"
+            },
+            {
+              "type": "sentence",
+              "question": "Ваши братья едят суп.",
+              "answer": "Your brothers are eating soup.",
+              "words": [
+                "eating",
+                "soup.",
+                "their",
+                "mom",
+                "brothers",
+                "like",
+                "juice",
+                "are",
+                "Your"
+              ],
+              "id": "russian_duke_202"
+            },
+            {
+              "type": "sentence",
+              "question": "Мои братья играют на пианино.",
+              "answer": "My brothers play piano.",
+              "words": [
+                "this",
+                "mom",
+                "aunt",
+                "brothers",
+                "play",
+                "piano.",
+                "My",
+                "is"
+              ],
+              "id": "russian_duke_203"
+            },
+            {
+              "type": "sentence",
+              "question": "He threw a ball at me again.",
+              "answer": "Он опять бросил в меня мяч.",
+              "words": [
+                "бросил",
+                "опять",
+                "мне",
+                "девятнадцать",
+                "меня",
+                "дом",
+                "львы",
+                "Он",
+                "мяч.",
+                "в"
+              ],
+              "id": "russian_duke_204"
+            },
+            {
+              "type": "sentence",
+              "question": "Мальчик бросил на пол очки.",
+              "answer": "The boy threw the glasses on the floor.",
+              "words": [
+                "down",
+                "The",
+                "the",
+                "the",
+                "today",
+                "threw",
+                "glasses",
+                "boy",
+                "on",
+                "weather",
+                "in",
+                "floor."
+              ],
+              "id": "russian_duke_205"
+            },
+            {
+              "type": "sentence",
+              "question": "Борис купил яблоки и положил их в сумку.",
+              "answer": "Boris bought apples and put them into the bag.",
+              "words": [
+                "banana",
+                "Boris",
+                "and",
+                "bought",
+                "engineer",
+                "bag.",
+                "mother",
+                "the",
+                "into",
+                "apples",
+                "them",
+                "put"
+              ],
+              "id": "russian_duke_206"
+            },
+            {
+              "type": "sentence",
+              "question": "The teacher gave us little time.",
+              "answer": "Учитель дал нам мало времени.",
+              "words": [
+                "дал",
+                "мало",
+                "наш",
+                "Учитель",
+                "у тебя",
+                "времени.",
+                "нам",
+                "вера"
+              ],
+              "id": "russian_duke_207"
+            },
+            {
+              "type": "sentence",
+              "question": "Учитель дал нам мало времени.",
+              "answer": "The teacher gave us little time.",
+              "words": [
+                "teacher",
+                "us",
+                "keys",
+                "gave",
+                "dima",
+                "are",
+                "The",
+                "little",
+                "time.",
+                "wine"
+              ],
+              "id": "russian_duke_208"
+            },
+            {
+              "type": "sentence",
+              "question": "То, что он сказал, очень хорошо.",
+              "answer": "What he said is very good.",
+              "words": [
+                "he",
+                "speak",
+                "What",
+                "speaks",
+                "said",
+                "very",
+                "thank you",
+                "good.",
+                "fridge",
+                "is"
+              ],
+              "id": "russian_duke_209"
+            }
+          ]
+        },
+        {
+          "id": "duke3l2",
+          "title": "Lesson 22",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Yesterday he learned where the university is.",
+              "answer": "Вчера он узнал, где находится университет.",
+              "words": [
+                "он",
+                "узнал,",
+                "находится",
+                "Вчера",
+                "спасибо",
+                "где",
+                "университет.",
+                "юбка",
+                "новую"
+              ],
+              "id": "russian_duke_210"
+            },
+            {
+              "type": "sentence",
+              "question": "Вчера он узнал, где находится университет.",
+              "answer": "Yesterday he learned where the university is.",
+              "words": [
+                "university",
+                "Yesterday",
+                "better",
+                "girl",
+                "hi",
+                "the",
+                "he",
+                "learned",
+                "where",
+                "is."
+              ],
+              "id": "russian_duke_211"
+            },
+            {
+              "type": "sentence",
+              "question": "Мы поехали в деревню, а потом в Москву.",
+              "answer": "We went to the village, and then to Moscow.",
+              "words": [
+                "to",
+                "to",
+                "and",
+                "today",
+                "village,",
+                "We",
+                "banana",
+                "Moscow.",
+                "went",
+                "the",
+                "go",
+                "then"
+              ],
+              "id": "russian_duke_212"
+            },
+            {
+              "type": "sentence",
+              "question": "Нет, они поехали в Берлин.",
+              "answer": "No, they went to Berlin.",
+              "words": [
+                "they",
+                "went",
+                "this",
+                "Berlin.",
+                "or",
+                "and",
+                "No,",
+                "to",
+                "saint"
+              ],
+              "id": "russian_duke_213"
+            },
+            {
+              "type": "cloze",
+              "question": "Девушка всё ___ и идёт спать.",
+              "answer": "прочитала",
+              "choices": [
+                "прочитала",
+                "прочитало",
+                "прочитал"
+              ],
+              "id": "russian_duke_214"
+            },
+            {
+              "type": "sentence",
+              "question": "Девушка всё прочитала и идёт спать.",
+              "answer": "The girl has read everything and is going to bed.",
+              "words": [
+                "have",
+                "everything",
+                "The",
+                "ten",
+                "read",
+                "bed.",
+                "to",
+                "going",
+                "is",
+                "girl",
+                "good night",
+                "needs",
+                "and",
+                "has"
+              ],
+              "id": "russian_duke_215"
+            },
+            {
+              "type": "sentence",
+              "question": "Сейчас семь часов.",
+              "answer": "It is seven o'clock now.",
+              "words": [
+                "seven",
+                "eight",
+                "well",
+                "o'clock",
+                "to",
+                "is",
+                "years",
+                "It",
+                "now."
+              ],
+              "id": "russian_duke_216"
+            },
+            {
+              "type": "sentence",
+              "question": "five o'clock",
+              "answer": "пять часов",
+              "words": [
+                "германии",
+                "учитель",
+                "пять",
+                "часов",
+                "вопроса",
+                "кого"
+              ],
+              "id": "russian_duke_217"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "carrot",
+                  "морковь"
+                ],
+                [
+                  "article",
+                  "статья"
+                ],
+                [
+                  "window",
+                  "окно"
+                ],
+                [
+                  "never",
+                  "никогда"
+                ],
+                [
+                  "five",
+                  "пять"
+                ]
+              ],
+              "id": "russian_duke_218"
+            },
+            {
+              "type": "sentence",
+              "question": "пять часов",
+              "answer": "five o'clock",
+              "words": [
+                "five",
+                "does",
+                "we",
+                "already",
+                "nine",
+                "o'clock"
+              ],
+              "id": "russian_duke_219"
+            }
+          ]
+        },
+        {
+          "id": "duke3l3",
+          "title": "Lesson 23",
+          "exercises": [
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "mom",
+                  "мама"
+                ],
+                [
+                  "coach",
+                  "тренер"
+                ],
+                [
+                  "engineer",
+                  "инженер"
+                ],
+                [
+                  "musician",
+                  "музыкант"
+                ],
+                [
+                  "teacher",
+                  "учитель"
+                ]
+              ],
+              "id": "russian_duke_220"
+            },
+            {
+              "type": "sentence",
+              "question": "Он тренер.",
+              "answer": "He is a coach.",
+              "words": [
+                "this",
+                "coach.",
+                "friend",
+                "thank you",
+                "a",
+                "is",
+                "He",
+                "my"
+              ],
+              "id": "russian_duke_221"
+            },
+            {
+              "type": "sentence",
+              "question": "тренер",
+              "answer": "a coach",
+              "words": [
+                "a",
+                "musician",
+                "you",
+                "victor",
+                "he",
+                "coach"
+              ],
+              "id": "russian_duke_222"
+            },
+            {
+              "type": "sentence",
+              "question": "I am opening the door.",
+              "answer": "Я открываю дверь.",
+              "words": [
+                "открываю",
+                "зал",
+                "есть",
+                "мои",
+                "дверь.",
+                "Я"
+              ],
+              "id": "russian_duke_223"
+            },
+            {
+              "type": "sentence",
+              "question": "Я открываю дверь.",
+              "answer": "I am opening the door.",
+              "words": [
+                "I",
+                "book",
+                "door.",
+                "am",
+                "girl",
+                "opening",
+                "the",
+                "vanya",
+                "brother"
+              ],
+              "id": "russian_duke_224"
+            },
+            {
+              "type": "sentence",
+              "question": "пять недель",
+              "answer": "five weeks",
+              "words": [
+                "language",
+                "thirty",
+                "five",
+                "so",
+                "weeks",
+                "horses"
+              ],
+              "id": "russian_duke_225"
+            },
+            {
+              "type": "sentence",
+              "question": "Она в театре или в кафе?",
+              "answer": "Is she in the theater or in the cafe?",
+              "words": [
+                "apple",
+                "bed",
+                "the",
+                "Is",
+                "in",
+                "or",
+                "cafe?",
+                "man",
+                "theater",
+                "table",
+                "in",
+                "she",
+                "the"
+              ],
+              "id": "russian_duke_226"
+            },
+            {
+              "type": "sentence",
+              "question": "Он не в театре.",
+              "answer": "He is not in the theater.",
+              "words": [
+                "the",
+                "is",
+                "boston",
+                "minsk",
+                "friend",
+                "He",
+                "in",
+                "not",
+                "my",
+                "theater."
+              ],
+              "id": "russian_duke_227"
+            },
+            {
+              "type": "sentence",
+              "question": "Моя сестра в театре.",
+              "answer": "My sister is in the theater.",
+              "words": [
+                "in",
+                "My",
+                "does",
+                "now",
+                "live",
+                "the",
+                "theater.",
+                "sister",
+                "is"
+              ],
+              "id": "russian_duke_228"
+            },
+            {
+              "type": "sentence",
+              "question": "He came on time.",
+              "answer": "Он пришёл вовремя.",
+              "words": [
+                "пришёл",
+                "чайки",
+                "у",
+                "Он",
+                "вовремя.",
+                "здоровую"
+              ],
+              "id": "russian_duke_229"
+            }
+          ]
+        },
+        {
+          "id": "duke3l4",
+          "title": "Lesson 24",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Он пришёл вовремя.",
+              "answer": "He came on time.",
+              "words": [
+                "you",
+                "actor",
+                "dima",
+                "time.",
+                "came",
+                "He",
+                "on"
+              ],
+              "id": "russian_duke_230"
+            },
+            {
+              "type": "sentence",
+              "question": "Завтра я приду вовремя.",
+              "answer": "Tomorrow I will come on time.",
+              "words": [
+                "saw",
+                "there",
+                "time.",
+                "I",
+                "come",
+                "Tomorrow",
+                "will",
+                "on",
+                "came"
+              ],
+              "id": "russian_duke_231"
+            },
+            {
+              "type": "sentence",
+              "question": "Tomorrow I am leaving for Russia.",
+              "answer": "Завтра я уезжаю в Россию.",
+              "words": [
+                "Россию.",
+                "уезжаю",
+                "хорошие",
+                "Завтра",
+                "большой",
+                "я",
+                "в",
+                "ужин",
+                "сам"
+              ],
+              "id": "russian_duke_232"
+            },
+            {
+              "type": "sentence",
+              "question": "Завтра я уезжаю в Россию.",
+              "answer": "Tomorrow I am leaving for Russia.",
+              "words": [
+                "house",
+                "Tomorrow",
+                "am",
+                "leaving",
+                "children",
+                "time",
+                "for",
+                "bit",
+                "Russia.",
+                "I"
+              ],
+              "id": "russian_duke_233"
+            },
+            {
+              "type": "sentence",
+              "question": "He was looking at the tea.",
+              "answer": "Он смотрел на чай.",
+              "words": [
+                "смотрел",
+                "на",
+                "пробовал",
+                "её",
+                "чай.",
+                "муха",
+                "Он"
+              ],
+              "id": "russian_duke_234"
+            },
+            {
+              "type": "sentence",
+              "question": "Нет, я не смотрел этот фильм.",
+              "answer": "No, I have not watched this movie.",
+              "words": [
+                "my",
+                "movie.",
+                "watched",
+                "teacher",
+                "eight",
+                "No,",
+                "life",
+                "I",
+                "this",
+                "have",
+                "not"
+              ],
+              "id": "russian_duke_235"
+            },
+            {
+              "type": "sentence",
+              "question": "Куда он смотрел?",
+              "answer": "Where was he looking?",
+              "words": [
+                "different",
+                "looking?",
+                "Where",
+                "he",
+                "book",
+                "men",
+                "was"
+              ],
+              "id": "russian_duke_236"
+            },
+            {
+              "type": "sentence",
+              "question": "У вас есть рубашка поменьше?",
+              "answer": "Do you have a smaller shirt?",
+              "words": [
+                "this",
+                "coat",
+                "your",
+                "smaller",
+                "a",
+                "have",
+                "you",
+                "children",
+                "shirt?",
+                "Do"
+              ],
+              "id": "russian_duke_237"
+            },
+            {
+              "type": "sentence",
+              "question": "школа для мальчиков",
+              "answer": "a school for boys",
+              "words": [
+                "town",
+                "boys",
+                "for",
+                "on",
+                "does",
+                "school",
+                "the",
+                "a"
+              ],
+              "id": "russian_duke_238"
+            },
+            {
+              "type": "sentence",
+              "question": "пять мальчиков",
+              "answer": "five boys",
+              "words": [
+                "eight",
+                "boys",
+                "five",
+                "nine",
+                "of"
+              ],
+              "id": "russian_duke_239"
+            }
+          ]
+        },
+        {
+          "id": "duke3l5",
+          "title": "Lesson 25",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Дай мне ключи и я войду в квартиру.",
+              "answer": "Give me the keys and I will enter the apartment.",
+              "words": [
+                "and",
+                "enter",
+                "keys",
+                "it",
+                "will",
+                "Give",
+                "apartment.",
+                "leaving",
+                "the",
+                "the",
+                "me",
+                "I",
+                "is",
+                "taxi"
+              ],
+              "id": "russian_duke_240"
+            },
+            {
+              "type": "sentence",
+              "question": "I previously worked as a translator.",
+              "answer": "Я раньше работала переводчиком.",
+              "words": [
+                "работала",
+                "переводчиком.",
+                "мы",
+                "всех",
+                "раньше",
+                "Я",
+                "люблю",
+                "обедать"
+              ],
+              "id": "russian_duke_241"
+            },
+            {
+              "type": "sentence",
+              "question": "Я раньше работала переводчиком.",
+              "answer": "I previously worked as a translator.",
+              "words": [
+                "where",
+                "translator.",
+                "a",
+                "the",
+                "and",
+                "as",
+                "I",
+                "worked",
+                "previously"
+              ],
+              "id": "russian_duke_242"
+            },
+            {
+              "type": "sentence",
+              "question": "My sister opens the book again.",
+              "answer": "Моя сестра снова открывает книгу.",
+              "words": [
+                "сестры",
+                "открывает",
+                "книгу.",
+                "опаздывает",
+                "них",
+                "снова",
+                "сестра",
+                "Моя"
+              ],
+              "id": "russian_duke_243"
+            },
+            {
+              "type": "sentence",
+              "question": "Девушка снова читает.",
+              "answer": "The girl is reading again.",
+              "words": [
+                "again.",
+                "book",
+                "children",
+                "ball",
+                "sister",
+                "reading",
+                "girl",
+                "is",
+                "The"
+              ],
+              "id": "russian_duke_244"
+            },
+            {
+              "type": "sentence",
+              "question": "Мы снова дома.",
+              "answer": "We are at home again.",
+              "words": [
+                "home",
+                "We",
+                "are",
+                "store",
+                "again.",
+                "at",
+                "person",
+                "play"
+              ],
+              "id": "russian_duke_245"
+            },
+            {
+              "type": "sentence",
+              "question": "Когда-нибудь она тоже будет менеджером.",
+              "answer": "Some day she will be a manager, too.",
+              "words": [
+                "became",
+                "working",
+                "too.",
+                "Some",
+                "school",
+                "want",
+                "manager,",
+                "day",
+                "will",
+                "a",
+                "be",
+                "she"
+              ],
+              "id": "russian_duke_246"
+            },
+            {
+              "type": "sentence",
+              "question": "Да, я хочу быть менеджером.",
+              "answer": "Yes, I want to be the manager.",
+              "words": [
+                "want",
+                "to",
+                "the",
+                "manager.",
+                "be",
+                "politician",
+                "director",
+                "our",
+                "I",
+                "Yes,"
+              ],
+              "id": "russian_duke_247"
+            },
+            {
+              "type": "sentence",
+              "question": "У меня нет пиццы.",
+              "answer": "I do not have a pizza.",
+              "words": [
+                "pizza.",
+                "do",
+                "have",
+                "bird",
+                "I",
+                "a",
+                "not",
+                "goodbye",
+                "don't"
+              ],
+              "id": "russian_duke_248"
+            },
+            {
+              "type": "sentence",
+              "question": "У тебя нет пиццы?",
+              "answer": "Don't you have a pizza?",
+              "words": [
+                "have",
+                "yes",
+                "Don't",
+                "a",
+                "pizza?",
+                "this",
+                "you",
+                "mouse"
+              ],
+              "id": "russian_duke_249"
+            }
+          ]
+        },
+        {
+          "id": "duke3l6",
+          "title": "Lesson 26",
+          "exercises": [
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "teacher",
+                  "учитель"
+                ],
+                [
+                  "doctor",
+                  "доктор"
+                ],
+                [
+                  "and",
+                  "и"
+                ],
+                [
+                  "actor",
+                  "актёр"
+                ],
+                [
+                  "here",
+                  "здесь"
+                ]
+              ],
+              "id": "russian_duke_250"
+            },
+            {
+              "type": "sentence",
+              "question": "Это доктор.",
+              "answer": "This is a doctor.",
+              "words": [
+                "doctor.",
+                "teacher",
+                "a",
+                "maria",
+                "is",
+                "thank you",
+                "This",
+                "here"
+              ],
+              "id": "russian_duke_251"
+            },
+            {
+              "type": "sentence",
+              "question": "Mom has a sister.",
+              "answer": "У мамы есть сестра.",
+              "words": [
+                "есть",
+                "мамы",
+                "У",
+                "вода",
+                "пицца",
+                "сестра.",
+                "наш",
+                "ваша"
+              ],
+              "id": "russian_duke_252"
+            },
+            {
+              "type": "sentence",
+              "question": "У мамы нет брата.",
+              "answer": "Mom does not have a brother.",
+              "words": [
+                "you",
+                "not",
+                "does",
+                "Mom",
+                "duck",
+                "apples",
+                "a",
+                "person",
+                "have",
+                "brother."
+              ],
+              "id": "russian_duke_253"
+            },
+            {
+              "type": "sentence",
+              "question": "У ребёнка есть велосипед.",
+              "answer": "The child has a bicycle.",
+              "words": [
+                "bicycle.",
+                "a",
+                "cats",
+                "has",
+                "evening",
+                "The",
+                "dogs",
+                "apples",
+                "child"
+              ],
+              "id": "russian_duke_254"
+            },
+            {
+              "type": "sentence",
+              "question": "У ребёнка есть сестра.",
+              "answer": "The child has a sister.",
+              "words": [
+                "cafe",
+                "do",
+                "The",
+                "a",
+                "has",
+                "child",
+                "sister.",
+                "dad"
+              ],
+              "id": "russian_duke_255"
+            },
+            {
+              "type": "sentence",
+              "question": "What color is your bag?",
+              "answer": "Какого цвета твоя сумка?",
+              "words": [
+                "твоя",
+                "есть",
+                "Какого",
+                "ждал",
+                "цвета",
+                "сумка?",
+                "мне"
+              ],
+              "id": "russian_duke_256"
+            },
+            {
+              "type": "sentence",
+              "question": "Какого цвета твоя сумка?",
+              "answer": "What color is your bag?",
+              "words": [
+                "the",
+                "your",
+                "What",
+                "is",
+                "composer",
+                "color",
+                "good",
+                "bag?",
+                "red"
+              ],
+              "id": "russian_duke_257"
+            },
+            {
+              "type": "sentence",
+              "question": "Какого цвета свинья?",
+              "answer": "What color is the pig?",
+              "words": [
+                "tree",
+                "What",
+                "color",
+                "music",
+                "the",
+                "pig?",
+                "is",
+                "toy",
+                "window"
+              ],
+              "id": "russian_duke_258"
+            },
+            {
+              "type": "sentence",
+              "question": "You are a ghost. You do not exist!",
+              "answer": "Ты привидение. Ты не существуешь!",
+              "words": [
+                "кислорода",
+                "не",
+                "существуешь!",
+                "этой",
+                "масса",
+                "Ты",
+                "Ты",
+                "привидение."
+              ],
+              "id": "russian_duke_259"
+            }
+          ]
+        },
+        {
+          "id": "duke3l7",
+          "title": "Lesson 27",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Ты привидение. Ты не существуешь!",
+              "answer": "You are a ghost. You do not exist!",
+              "words": [
+                "You",
+                "impression",
+                "not",
+                "often",
+                "a",
+                "are",
+                "ghost.",
+                "exist!",
+                "coach",
+                "You",
+                "do"
+              ],
+              "id": "russian_duke_260"
+            },
+            {
+              "type": "sentence",
+              "question": "Нет, у него нет сестры.",
+              "answer": "No, he doesn't have a sister.",
+              "words": [
+                "house",
+                "No,",
+                "mouse",
+                "man",
+                "sister.",
+                "he",
+                "doesn't",
+                "a",
+                "have"
+              ],
+              "id": "russian_duke_261"
+            },
+            {
+              "type": "sentence",
+              "question": "У неё нет сестры.",
+              "answer": "She does not have a sister.",
+              "words": [
+                "they",
+                "sister.",
+                "banana",
+                "not",
+                "bird",
+                "children",
+                "She",
+                "does",
+                "a",
+                "have"
+              ],
+              "id": "russian_duke_262"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "color",
+                  "цвет"
+                ],
+                [
+                  "February",
+                  "февраль"
+                ],
+                [
+                  "coat",
+                  "пальто"
+                ],
+                [
+                  "April",
+                  "апрель"
+                ],
+                [
+                  "November",
+                  "ноябрь"
+                ]
+              ],
+              "id": "russian_duke_263"
+            },
+            {
+              "type": "sentence",
+              "question": "Какой у тебя любимый цвет?",
+              "answer": "What is your favorite color?",
+              "words": [
+                "What",
+                "your",
+                "only",
+                "beautiful",
+                "favorite",
+                "are",
+                "color?",
+                "is"
+              ],
+              "id": "russian_duke_264"
+            },
+            {
+              "type": "sentence",
+              "question": "В этом городе есть буддисты?",
+              "answer": "Are there Buddhists in this town?",
+              "words": [
+                "there",
+                "this",
+                "cafe",
+                "thinks",
+                "Are",
+                "had",
+                "town?",
+                "Buddhists",
+                "in"
+              ],
+              "id": "russian_duke_265"
+            },
+            {
+              "type": "sentence",
+              "question": "What do buddhists think about death?",
+              "answer": "Что буддисты думают про смерть?",
+              "words": [
+                "часто",
+                "изучают",
+                "про",
+                "строят",
+                "Что",
+                "буддисты",
+                "думают",
+                "смерть?"
+              ],
+              "id": "russian_duke_266"
+            },
+            {
+              "type": "sentence",
+              "question": "В храме поют буддисты.",
+              "answer": "Buddhists are singing in the temple.",
+              "words": [
+                "Buddhists",
+                "singing",
+                "yes",
+                "the",
+                "in",
+                "been",
+                "are",
+                "gods",
+                "temple.",
+                "together"
+              ],
+              "id": "russian_duke_267"
+            },
+            {
+              "type": "sentence",
+              "question": "Yes, the cat is here.",
+              "answer": "Да, кошка здесь.",
+              "words": [
+                "не",
+                "вино",
+                "кошка",
+                "у меня",
+                "Да,",
+                "здесь."
+              ],
+              "id": "russian_duke_268"
+            },
+            {
+              "type": "sentence",
+              "question": "мужчина и кошка",
+              "answer": "a man and a cat",
+              "words": [
+                "man",
+                "doctor",
+                "no",
+                "i",
+                "girl",
+                "cat",
+                "a",
+                "and",
+                "a"
+              ],
+              "id": "russian_duke_269"
+            }
+          ]
+        },
+        {
+          "id": "duke3l8",
+          "title": "Lesson 28",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "You eat apples and drink milk.",
+              "answer": "Ты ешь яблоки и пьёшь молоко.",
+              "words": [
+                "яблоки",
+                "и",
+                "доктор",
+                "моё",
+                "Ты",
+                "пьёшь",
+                "молоко.",
+                "ешь",
+                "нина"
+              ],
+              "id": "russian_duke_270"
+            },
+            {
+              "type": "sentence",
+              "question": "Ты ешь яблоки?",
+              "answer": "Do you eat apples?",
+              "words": [
+                "Do",
+                "the",
+                "apples?",
+                "banana",
+                "you",
+                "children",
+                "eat",
+                "politician"
+              ],
+              "id": "russian_duke_271"
+            },
+            {
+              "type": "sentence",
+              "question": "Он очень любит читать.",
+              "answer": "He likes reading very much.",
+              "words": [
+                "very",
+                "reading",
+                "them",
+                "both",
+                "much.",
+                "likes",
+                "He",
+                "here",
+                "mom"
+              ],
+              "id": "russian_duke_272"
+            },
+            {
+              "type": "sentence",
+              "question": "His girlfriend wants to read.",
+              "answer": "Его девушка хочет читать.",
+              "words": [
+                "читать.",
+                "хочет",
+                "Его",
+                "наши",
+                "стола",
+                "девушка",
+                "тарелки",
+                "такси"
+              ],
+              "id": "russian_duke_273"
+            },
+            {
+              "type": "sentence",
+              "question": "Его девушка хочет читать.",
+              "answer": "His girlfriend wants to read.",
+              "words": [
+                "His",
+                "and",
+                "my",
+                "wants",
+                "girlfriend",
+                "read.",
+                "reading",
+                "to",
+                "mom"
+              ],
+              "id": "russian_duke_274"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "frog",
+                  "лягушка"
+                ],
+                [
+                  "heart",
+                  "сердце"
+                ],
+                [
+                  "puppy",
+                  "щенок"
+                ],
+                [
+                  "finger",
+                  "палец"
+                ],
+                [
+                  "body",
+                  "тело"
+                ]
+              ],
+              "id": "russian_duke_275"
+            },
+            {
+              "type": "sentence",
+              "question": "The frog is jumping.",
+              "answer": "Лягушка прыгает.",
+              "words": [
+                "бабушка",
+                "прыгает.",
+                "дайте",
+                "книгу",
+                "знаешь",
+                "Лягушка"
+              ],
+              "id": "russian_duke_276"
+            },
+            {
+              "type": "sentence",
+              "question": "У моего друга красная лягушка.",
+              "answer": "My friend has a red frog.",
+              "words": [
+                "My",
+                "has",
+                "here",
+                "frog.",
+                "eat",
+                "butterfly",
+                "friend",
+                "a",
+                "red",
+                "jumping"
+              ],
+              "id": "russian_duke_277"
+            },
+            {
+              "type": "sentence",
+              "question": "Ты любишь яблоки?",
+              "answer": "Do you like apples?",
+              "words": [
+                "water",
+                "Do",
+                "like",
+                "my",
+                "you",
+                "apples?",
+                "city"
+              ],
+              "id": "russian_duke_278"
+            },
+            {
+              "type": "sentence",
+              "question": "Do you like apples?",
+              "answer": "Ты любишь яблоки?",
+              "words": [
+                "писать",
+                "нет",
+                "яблоки?",
+                "она",
+                "Ты",
+                "чай",
+                "любишь"
+              ],
+              "id": "russian_duke_279"
+            }
+          ]
+        },
+        {
+          "id": "duke3l9",
+          "title": "Lesson 29",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "Ты любишь чай или кофе?",
+              "answer": "Do you like tea or coffee?",
+              "words": [
+                "boy",
+                "my",
+                "Do",
+                "tea",
+                "coffee?",
+                "at",
+                "apple",
+                "or",
+                "like",
+                "you"
+              ],
+              "id": "russian_duke_280"
+            },
+            {
+              "type": "sentence",
+              "question": "Я не могу спать, потому что тут много комаров.",
+              "answer": "I can't sleep because there are a lot of mosquitoes here.",
+              "words": [
+                "ice",
+                "here.",
+                "can't",
+                "actor",
+                "I",
+                "of",
+                "a",
+                "mosquitoes",
+                "are",
+                "sleep",
+                "there",
+                "doctor",
+                "eat",
+                "because",
+                "lot"
+              ],
+              "id": "russian_duke_281"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "office",
+                  "офис"
+                ],
+                [
+                  "station",
+                  "станция"
+                ],
+                [
+                  "passport",
+                  "паспорт"
+                ],
+                [
+                  "visa",
+                  "виза"
+                ],
+                [
+                  "phone",
+                  "телефон"
+                ]
+              ],
+              "id": "russian_duke_282"
+            },
+            {
+              "type": "sentence",
+              "question": "Your visa is here.",
+              "answer": "Твоя виза здесь.",
+              "words": [
+                "виза",
+                "собаки",
+                "Твоя",
+                "учитель",
+                "здесь.",
+                "яблоки"
+              ],
+              "id": "russian_duke_283"
+            },
+            {
+              "type": "sentence",
+              "question": "Моя виза на столе.",
+              "answer": "My visa is on the table.",
+              "words": [
+                "table.",
+                "visa",
+                "sweater",
+                "horses",
+                "am",
+                "on",
+                "plan",
+                "is",
+                "My",
+                "the"
+              ],
+              "id": "russian_duke_284"
+            },
+            {
+              "type": "sentence",
+              "question": "Katya goes to Berlin every month.",
+              "answer": "Катя ездит в Берлин каждый месяц.",
+              "words": [
+                "каждый",
+                "месяц.",
+                "ваше",
+                "в",
+                "ездит",
+                "магазин",
+                "Берлин",
+                "тот",
+                "Катя"
+              ],
+              "id": "russian_duke_285"
+            },
+            {
+              "type": "sentence",
+              "question": "Я каждый год езжу в Германию.",
+              "answer": "Every year, I go to Germany.",
+              "words": [
+                "go",
+                "to",
+                "actor",
+                "year,",
+                "I",
+                "too",
+                "Every",
+                "or",
+                "twenty",
+                "Germany."
+              ],
+              "id": "russian_duke_286"
+            },
+            {
+              "type": "sentence",
+              "question": "Я хочу хлеб.",
+              "answer": "I want bread.",
+              "words": [
+                "thank",
+                "and",
+                "want",
+                "drink",
+                "bread.",
+                "my",
+                "I"
+              ],
+              "id": "russian_duke_287"
+            },
+            {
+              "type": "sentence",
+              "question": "Я не хочу сок.",
+              "answer": "I do not want juice.",
+              "words": [
+                "want",
+                "not",
+                "juice.",
+                "nina",
+                "welcome",
+                "I",
+                "do",
+                "my"
+              ],
+              "id": "russian_duke_288"
+            },
+            {
+              "type": "sentence",
+              "question": "Я пью из чашки.",
+              "answer": "I drink from a cup.",
+              "words": [
+                "from",
+                "and",
+                "mom",
+                "a",
+                "I",
+                "welcome",
+                "cup.",
+                "drink"
+              ],
+              "id": "russian_duke_289"
+            }
+          ]
+        },
+        {
+          "id": "duke3l10",
+          "title": "Lesson 30",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "В Казани много церквей и мечетей.",
+              "answer": "There are a lot of churches and mosques in Kazan.",
+              "words": [
+                "lot",
+                "birches",
+                "and",
+                "churches",
+                "yourself",
+                "There",
+                "mosques",
+                "of",
+                "Kazan.",
+                "a",
+                "in",
+                "are",
+                "birch"
+              ],
+              "id": "russian_duke_290"
+            },
+            {
+              "type": "sentence",
+              "question": "Возьми с собой бутерброд с сыром.",
+              "answer": "Take an open sandwich with cheese with you.",
+              "words": [
+                "has",
+                "open",
+                "an",
+                "with",
+                "with",
+                "russia",
+                "you.",
+                "playing",
+                "Take",
+                "sandwich",
+                "cheese"
+              ],
+              "id": "russian_duke_291"
+            },
+            {
+              "type": "sentence",
+              "question": "Kazan is a city on the Volga River.",
+              "answer": "Казань — это город на реке Волге.",
+              "words": [
+                "реке",
+                "снова",
+                "это",
+                "город",
+                "Волге.",
+                "млекопитающее",
+                "на",
+                "Казань",
+                "—",
+                "преступник"
+              ],
+              "id": "russian_duke_292"
+            },
+            {
+              "type": "sentence",
+              "question": "Я хочу бутерброд с икрой.",
+              "answer": "I want an open sandwich with caviar.",
+              "words": [
+                "with",
+                "caviar.",
+                "dacha",
+                "volga",
+                "open",
+                "sandwich",
+                "under",
+                "russian",
+                "an",
+                "want",
+                "I"
+              ],
+              "id": "russian_duke_293"
+            },
+            {
+              "type": "sentence",
+              "question": "I have a lot of birches at my dacha.",
+              "answer": "У меня на даче много берёз.",
+              "words": [
+                "на",
+                "им",
+                "даче",
+                "салат",
+                "берёз.",
+                "много",
+                "меня",
+                "живёт",
+                "хочешь",
+                "У"
+              ],
+              "id": "russian_duke_294"
+            },
+            {
+              "type": "sentence",
+              "question": "Иди в баню мыться!",
+              "answer": "Go to a banya to wash yourself!",
+              "words": [
+                "Go",
+                "a",
+                "banya",
+                "state",
+                "year",
+                "wash",
+                "is",
+                "called",
+                "yourself!",
+                "to",
+                "to"
+              ],
+              "id": "russian_duke_295"
+            },
+            {
+              "type": "sentence",
+              "question": "Russian folk musical instruments",
+              "answer": "русские народные музыкальные инструменты",
+              "words": [
+                "нина",
+                "некого",
+                "музыкальные",
+                "русские",
+                "народные",
+                "инструменты",
+                "кусок",
+                "человека"
+              ],
+              "id": "russian_duke_296"
+            },
+            {
+              "type": "sentence",
+              "question": "великая река Волга",
+              "answer": "the great Volga river",
+              "words": [
+                "Volga",
+                "in",
+                "about",
+                "every",
+                "grows",
+                "the",
+                "great",
+                "river"
+              ],
+              "id": "russian_duke_297"
+            },
+            {
+              "type": "sentence",
+              "question": "A white birch grows under my window.",
+              "answer": "Под моим окном растёт белая берёза.",
+              "words": [
+                "берёза.",
+                "учителя",
+                "моим",
+                "Под",
+                "белая",
+                "вода",
+                "здесь",
+                "растёт",
+                "окном",
+                "куча"
+              ],
+              "id": "russian_duke_298"
+            },
+            {
+              "type": "sentence",
+              "question": "Это русская народная сказка о волке и лисе.",
+              "answer": "This is a Russian folk tale about a wolf and a fox.",
+              "words": [
+                "and",
+                "sandwiches",
+                "here",
+                "wolf",
+                "about",
+                "This",
+                "fox.",
+                "a",
+                "a",
+                "tale",
+                "is",
+                "folk",
+                "eat",
+                "a",
+                "Russian",
+                "eats"
+              ],
+              "id": "russian_duke_299"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duke4",
+      "title": "Practice 4",
+      "lessons": [
+        {
+          "id": "duke4l1",
+          "title": "Lesson 31",
+          "exercises": [
+            {
+              "type": "sentence",
+              "question": "There are three birches and a river in the picture.",
+              "answer": "На картине — три берёзы и река.",
+              "words": [
+                "река.",
+                "—",
+                "и",
+                "тело",
+                "картине",
+                "идёт",
+                "для",
+                "ведь",
+                "берёзы",
+                "На",
+                "три"
+              ],
+              "id": "russian_duke_300"
+            },
+            {
+              "type": "sentence",
+              "question": "Футболисты бегают по стадиону.",
+              "answer": "The soccer players are running around the stadium.",
+              "words": [
+                "running",
+                "players",
+                "stadium.",
+                "are",
+                "the",
+                "no",
+                "The",
+                "is",
+                "only",
+                "north",
+                "around",
+                "soccer"
+              ],
+              "id": "russian_duke_301"
+            },
+            {
+              "type": "sentence",
+              "question": "The soccer players are running around the stadium.",
+              "answer": "Футболисты бегают по стадиону.",
+              "words": [
+                "по",
+                "стадиону.",
+                "Футболисты",
+                "марк",
+                "холодильник",
+                "надо",
+                "бегают"
+              ],
+              "id": "russian_duke_302"
+            },
+            {
+              "type": "sentence",
+              "question": "Они бегают только по выходным.",
+              "answer": "They run only on weekends.",
+              "words": [
+                "on",
+                "girl",
+                "They",
+                "morning",
+                "weekends.",
+                "house",
+                "run",
+                "only",
+                "like"
+              ],
+              "id": "russian_duke_303"
+            },
+            {
+              "type": "sentence",
+              "question": "Бабочка летает в саду.",
+              "answer": "The butterfly is flying in the garden.",
+              "words": [
+                "penguins",
+                "is",
+                "without",
+                "the",
+                "were",
+                "garden.",
+                "butterfly",
+                "in",
+                "The",
+                "flying",
+                "store"
+              ],
+              "id": "russian_duke_304"
+            },
+            {
+              "type": "sentence",
+              "question": "Купи куртку, которая дешевле.",
+              "answer": "Buy the jacket which is cheaper.",
+              "words": [
+                "did",
+                "which",
+                "Buy",
+                "paid",
+                "the",
+                "not",
+                "jacket",
+                "cheaper.",
+                "is"
+              ],
+              "id": "russian_duke_305"
+            }
+          ]
+        }
       ]
     }
   ],
