@@ -233,6 +233,23 @@ async function loadCatalog() {
     }
 }
 
+// Private packs built from Duke's Duolingo log by scripts/duke-packs.py. The text is Duolingo's, so they
+// live in jaybulb-api's owner-only duke-packs bucket, never in content/: only the account that owns them sees the tab.
+const PACKS_API = 'https://api.jaybulb.com/storage/duke-packs';
+let dukeToken = null;
+async function loadDukePacks(token) {
+    try {
+        const res = await fetch(`${PACKS_API}/${currentUser.id}/index.json`, { headers: { Authorization: `Bearer ${token}` } });
+        if (!res.ok) return;
+        const subjects = (await res.json()).map((s) => ({ ...s, packPath: `${PACKS_API}/${currentUser.id}/${s.file}` }));
+        if (!subjects.length) return;
+        dukeToken = token;
+        categories.duke = { title: 'From Duke', subjects };
+        const tab = document.querySelector('.category-tab[data-category="duke"]');
+        if (tab) tab.hidden = false;
+    } catch (_) { /* no Duke packs for this account */ }
+}
+
 function findSubjectMeta(subjectId) {
     for (const cat of Object.values(categories)) {
         const found = (cat.subjects || []).find((subject) => subject.id === subjectId);
@@ -262,7 +279,7 @@ async function loadCourse(subjectId) {
     const path = meta && meta.packPath ? meta.packPath : `/content/courses/${subjectId}.json`;
     let pack;
     try {
-        const res = await fetch(path);
+        const res = await fetch(path, path.startsWith(PACKS_API) ? { headers: { Authorization: `Bearer ${dukeToken}` } } : undefined);
         pack = await res.json();
     } catch (_) {
         questions[subjectId] = [];
@@ -296,6 +313,7 @@ async function initializeApp() {
         currentUser = session.user;
         setAuthCookie();
         await hydrateFromDb(session.user.id);
+        await loadDukePacks(session.access_token);
     }
     localProfile = loadProfile();
     if (localProfile) {
