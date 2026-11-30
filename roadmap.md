@@ -653,3 +653,6 @@ The earlier gaps have been addressed:
 - [ ] **Patois**: Patois
   - Inspo
   - Screenshots (not yet read): `notes/attachments/2026-11-23/22928-1.png`
+
+## Ingested 2026-11-29
+- [ ] Make it more interactive
