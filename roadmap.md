@@ -656,3 +656,6 @@ The earlier gaps have been addressed:
 
 ## Ingested 2026-11-29
 - [ ] Make it more interactive
+
+## Ingested 2026-12-07
+- [ ] Add science (chemistry, biology, physics).
