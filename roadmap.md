@@ -659,3 +659,6 @@ The earlier gaps have been addressed:
 
 ## Ingested 2026-12-07
 - [ ] Add science (chemistry, biology, physics).
+
+## Ingested 2026-12-17
+- [ ] (Note "Duke") Ingest the Duolingo math content Duke works through. Duke finishes the math first; see `duke/roadmap.md`.
