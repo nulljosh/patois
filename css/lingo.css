@@ -335,7 +335,7 @@ body {
 
 .profile-pro {
     border: 1px solid var(--border);
-    border-radius: 12px;
+    border-radius: var(--radius-md);
     padding: 16px;
     margin-bottom: 16px;
 }
@@ -349,6 +349,16 @@ body {
     font-size: 0.85rem;
     color: var(--text-secondary);
     margin: 0 0 12px;
+}
+
+.profile-pro .profile-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.profile-pro .auth-feedback:empty {
+    display: none;
 }
 
 .profile-quest {
