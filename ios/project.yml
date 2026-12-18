@@ -115,6 +115,9 @@ targets:
     platform: iOS
     sources:
       - path: UITests
+        excludes: ["*.storekit"]
+      - path: UITests/Patois.storekit   # the plans PaywallTests buys from
+        buildPhase: resources
     dependencies:
       - target: Lingo-iOS
     settings:

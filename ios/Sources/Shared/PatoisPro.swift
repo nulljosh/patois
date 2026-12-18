@@ -93,10 +93,10 @@ struct PatoisProSection: View {
             } else {
                 Button("Get Patois Pro") { showingPlans = true }
                     .accessibilityIdentifier("settingsPro")
+                    .sheet(isPresented: $showingPlans) { PatoisProView(store: store) }   // on the button: on the Section it closes itself
             }
         } footer: {
             Text("Unlimited hearts, and a missed day never breaks your streak. Every lesson is free either way.")
         }
-        .sheet(isPresented: $showingPlans) { PatoisProView(store: store) }
     }
 }
