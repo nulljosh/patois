@@ -5,6 +5,8 @@ import WidgetKit
 final class ContentStore {
     var catalog: Catalog?
     var progress: LingoProgress
+    /// Patois Pro, set by `tracksPro`.
+    var isPro = false
 
     private let progressKey = "lingo.progress"
 
@@ -40,7 +42,7 @@ final class ContentStore {
     }
 
     func recordAnswer(correct: Bool, exerciseId: String, lessonId: String, subjectId: String = "", exercise: Exercise? = nil) {
-        if correct { progress.xp += 10 } else { progress.hearts = max(0, progress.hearts - 1) }
+        if correct { progress.xp += 10 } else if !isPro { progress.hearts = max(0, progress.hearts - 1) }
         updateSrs(exerciseId, correct: correct)
         if let exercise { updateWords(subjectId, exercise, correct: correct) }
         save()
@@ -127,7 +129,8 @@ final class ContentStore {
         guard progress.lastPlayed != today else { return }
         if let prev = fmt.date(from: progress.lastPlayed) {
             let days = Calendar.current.dateComponents([.day], from: prev, to: Date()).day ?? 0
-            progress.streak = days > 1 ? 1 : progress.streak + 1
+            // Pro forgives one missed day, like the web.
+            progress.streak = days > (isPro ? 2 : 1) ? 1 : progress.streak + 1
         } else {
             progress.streak += 1
         }

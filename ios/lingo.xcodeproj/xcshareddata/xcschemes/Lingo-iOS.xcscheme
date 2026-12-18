@@ -35,6 +35,20 @@
                ReferencedContainer = "container:lingo.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "A5346A7628D96B61E84923EA"
+               BuildableName = "Lingo-iOSUITests.xctest"
+               BlueprintName = "Lingo-iOSUITests"
+               ReferencedContainer = "container:lingo.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
       </BuildActionEntries>
    </BuildAction>
    <TestAction
@@ -61,6 +75,17 @@
                BlueprintIdentifier = "791AEA61FF3D5F1F5CB82651"
                BuildableName = "Lingo-iOSTests.xctest"
                BlueprintName = "Lingo-iOSTests"
+               ReferencedContainer = "container:lingo.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "A5346A7628D96B61E84923EA"
+               BuildableName = "Lingo-iOSUITests.xctest"
+               BlueprintName = "Lingo-iOSUITests"
                ReferencedContainer = "container:lingo.xcodeproj">
             </BuildableReference>
          </TestableReference>

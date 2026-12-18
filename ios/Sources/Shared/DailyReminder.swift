@@ -24,6 +24,7 @@ enum DailyReminder {
 
     /// Called after a lesson finishes. First time through asks for permission.
     static func lessonCompleted() {
+        guard NSClassFromString("XCTestCase") == nil else { return }   // a unit test finishes lessons; its prompt would cover the next test's screen
         Task {
             let center = UNUserNotificationCenter.current()
             if await center.notificationSettings().authorizationStatus == .notDetermined {

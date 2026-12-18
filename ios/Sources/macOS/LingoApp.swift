@@ -15,6 +15,7 @@ struct LingoApp: App {
                 }
             }
             .tint(Color(hex: "5B9BD5"))
+            .tracksPro(store, auth: auth)
             // App Review 2.1(a), 2026-08-24: the window launched collapsed to a
             // ~80x160 sliver. Cause was minWidth/minHeight 0 outside the
             // -screenshots flag combined with .contentSize, which sizes the

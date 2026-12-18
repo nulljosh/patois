@@ -17,6 +17,7 @@
 		043518DB37BB15400CD1A0D6 /* vietnamese.json in Resources */ = {isa = PBXBuildFile; fileRef = 340770AC5617610F1867033B /* vietnamese.json */; };
 		045907B630F7999ACB5E5B8C /* korean.json in Resources */ = {isa = PBXBuildFile; fileRef = C1328B3C2F4DE1C280B2CFA8 /* korean.json */; };
 		04AA6F612156E37036CB895F /* databases.json in Resources */ = {isa = PBXBuildFile; fileRef = 4C213E8703F9B0CB69E8BC7E /* databases.json */; };
+		05164192564D6DB15D384A5B /* hawaiian.json in Resources */ = {isa = PBXBuildFile; fileRef = 2583E80A6E8FC231957793C3 /* hawaiian.json */; };
 		059EC4FE2CDEBD15768E9037 /* LingoWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6D04D79CB55B936DBED23841 /* LingoWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		05DFAC68F20B38ECBC983CFC /* philosophy.json in Resources */ = {isa = PBXBuildFile; fileRef = 34136C3515C4AA0EE11F7E2F /* philosophy.json */; };
 		05EB852888C962FB3476F19F /* cobol.json in Resources */ = {isa = PBXBuildFile; fileRef = 176FE48268E90D59FD6D3E27 /* cobol.json */; };
@@ -37,6 +38,7 @@
 		0D025C2626E7791410DEDCAA /* indonesian.json in Resources */ = {isa = PBXBuildFile; fileRef = DEAD5660CE0CF9D6D0E12665 /* indonesian.json */; };
 		0D16EF7668CE60A75D0595A6 /* logic.json in Resources */ = {isa = PBXBuildFile; fileRef = BBBADCF9593A6188D62C99B7 /* logic.json */; };
 		0E1603804ADD8758EB91910E /* ocaml.json in Resources */ = {isa = PBXBuildFile; fileRef = 338D5F568534C0DD7FBABD1C /* ocaml.json */; };
+		0FBEFDBBF928374116CABDC0 /* esperanto.json in Resources */ = {isa = PBXBuildFile; fileRef = 6BD12438DDA8FBA5B9ABE633 /* esperanto.json */; };
 		10D823C14FCF6C57FA545C85 /* georgian.json in Resources */ = {isa = PBXBuildFile; fileRef = 2DD3C3B0B9296C512373DBBE /* georgian.json */; };
 		11F0B4969E2F5CAB19F7B73C /* chip_design.json in Resources */ = {isa = PBXBuildFile; fileRef = 0FA4E89C6B8285B978C29293 /* chip_design.json */; };
 		12AD3247C2E82938B672D017 /* danish.json in Resources */ = {isa = PBXBuildFile; fileRef = 13DBD9CA00FD67F2ACC5067D /* danish.json */; };
@@ -47,10 +49,12 @@
 		13DBA14E7DBBD40A04EA7AFE /* cpp.json in Resources */ = {isa = PBXBuildFile; fileRef = 9BE666DF95E425B711E90081 /* cpp.json */; };
 		144ECDE6B0B3E01B6511E4BB /* circuits.json in Resources */ = {isa = PBXBuildFile; fileRef = 303BD909290616E716B1BB81 /* circuits.json */; };
 		16B74492B79E3EADE9A6B7A2 /* danish.json in Resources */ = {isa = PBXBuildFile; fileRef = 13DBD9CA00FD67F2ACC5067D /* danish.json */; };
+		173B5754C01CA41850C37F90 /* swahili.json in Resources */ = {isa = PBXBuildFile; fileRef = 54600F680C3851FFC361B7C1 /* swahili.json */; };
 		18215C2815635F63BB532AE6 /* compilers.json in Resources */ = {isa = PBXBuildFile; fileRef = 53E050E9BA329512D8FBA196 /* compilers.json */; };
 		187B0E7F16D72A7E9BDA4D98 /* MathGrader.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA94A789464EA1CAB8C0D4F4 /* MathGrader.swift */; };
 		1891E219C6A89705EE258AB2 /* python.json in Resources */ = {isa = PBXBuildFile; fileRef = 2558463843F88D615C200354 /* python.json */; };
 		191CFBEFB079D0A42FF5980B /* clojure.json in Resources */ = {isa = PBXBuildFile; fileRef = 8C019662A8E8712CDD3465A6 /* clojure.json */; };
+		1920D5A45585CF2041516088 /* PaywallTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A501C5A4419E8D0BD1BD9237 /* PaywallTests.swift */; };
 		19580A9F263BBFAFE03F880E /* MathGraderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A7533BFEB53BD26EB032E6 /* MathGraderTests.swift */; };
 		19C20602442A0BD78119316D /* math-equiv.js in Resources */ = {isa = PBXBuildFile; fileRef = 6EB7B7E3260E4E601F88F0E1 /* math-equiv.js */; };
 		1A1CDA93B9DB5E88A822D412 /* klingon.json in Resources */ = {isa = PBXBuildFile; fileRef = E00D65A9F7727B717D951D1C /* klingon.json */; };
@@ -77,9 +81,11 @@
 		2A774FF4C11B11634E823DB6 /* ukrainian.json in Resources */ = {isa = PBXBuildFile; fileRef = 1B9E8EAE281D7009DCF61F6D /* ukrainian.json */; };
 		2AE3890976B28F3D1A73A364 /* typescript.json in Resources */ = {isa = PBXBuildFile; fileRef = 16AF4012656F1B19ED913F7C /* typescript.json */; };
 		2B65281A89034D25A150879B /* geography.json in Resources */ = {isa = PBXBuildFile; fileRef = 36BADF1122486F4DB65F1F78 /* geography.json */; };
+		2D1D33E6893B8AC49154B93D /* navajo.json in Resources */ = {isa = PBXBuildFile; fileRef = 62CD004077B14A0F8874C47B /* navajo.json */; };
 		2E31FF476C7B5F60BDC55179 /* theory_of_computation.json in Resources */ = {isa = PBXBuildFile; fileRef = A4212810B69ABFDEF85EBD48 /* theory_of_computation.json */; };
 		2E951B3242B25D971B78A8ED /* greek.json in Resources */ = {isa = PBXBuildFile; fileRef = DC31FB3B700BC4C08FCD6F69 /* greek.json */; };
 		2ED5FFDAFDD001F321FCEF29 /* physics.json in Resources */ = {isa = PBXBuildFile; fileRef = E9261B0C87E6F1D387DBF0A7 /* physics.json */; };
+		3049B71974BA374A2FBD9B81 /* tagalog.json in Resources */ = {isa = PBXBuildFile; fileRef = F81A2643F9AF8050AA5BC94B /* tagalog.json */; };
 		3081F31BFDC7492F939C1C15 /* rust.json in Resources */ = {isa = PBXBuildFile; fileRef = B47A509557BCADC7E56991E1 /* rust.json */; };
 		3089398528823534E2C259E7 /* linear_algebra.json in Resources */ = {isa = PBXBuildFile; fileRef = 0331E3C0FAC6DD186E906475 /* linear_algebra.json */; };
 		318D50B478829722AD2BE149 /* concurrency.json in Resources */ = {isa = PBXBuildFile; fileRef = D9B6D14C324FDB91FB6197C9 /* concurrency.json */; };
@@ -109,8 +115,10 @@
 		4169FB4E1C7A828D60FBCB43 /* chess.json in Resources */ = {isa = PBXBuildFile; fileRef = 82D1548A44AF9461019E577B /* chess.json */; };
 		42065E2A1395BEDE6AAAAFFE /* arithmetic.json in Resources */ = {isa = PBXBuildFile; fileRef = 31395F36291D691B8F443E99 /* arithmetic.json */; };
 		421C20290C0F8B35FA225771 /* php.json in Resources */ = {isa = PBXBuildFile; fileRef = CDF4299044528991AD4A452A /* php.json */; };
+		42874CFEB4FBF46F7ACA5F45 /* scottish_gaelic.json in Resources */ = {isa = PBXBuildFile; fileRef = E90BE61BC52EC039A7612102 /* scottish_gaelic.json */; };
 		432CFA6BA6868E6999D704DC /* turkish.json in Resources */ = {isa = PBXBuildFile; fileRef = DCFBF1385303DBF60BCAD3DE /* turkish.json */; };
 		442E3036CB5907E72230A7B6 /* astrophysics.json in Resources */ = {isa = PBXBuildFile; fileRef = 6C5DA3EB85AF4C36FC0C74C4 /* astrophysics.json */; };
+		447C39175223BE5BDDF75A3B /* haitian_creole.json in Resources */ = {isa = PBXBuildFile; fileRef = 1325583F57DB3FC11C2BFA79 /* haitian_creole.json */; };
 		45B56A70572DA9B87741C121 /* elixir.json in Resources */ = {isa = PBXBuildFile; fileRef = 07F049EF9F3E2B115ABD7A09 /* elixir.json */; };
 		45F5B2896963EC38EDA0E55E /* storage_devices.json in Resources */ = {isa = PBXBuildFile; fileRef = 1290392C746197D0936B28E2 /* storage_devices.json */; };
 		460607E6F2AFD05FB0EF973C /* csharp.json in Resources */ = {isa = PBXBuildFile; fileRef = 035DA7D9EAECE00879DB5042 /* csharp.json */; };
@@ -126,10 +134,13 @@
 		4EC73EE099FB9880E11646D2 /* italian.json in Resources */ = {isa = PBXBuildFile; fileRef = E96829EFE58B59935649CEA6 /* italian.json */; };
 		4ECF489A147474F5AC270527 /* german.json in Resources */ = {isa = PBXBuildFile; fileRef = 3701094CFDB3AAD051661459 /* german.json */; };
 		4F49103CB511C5FEE8B6672A /* arithmetic.json in Resources */ = {isa = PBXBuildFile; fileRef = 31395F36291D691B8F443E99 /* arithmetic.json */; };
+		507947FC12F7D8E3B1947100 /* esperanto.json in Resources */ = {isa = PBXBuildFile; fileRef = 6BD12438DDA8FBA5B9ABE633 /* esperanto.json */; };
 		50A073AFAEE88E9E2EAC1BEB /* spanish.json in Resources */ = {isa = PBXBuildFile; fileRef = 721FEFF6757512300B8F10FB /* spanish.json */; };
 		50DAC9ABE249CEF3C4CF2CAD /* electromagnetism.json in Resources */ = {isa = PBXBuildFile; fileRef = C9E8CE6B73271792D6355AAD /* electromagnetism.json */; };
+		5192CC5839B909678ED894E4 /* navajo.json in Resources */ = {isa = PBXBuildFile; fileRef = 62CD004077B14A0F8874C47B /* navajo.json */; };
 		5228ED56641373D9692328C8 /* WhatsNewSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBC3AF06A855689B1A2B0129 /* WhatsNewSheet.swift */; };
 		524E1F1C52D0CE265AAECDC9 /* perl.json in Resources */ = {isa = PBXBuildFile; fileRef = CFE4BB77BB544B39584050C1 /* perl.json */; };
+		5264B5E7F822811953AA3B22 /* PatoisPro.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3052E0087972E65742353720 /* PatoisPro.swift */; };
 		52A0A711CBBBFE3BBF73F254 /* fieldbook.json in Resources */ = {isa = PBXBuildFile; fileRef = D9742CB386A264EB10F5B863 /* fieldbook.json */; };
 		533DE048D1F574A4C8CEA9B4 /* geography.json in Resources */ = {isa = PBXBuildFile; fileRef = 36BADF1122486F4DB65F1F78 /* geography.json */; };
 		5397FFF3434BAAEB33A9F3E8 /* yiddish.json in Resources */ = {isa = PBXBuildFile; fileRef = 9E2F19819571ACB08F08FEC5 /* yiddish.json */; };
@@ -138,6 +149,8 @@
 		54DADEEC30AD359637F1B2AA /* DailyReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85747ECA85D0763928C12F4E /* DailyReminder.swift */; };
 		551561690DB355F67B368DD2 /* chemistry.json in Resources */ = {isa = PBXBuildFile; fileRef = B5B4FAB3C10777FC492A17C8 /* chemistry.json */; };
 		551680E29E9C19CA6FC8A185 /* objective_c.json in Resources */ = {isa = PBXBuildFile; fileRef = 98D8C928577D4B0CB112DFE8 /* objective_c.json */; };
+		55623619369E4A6305AA3155 /* guarani.json in Resources */ = {isa = PBXBuildFile; fileRef = 896E38B7DFD0509F0677E77A /* guarani.json */; };
+		567CAB1797CFC792CF3EA9B0 /* hawaiian.json in Resources */ = {isa = PBXBuildFile; fileRef = 2583E80A6E8FC231957793C3 /* hawaiian.json */; };
 		56B587D1762F0F22767D63CB /* czech.json in Resources */ = {isa = PBXBuildFile; fileRef = 74DB09DDA290CD2847C15269 /* czech.json */; };
 		57437A5D05AC13732DAB8A5B /* AuthStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 145F99C74BD922728A9B3871 /* AuthStore.swift */; };
 		589CC8BC575513C116A030D3 /* biology_masterclass.json in Resources */ = {isa = PBXBuildFile; fileRef = 86734E41E13DAF102D136EE9 /* biology_masterclass.json */; };
@@ -167,6 +180,7 @@
 		68839C409A4A3F8AAB4F49DC /* portuguese.json in Resources */ = {isa = PBXBuildFile; fileRef = 85262F07D23361702C21C7DA /* portuguese.json */; };
 		68BC4C06F0B51578D234FD88 /* machine_learning.json in Resources */ = {isa = PBXBuildFile; fileRef = B7C31970F48CE50CD11A344B /* machine_learning.json */; };
 		68C632DFD51281C6157CBEAA /* croatian.json in Resources */ = {isa = PBXBuildFile; fileRef = F8B763E49F490D29AF4EFF9E /* croatian.json */; };
+		690061D8FC05878056C828FD /* scottish_gaelic.json in Resources */ = {isa = PBXBuildFile; fileRef = E90BE61BC52EC039A7612102 /* scottish_gaelic.json */; };
 		6A7B8EB297617777389F60E8 /* digital_logic.json in Resources */ = {isa = PBXBuildFile; fileRef = A8B1C0645593DF8A5A5FC9F2 /* digital_logic.json */; };
 		6AC16FC4E789B39721C80293 /* precalc12_masterclass.json in Resources */ = {isa = PBXBuildFile; fileRef = C1DEE9DE26C2FBEC0546F384 /* precalc12_masterclass.json */; };
 		6B9B072777ABD9B495478F85 /* swift.json in Resources */ = {isa = PBXBuildFile; fileRef = 4A5EE076C0B7E52EB51D2B64 /* swift.json */; };
@@ -177,15 +191,18 @@
 		6F3218447DEE9A342C07EAF9 /* precalc12_masterclass.json in Resources */ = {isa = PBXBuildFile; fileRef = C1DEE9DE26C2FBEC0546F384 /* precalc12_masterclass.json */; };
 		715303AEF29D317103B4B14D /* hebrew.json in Resources */ = {isa = PBXBuildFile; fileRef = 91E389D943D2440C5E5C7EC6 /* hebrew.json */; };
 		71A7A25C244E0296B0DC3527 /* html_css.json in Resources */ = {isa = PBXBuildFile; fileRef = F3532385783609B1A4326811 /* html_css.json */; };
+		71C47E65AC5F1E60BBB25C54 /* welsh.json in Resources */ = {isa = PBXBuildFile; fileRef = E6ABD639264DB064C6E02B93 /* welsh.json */; };
 		730F6B4D3D5BBE6157DD439C /* dart.json in Resources */ = {isa = PBXBuildFile; fileRef = E3B877AC4BFB1A2C93F44D35 /* dart.json */; };
 		7418DC008D9A68325C002829 /* vietnamese.json in Resources */ = {isa = PBXBuildFile; fileRef = 340770AC5617610F1867033B /* vietnamese.json */; };
 		7627BE39E0FA0C9C5876A7A0 /* basque.json in Resources */ = {isa = PBXBuildFile; fileRef = 9122CCD569CA2492CE92D9CC /* basque.json */; };
 		7788700159D7E13798E18887 /* slovenian.json in Resources */ = {isa = PBXBuildFile; fileRef = 1CA95DBF03D4DF91A2F571B3 /* slovenian.json */; };
 		7800E9486850AA0E14375760 /* AvatarPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4625048209FADCC92D7CC9A /* AvatarPickerView.swift */; };
 		78189777534DD3DA86B3D82D /* ios_internals.json in Resources */ = {isa = PBXBuildFile; fileRef = 738804B26679E303E7AE98CE /* ios_internals.json */; };
+		7909C2A30DE1085C0E8BAAA0 /* PatoisPro.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3052E0087972E65742353720 /* PatoisPro.swift */; };
 		7A007768E4B740AA524405D3 /* music_history.json in Resources */ = {isa = PBXBuildFile; fileRef = 5E497242C06CB2BE09147F1E /* music_history.json */; };
 		7B0650BB4C81FFF35689E8E6 /* cpp.json in Resources */ = {isa = PBXBuildFile; fileRef = 9BE666DF95E425B711E90081 /* cpp.json */; };
 		7B8B76650377FAD0FD7C3922 /* power_systems.json in Resources */ = {isa = PBXBuildFile; fileRef = 84953DF9BB1674DD3714A99A /* power_systems.json */; };
+		7C334579CBE9F6D99CF3FA8E /* zulu.json in Resources */ = {isa = PBXBuildFile; fileRef = 0B9C51F58F765FD133CABE3D /* zulu.json */; };
 		7CC2ECDCD08CF3FADB3474FE /* software_engineering.json in Resources */ = {isa = PBXBuildFile; fileRef = 7D7DFA3FA02BB74EFBCEB7BE /* software_engineering.json */; };
 		7CE38E65A3447FEE9F7091C3 /* macedonian.json in Resources */ = {isa = PBXBuildFile; fileRef = AE38E4AB797D74CDF1DC43C5 /* macedonian.json */; };
 		7D2F8127D29EA249E8EC3EF6 /* zig.json in Resources */ = {isa = PBXBuildFile; fileRef = C20C93230525CAC72B305BCB /* zig.json */; };
@@ -237,13 +254,16 @@
 		9BCFEF3B369B11B677050CF2 /* c_lang.json in Resources */ = {isa = PBXBuildFile; fileRef = 284EDC62FAC1D49FA5CB20FF /* c_lang.json */; };
 		9C4AF6466486E97B74736BBE /* mobile_hardware.json in Resources */ = {isa = PBXBuildFile; fileRef = A4A3A342298A88EDA663AEFD /* mobile_hardware.json */; };
 		9F58741358E356940260DAA6 /* philosophy.json in Resources */ = {isa = PBXBuildFile; fileRef = 34136C3515C4AA0EE11F7E2F /* philosophy.json */; };
+		A10482056524CD340B0BB06F /* irish.json in Resources */ = {isa = PBXBuildFile; fileRef = 50EF3E5353EF51A055E13913 /* irish.json */; };
 		A1306EA9CAD4D258284F04FA /* pcb_design.json in Resources */ = {isa = PBXBuildFile; fileRef = D9E0DB9F450AC5754A415F60 /* pcb_design.json */; };
 		A1808675EE8219DE138D8899 /* persian.json in Resources */ = {isa = PBXBuildFile; fileRef = 522F69C305939B176FC6B6EB /* persian.json */; };
 		A1CD5E4A5C83FA27AFF9C4CC /* norwegian.json in Resources */ = {isa = PBXBuildFile; fileRef = 5DC070E5BFD6EEC089B706E6 /* norwegian.json */; };
 		A24464F550AA5BC63FC42FD3 /* precalc12.json in Resources */ = {isa = PBXBuildFile; fileRef = 3E08CADD3672CCCBFFB75423 /* precalc12.json */; };
 		A384DD6A6F1D7AA04A4D8252 /* microcontrollers.json in Resources */ = {isa = PBXBuildFile; fileRef = 7A9E1FDBBD26A084A649C971 /* microcontrollers.json */; };
+		A3F9E91365A7D4E3D79D0566 /* swahili.json in Resources */ = {isa = PBXBuildFile; fileRef = 54600F680C3851FFC361B7C1 /* swahili.json */; };
 		A5946E1F58C9327DC87B7C92 /* bulgarian.json in Resources */ = {isa = PBXBuildFile; fileRef = 0DDB73638A7C5C41F880B198 /* bulgarian.json */; };
 		A599109D07BEAB24A0F2F985 /* anthropology.json in Resources */ = {isa = PBXBuildFile; fileRef = 5B78A24860D0E059A1BE0820 /* anthropology.json */; };
+		A5DD820C63261259C7F7A725 /* tagalog.json in Resources */ = {isa = PBXBuildFile; fileRef = F81A2643F9AF8050AA5BC94B /* tagalog.json */; };
 		A6ABDCCF9A360E86341F6B9F /* compilers.json in Resources */ = {isa = PBXBuildFile; fileRef = 53E050E9BA329512D8FBA196 /* compilers.json */; };
 		A72848CFCA857C4C2AA39433 /* computer_networks.json in Resources */ = {isa = PBXBuildFile; fileRef = 74CA373CF5C088667533EA43 /* computer_networks.json */; };
 		A802BD316D6D809AA5368B0A /* computer_architecture.json in Resources */ = {isa = PBXBuildFile; fileRef = 5D2FDE123699C150462F9725 /* computer_architecture.json */; };
@@ -265,9 +285,12 @@
 		B46BE8ED1A3AF5A2BF43C78F /* discrete_math.json in Resources */ = {isa = PBXBuildFile; fileRef = 9FAB9F94C3E58CDFD8E70B33 /* discrete_math.json */; };
 		B5851C3F0DFF2763F3413313 /* plank.json in Resources */ = {isa = PBXBuildFile; fileRef = 592294D44A5D73E21A9F6469 /* plank.json */; };
 		B6763D4816F5BD6E00705E79 /* cybersecurity.json in Resources */ = {isa = PBXBuildFile; fileRef = D12BA4C1A926FB0BF843A5B6 /* cybersecurity.json */; };
+		B73107FC230A03B7948ED47A /* irish.json in Resources */ = {isa = PBXBuildFile; fileRef = 50EF3E5353EF51A055E13913 /* irish.json */; };
 		B817C0B7E2F657DC2BB942C6 /* fortran.json in Resources */ = {isa = PBXBuildFile; fileRef = 5252996124888CAA823768AC /* fortran.json */; };
+		B8AF1B9BF04A36D70F738116 /* guarani.json in Resources */ = {isa = PBXBuildFile; fileRef = 896E38B7DFD0509F0677E77A /* guarani.json */; };
 		B9AC06550B6637BEC7AB7339 /* operating_systems.json in Resources */ = {isa = PBXBuildFile; fileRef = 5E01746834C58E422B1AA3D0 /* operating_systems.json */; };
 		BA988804704D37E0EB7A31BA /* spanish.json in Resources */ = {isa = PBXBuildFile; fileRef = 721FEFF6757512300B8F10FB /* spanish.json */; };
+		BB4967C4F5B867C391BF0A52 /* welsh.json in Resources */ = {isa = PBXBuildFile; fileRef = E6ABD639264DB064C6E02B93 /* welsh.json */; };
 		BB8B2F53E57C9B2A3BB6DCE8 /* git_terminal.json in Resources */ = {isa = PBXBuildFile; fileRef = B4F0B5C5210027037193CE91 /* git_terminal.json */; };
 		BC8E6A3AEE9C4A242AE2BE28 /* linear_algebra.json in Resources */ = {isa = PBXBuildFile; fileRef = 0331E3C0FAC6DD186E906475 /* linear_algebra.json */; };
 		BDE18B23349A8CEDB8D8658E /* georgian.json in Resources */ = {isa = PBXBuildFile; fileRef = 2DD3C3B0B9296C512373DBBE /* georgian.json */; };
@@ -284,6 +307,7 @@
 		C7C4FE2167B41B11EACC7CE9 /* kotlin.json in Resources */ = {isa = PBXBuildFile; fileRef = E148889304A6D9C93273AB7C /* kotlin.json */; };
 		C8510198C9BD5853C147B73D /* economics.json in Resources */ = {isa = PBXBuildFile; fileRef = 9E458A815E3354EE73662BDF /* economics.json */; };
 		C90E3BFF5A8B95920643E92F /* croatian.json in Resources */ = {isa = PBXBuildFile; fileRef = F8B763E49F490D29AF4EFF9E /* croatian.json */; };
+		C990FBEF4EACED9D9FC7E6C9 /* latin.json in Resources */ = {isa = PBXBuildFile; fileRef = F0EA5200A7D54D9A30BA731A /* latin.json */; };
 		CA1E2FBF2C6E4563EB4D9A3C /* UnitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E953B6B90C849ECB1D806FF /* UnitsView.swift */; };
 		CA6B5790B20796AC3103425E /* gpus.json in Resources */ = {isa = PBXBuildFile; fileRef = CE9474549ECE55158A650425 /* gpus.json */; };
 		CB17A48ECDCA8923C9D35439 /* scala.json in Resources */ = {isa = PBXBuildFile; fileRef = 9D4206AB5F367F68C98C8F6A /* scala.json */; };
@@ -306,6 +330,7 @@
 		DB141D5C6EA14049987CEEDD /* AuthStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 145F99C74BD922728A9B3871 /* AuthStore.swift */; };
 		DB5FC3E0DC78B59DD540A5FA /* bengali.json in Resources */ = {isa = PBXBuildFile; fileRef = 545424A7D1350E034DDF353E /* bengali.json */; };
 		DB7AA675DA00BF99FE1DDADE /* fpga_verilog.json in Resources */ = {isa = PBXBuildFile; fileRef = C7234021639CFEC592D10090 /* fpga_verilog.json */; };
+		DBA39047145E7F51EB6F9246 /* latin.json in Resources */ = {isa = PBXBuildFile; fileRef = F0EA5200A7D54D9A30BA731A /* latin.json */; };
 		DBF52E22BE2DCA6FBCD8C923 /* japanese.json in Resources */ = {isa = PBXBuildFile; fileRef = 957B0D682A78332B3AF55252 /* japanese.json */; };
 		DC39534230732711541B4746 /* algebra.json in Resources */ = {isa = PBXBuildFile; fileRef = 698847033238209C4252DDE8 /* algebra.json */; };
 		DE5A16AE1BA9681A8933322B /* javascript.json in Resources */ = {isa = PBXBuildFile; fileRef = 4462801DB409CFD3D81F2E5B /* javascript.json */; };
@@ -321,6 +346,7 @@
 		E3278E6DF8BF9F7A2CAA4043 /* polish.json in Resources */ = {isa = PBXBuildFile; fileRef = 34D23F00D9F445675CDBCC45 /* polish.json */; };
 		E3D69BA40AB7D56C296B68CA /* UnitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E953B6B90C849ECB1D806FF /* UnitsView.swift */; };
 		E432FEA928A995B57233427B /* dutch.json in Resources */ = {isa = PBXBuildFile; fileRef = 6DC5E8D574577465E5EC8F51 /* dutch.json */; };
+		E48B835981D3D8B9127A2A44 /* zulu.json in Resources */ = {isa = PBXBuildFile; fileRef = 0B9C51F58F765FD133CABE3D /* zulu.json */; };
 		E51ED38E27FDB25D59F1B5D4 /* embedded_systems.json in Resources */ = {isa = PBXBuildFile; fileRef = 2918A1FB986BAA545ECDA99A /* embedded_systems.json */; };
 		E5D4D97EF0653E38A6A7E445 /* computer_graphics.json in Resources */ = {isa = PBXBuildFile; fileRef = C6595D636766706C5DBBB1A8 /* computer_graphics.json */; };
 		E66FD6006E409476DB8E09D0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8278ED8B373C8BD318F2AA57 /* Assets.xcassets */; };
@@ -341,6 +367,7 @@
 		EF35A36622B744B3EF034DFD /* LingoWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06EAC69DD4E4BFD277E01680 /* LingoWidget.swift */; };
 		EFC32035248DAA79D1EC8AC5 /* go.json in Resources */ = {isa = PBXBuildFile; fileRef = EDDC45AA716BBD04CF700F92 /* go.json */; };
 		F18C0A6C1377A37894775E6C /* LingoWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C559633FA5556CD67381ADE /* LingoWidgetBundle.swift */; };
+		F1E242D08BA734D74E6266FB /* haitian_creole.json in Resources */ = {isa = PBXBuildFile; fileRef = 1325583F57DB3FC11C2BFA79 /* haitian_creole.json */; };
 		F29F009B1F246ECF8F7ED832 /* macedonian.json in Resources */ = {isa = PBXBuildFile; fileRef = AE38E4AB797D74CDF1DC43C5 /* macedonian.json */; };
 		F3754169229E32B34655373B /* indonesian.json in Resources */ = {isa = PBXBuildFile; fileRef = DEAD5660CE0CF9D6D0E12665 /* indonesian.json */; };
 		F46C2E9B0A1D5011CA3BF325 /* albanian.json in Resources */ = {isa = PBXBuildFile; fileRef = 6A2BF59D68315A7CAFFCA163 /* albanian.json */; };
@@ -370,6 +397,13 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		61FBFE9F0B1C24FD066623E0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3F2560A77660B5388073E78F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2B0A8481F5C4FDED8C3532E4;
+			remoteInfo = "Lingo-iOS";
+		};
 		91F3FAA6BBF283E4B9721BCC /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 3F2560A77660B5388073E78F /* Project object */;
@@ -406,6 +440,7 @@
 		059C593B876DC99CB179988E /* r_lang.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = r_lang.json; sourceTree = "<group>"; };
 		06EAC69DD4E4BFD277E01680 /* LingoWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LingoWidget.swift; sourceTree = "<group>"; };
 		07F049EF9F3E2B115ABD7A09 /* elixir.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = elixir.json; sourceTree = "<group>"; };
+		0B9C51F58F765FD133CABE3D /* zulu.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = zulu.json; sourceTree = "<group>"; };
 		0DDB73638A7C5C41F880B198 /* bulgarian.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = bulgarian.json; sourceTree = "<group>"; };
 		0E17FC4FF12CBF14500B94A1 /* anatomy.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = anatomy.json; sourceTree = "<group>"; };
 		0EAE2C188E70DC3FFFE7AB36 /* investing.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = investing.json; sourceTree = "<group>"; };
@@ -413,6 +448,7 @@
 		103156910926C35897342FD7 /* swedish.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = swedish.json; sourceTree = "<group>"; };
 		1290392C746197D0936B28E2 /* storage_devices.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = storage_devices.json; sourceTree = "<group>"; };
 		1298E370FBBBFAA5DE8131CB /* chinese.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = chinese.json; sourceTree = "<group>"; };
+		1325583F57DB3FC11C2BFA79 /* haitian_creole.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = haitian_creole.json; sourceTree = "<group>"; };
 		137616308D7C7DB936DE959F /* lithuanian.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = lithuanian.json; sourceTree = "<group>"; };
 		13DBD9CA00FD67F2ACC5067D /* danish.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = danish.json; sourceTree = "<group>"; };
 		145F99C74BD922728A9B3871 /* AuthStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthStore.swift; sourceTree = "<group>"; };
@@ -426,11 +462,13 @@
 		20ED08DD321451E3CC5F88BE /* physiology.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = physiology.json; sourceTree = "<group>"; };
 		2558463843F88D615C200354 /* python.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = python.json; sourceTree = "<group>"; };
 		25822866A9082B6D52D10D2B /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		2583E80A6E8FC231957793C3 /* hawaiian.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = hawaiian.json; sourceTree = "<group>"; };
 		2681EB1B35F0D07232D193B2 /* poker.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = poker.json; sourceTree = "<group>"; };
 		284EDC62FAC1D49FA5CB20FF /* c_lang.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = c_lang.json; sourceTree = "<group>"; };
 		2918A1FB986BAA545ECDA99A /* embedded_systems.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = embedded_systems.json; sourceTree = "<group>"; };
 		2DD3C3B0B9296C512373DBBE /* georgian.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = georgian.json; sourceTree = "<group>"; };
 		303BD909290616E716B1BB81 /* circuits.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = circuits.json; sourceTree = "<group>"; };
+		3052E0087972E65742353720 /* PatoisPro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatoisPro.swift; sourceTree = "<group>"; };
 		31395F36291D691B8F443E99 /* arithmetic.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = arithmetic.json; sourceTree = "<group>"; };
 		338D5F568534C0DD7FBABD1C /* ocaml.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ocaml.json; sourceTree = "<group>"; };
 		340770AC5617610F1867033B /* vietnamese.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = vietnamese.json; sourceTree = "<group>"; };
@@ -453,12 +491,14 @@
 		4C213E8703F9B0CB69E8BC7E /* databases.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = databases.json; sourceTree = "<group>"; };
 		4DC67454921AA331D2D3EC7C /* astronomy.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = astronomy.json; sourceTree = "<group>"; };
 		4FA73EEEDA6CB0678990FF20 /* Lingo-iOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "Lingo-iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		50EF3E5353EF51A055E13913 /* irish.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = irish.json; sourceTree = "<group>"; };
 		5220B241F527F86626199599 /* ruby.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ruby.json; sourceTree = "<group>"; };
 		522F69C305939B176FC6B6EB /* persian.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = persian.json; sourceTree = "<group>"; };
 		5252996124888CAA823768AC /* fortran.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = fortran.json; sourceTree = "<group>"; };
 		53442AF129549F934E4477A6 /* calculus.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = calculus.json; sourceTree = "<group>"; };
 		53E050E9BA329512D8FBA196 /* compilers.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = compilers.json; sourceTree = "<group>"; };
 		545424A7D1350E034DDF353E /* bengali.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = bengali.json; sourceTree = "<group>"; };
+		54600F680C3851FFC361B7C1 /* swahili.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = swahili.json; sourceTree = "<group>"; };
 		56A17B17BA470F4F8C7AD0B3 /* statistics.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = statistics.json; sourceTree = "<group>"; };
 		57D63DD534912A773D403690 /* SessionKeychainStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionKeychainStorage.swift; sourceTree = "<group>"; };
 		5879FA1B9F4064EFBFBE7F15 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -470,10 +510,12 @@
 		5E01746834C58E422B1AA3D0 /* operating_systems.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = operating_systems.json; sourceTree = "<group>"; };
 		5E497242C06CB2BE09147F1E /* music_history.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = music_history.json; sourceTree = "<group>"; };
 		62C884EB677AEBB4563179BA /* LingoWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LingoWidget.entitlements; sourceTree = "<group>"; };
+		62CD004077B14A0F8874C47B /* navajo.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = navajo.json; sourceTree = "<group>"; };
 		6879A4E2162C7E8DB0595B67 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		698847033238209C4252DDE8 /* algebra.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = algebra.json; sourceTree = "<group>"; };
 		6A2BF59D68315A7CAFFCA163 /* albanian.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = albanian.json; sourceTree = "<group>"; };
 		6B426EA1F7E83D0051F7763A /* communications.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = communications.json; sourceTree = "<group>"; };
+		6BD12438DDA8FBA5B9ABE633 /* esperanto.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = esperanto.json; sourceTree = "<group>"; };
 		6C5DA3EB85AF4C36FC0C74C4 /* astrophysics.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = astrophysics.json; sourceTree = "<group>"; };
 		6D04D79CB55B936DBED23841 /* LingoWidgetExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = LingoWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		6DC5E8D574577465E5EC8F51 /* dutch.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = dutch.json; sourceTree = "<group>"; };
@@ -508,6 +550,7 @@
 		879E14E2752370F51B709C91 /* precalc11.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = precalc11.json; sourceTree = "<group>"; };
 		8907AAEC9D9D95B8AB2BC0C3 /* java.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = java.json; sourceTree = "<group>"; };
 		895A85F2C9056DB26FCB579F /* displays_peripherals.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = displays_peripherals.json; sourceTree = "<group>"; };
+		896E38B7DFD0509F0677E77A /* guarani.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = guarani.json; sourceTree = "<group>"; };
 		8C019662A8E8712CDD3465A6 /* clojure.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = clojure.json; sourceTree = "<group>"; };
 		8E0F8517A7ABB25B93AC01E7 /* trigonometry.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = trigonometry.json; sourceTree = "<group>"; };
 		8E13461BDB5DDAFF671A5AC4 /* catalog.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = catalog.json; sourceTree = "<group>"; };
@@ -534,6 +577,7 @@
 		A4212810B69ABFDEF85EBD48 /* theory_of_computation.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = theory_of_computation.json; sourceTree = "<group>"; };
 		A4625048209FADCC92D7CC9A /* AvatarPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarPickerView.swift; sourceTree = "<group>"; };
 		A4A3A342298A88EDA663AEFD /* mobile_hardware.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = mobile_hardware.json; sourceTree = "<group>"; };
+		A501C5A4419E8D0BD1BD9237 /* PaywallTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallTests.swift; sourceTree = "<group>"; };
 		A5D573A642D9733AC0394B03 /* sensors.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sensors.json; sourceTree = "<group>"; };
 		A88A7244EF444C5EE279FD24 /* electronics.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = electronics.json; sourceTree = "<group>"; };
 		A8B1C0645593DF8A5A5FC9F2 /* digital_logic.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = digital_logic.json; sourceTree = "<group>"; };
@@ -583,7 +627,10 @@
 		E28878C7B0B1D588D2471F69 /* russian.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = russian.json; sourceTree = "<group>"; };
 		E3B877AC4BFB1A2C93F44D35 /* dart.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = dart.json; sourceTree = "<group>"; };
 		E5CCAE533DD36E48ACCAEC52 /* slovak.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = slovak.json; sourceTree = "<group>"; };
+		E6ABD639264DB064C6E02B93 /* welsh.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = welsh.json; sourceTree = "<group>"; };
+		E6F06EF6DCBAE9A038E4F024 /* Lingo-iOSUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = "Lingo-iOSUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		E8F395A07F4DF19E76A7F491 /* catalan.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = catalan.json; sourceTree = "<group>"; };
+		E90BE61BC52EC039A7612102 /* scottish_gaelic.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = scottish_gaelic.json; sourceTree = "<group>"; };
 		E9261B0C87E6F1D387DBF0A7 /* physics.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = physics.json; sourceTree = "<group>"; };
 		E96829EFE58B59935649CEA6 /* italian.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = italian.json; sourceTree = "<group>"; };
 		EAC571CBB172A60AD70C334B /* Lingo-macOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Lingo-macOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -591,9 +638,11 @@
 		ECE2200B9A4385F8C0628B6E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		EDDC45AA716BBD04CF700F92 /* go.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = go.json; sourceTree = "<group>"; };
 		F0A7533BFEB53BD26EB032E6 /* MathGraderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MathGraderTests.swift; sourceTree = "<group>"; };
+		F0EA5200A7D54D9A30BA731A /* latin.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = latin.json; sourceTree = "<group>"; };
 		F28FAFFF719B67C4205F4E8D /* icelandic.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = icelandic.json; sourceTree = "<group>"; };
 		F3532385783609B1A4326811 /* html_css.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = html_css.json; sourceTree = "<group>"; };
 		F53F3BB2EF274144F209BC78 /* NotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesView.swift; sourceTree = "<group>"; };
+		F81A2643F9AF8050AA5BC94B /* tagalog.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tagalog.json; sourceTree = "<group>"; };
 		F8B763E49F490D29AF4EFF9E /* croatian.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = croatian.json; sourceTree = "<group>"; };
 		F8CDBB1D8D181A513DBFFAF5 /* serbian.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = serbian.json; sourceTree = "<group>"; };
 		F8E6441EA9FB8D5D7E3043F7 /* dsp.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = dsp.json; sourceTree = "<group>"; };
@@ -612,6 +661,14 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		07217102113A1C40797C8548 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				A501C5A4419E8D0BD1BD9237 /* PaywallTests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
 		14BCF1AB9E1F67C5AB53BBDF /* notes */ = {
 			isa = PBXGroup;
 			children = (
@@ -639,6 +696,7 @@
 				4AEC2E6F392F55CD517CCF99 /* Resources */,
 				86F9DF7A4BDF5AFA784C550F /* Shared */,
 				17C87B2087B12CD3A432A5C2 /* Tests */,
+				07217102113A1C40797C8548 /* UITests */,
 				62943116EC56750778B4BA50 /* Widget */,
 				A2D4544F9B6639D36758D224 /* Frameworks */,
 				D8622F3E3F551CE7430FDA09 /* Products */,
@@ -704,6 +762,7 @@
 				CA94A789464EA1CAB8C0D4F4 /* MathGrader.swift */,
 				3F214D0F0810B9E696D99BDC /* Models.swift */,
 				F53F3BB2EF274144F209BC78 /* NotesView.swift */,
+				3052E0087972E65742353720 /* PatoisPro.swift */,
 				57D63DD534912A773D403690 /* SessionKeychainStorage.swift */,
 				6879A4E2162C7E8DB0595B67 /* SettingsView.swift */,
 				7D994478AA66BD3E1A014902 /* SplashView.swift */,
@@ -727,6 +786,7 @@
 			children = (
 				4FA73EEEDA6CB0678990FF20 /* Lingo-iOS.app */,
 				9E6C02310119C639A0B9A691 /* Lingo-iOSTests.xctest */,
+				E6F06EF6DCBAE9A038E4F024 /* Lingo-iOSUITests.xctest */,
 				EAC571CBB172A60AD70C334B /* Lingo-macOS.app */,
 				6D04D79CB55B936DBED23841 /* LingoWidgetExtension.appex */,
 			);
@@ -805,6 +865,7 @@
 				A88A7244EF444C5EE279FD24 /* electronics.json */,
 				07F049EF9F3E2B115ABD7A09 /* elixir.json */,
 				2918A1FB986BAA545ECDA99A /* embedded_systems.json */,
+				6BD12438DDA8FBA5B9ABE633 /* esperanto.json */,
 				207886674CB54492C1FAC9A0 /* estonian.json */,
 				D9742CB386A264EB10F5B863 /* fieldbook.json */,
 				B7397162E36FB85C334A5B9C /* finnish.json */,
@@ -820,8 +881,11 @@
 				EDDC45AA716BBD04CF700F92 /* go.json */,
 				CE9474549ECE55158A650425 /* gpus.json */,
 				DC31FB3B700BC4C08FCD6F69 /* greek.json */,
+				896E38B7DFD0509F0677E77A /* guarani.json */,
+				1325583F57DB3FC11C2BFA79 /* haitian_creole.json */,
 				9116A30533FC651DDA5F6FAB /* hardware.json */,
 				96EAA7DCEA8FE42D2FD92FDF /* haskell.json */,
+				2583E80A6E8FC231957793C3 /* hawaiian.json */,
 				91E389D943D2440C5E5C7EC6 /* hebrew.json */,
 				BF9D238688612B66E23AD263 /* hindi.json */,
 				F3532385783609B1A4326811 /* html_css.json */,
@@ -830,6 +894,7 @@
 				DEAD5660CE0CF9D6D0E12665 /* indonesian.json */,
 				0EAE2C188E70DC3FFFE7AB36 /* investing.json */,
 				738804B26679E303E7AE98CE /* ios_internals.json */,
+				50EF3E5353EF51A055E13913 /* irish.json */,
 				E96829EFE58B59935649CEA6 /* italian.json */,
 				957B0D682A78332B3AF55252 /* japanese.json */,
 				8907AAEC9D9D95B8AB2BC0C3 /* java.json */,
@@ -838,6 +903,7 @@
 				E00D65A9F7727B717D951D1C /* klingon.json */,
 				C1328B3C2F4DE1C280B2CFA8 /* korean.json */,
 				E148889304A6D9C93273AB7C /* kotlin.json */,
+				F0EA5200A7D54D9A30BA731A /* latin.json */,
 				0331E3C0FAC6DD186E906475 /* linear_algebra.json */,
 				137616308D7C7DB936DE959F /* lithuanian.json */,
 				BBBADCF9593A6188D62C99B7 /* logic.json */,
@@ -849,6 +915,7 @@
 				A4A3A342298A88EDA663AEFD /* mobile_hardware.json */,
 				5E497242C06CB2BE09147F1E /* music_history.json */,
 				4349CA379EE52052DE5210F6 /* music_theory.json */,
+				62CD004077B14A0F8874C47B /* navajo.json */,
 				C2C3C3F51757D1033FD2BBE1 /* networking_hardware.json */,
 				5DC070E5BFD6EEC089B706E6 /* norwegian.json */,
 				98D8C928577D4B0CB112DFE8 /* objective_c.json */,
@@ -879,6 +946,7 @@
 				E28878C7B0B1D588D2471F69 /* russian.json */,
 				B47A509557BCADC7E56991E1 /* rust.json */,
 				9D4206AB5F367F68C98C8F6A /* scala.json */,
+				E90BE61BC52EC039A7612102 /* scottish_gaelic.json */,
 				3FC04051401FFA7FD1C6F7A0 /* semiconductors.json */,
 				A5D573A642D9733AC0394B03 /* sensors.json */,
 				F8CDBB1D8D181A513DBFFAF5 /* serbian.json */,
@@ -891,8 +959,10 @@
 				8EF34A271C6CF10F334D884F /* sql.json */,
 				56A17B17BA470F4F8C7AD0B3 /* statistics.json */,
 				1290392C746197D0936B28E2 /* storage_devices.json */,
+				54600F680C3851FFC361B7C1 /* swahili.json */,
 				103156910926C35897342FD7 /* swedish.json */,
 				4A5EE076C0B7E52EB51D2B64 /* swift.json */,
+				F81A2643F9AF8050AA5BC94B /* tagalog.json */,
 				925EE2748344A4E31EC1FD86 /* thai.json */,
 				A4212810B69ABFDEF85EBD48 /* theory_of_computation.json */,
 				8E0F8517A7ABB25B93AC01E7 /* trigonometry.json */,
@@ -900,9 +970,11 @@
 				16AF4012656F1B19ED913F7C /* typescript.json */,
 				1B9E8EAE281D7009DCF61F6D /* ukrainian.json */,
 				340770AC5617610F1867033B /* vietnamese.json */,
+				E6ABD639264DB064C6E02B93 /* welsh.json */,
 				9E83CD684AE62F94F9439943 /* world_history.json */,
 				9E2F19819571ACB08F08FEC5 /* yiddish.json */,
 				C20C93230525CAC72B305BCB /* zig.json */,
+				0B9C51F58F765FD133CABE3D /* zulu.json */,
 			);
 			path = courses;
 			sourceTree = "<group>";
@@ -984,6 +1056,24 @@
 			productReference = 9E6C02310119C639A0B9A691 /* Lingo-iOSTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		A5346A7628D96B61E84923EA /* Lingo-iOSUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB713A227B187EF3A5DAB014 /* Build configuration list for PBXNativeTarget "Lingo-iOSUITests" */;
+			buildPhases = (
+				4BB67C6A27EC89BB681F52D8 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5E5EE3B2826C5F620CF5F9ED /* PBXTargetDependency */,
+			);
+			name = "Lingo-iOSUITests";
+			packageProductDependencies = (
+			);
+			productName = "Lingo-iOSUITests";
+			productReference = E6F06EF6DCBAE9A038E4F024 /* Lingo-iOSUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -1005,6 +1095,10 @@
 					791AEA61FF3D5F1F5CB82651 = {
 						DevelopmentTeam = QMM486NPYC;
 					};
+					A5346A7628D96B61E84923EA = {
+						DevelopmentTeam = QMM486NPYC;
+						TestTargetID = 2B0A8481F5C4FDED8C3532E4;
+					};
 				};
 			};
 			buildConfigurationList = 53440AF208FAC9115E3744FE /* Build configuration list for PBXProject "lingo" */;
@@ -1025,6 +1119,7 @@
 				4100653D239F7BBB94D063B7 /* Lingo-macOS */,
 				3653121C21450926E1E43BF5 /* LingoWidgetExtension */,
 				791AEA61FF3D5F1F5CB82651 /* Lingo-iOSTests */,
+				A5346A7628D96B61E84923EA /* Lingo-iOSUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -1092,6 +1187,7 @@
 				F99BC1E8D4F413AF9EAF7944 /* electronics.json in Resources */,
 				93CDA9BF94C9CFD487F2F68C /* elixir.json in Resources */,
 				E51ED38E27FDB25D59F1B5D4 /* embedded_systems.json in Resources */,
+				0FBEFDBBF928374116CABDC0 /* esperanto.json in Resources */,
 				949DF791221AA7E2103C1499 /* estonian.json in Resources */,
 				52A0A711CBBBFE3BBF73F254 /* fieldbook.json in Resources */,
 				872BFAF067187CF2BCEF5B41 /* finnish.json in Resources */,
@@ -1107,8 +1203,11 @@
 				2A412D23BA17043E177035EC /* go.json in Resources */,
 				CA6B5790B20796AC3103425E /* gpus.json in Resources */,
 				2E951B3242B25D971B78A8ED /* greek.json in Resources */,
+				B8AF1B9BF04A36D70F738116 /* guarani.json in Resources */,
+				F1E242D08BA734D74E6266FB /* haitian_creole.json in Resources */,
 				C05C25000A001432AB73AF70 /* hardware.json in Resources */,
 				1B859FC3C9D2D1BF2BCC78E1 /* haskell.json in Resources */,
+				567CAB1797CFC792CF3EA9B0 /* hawaiian.json in Resources */,
 				715303AEF29D317103B4B14D /* hebrew.json in Resources */,
 				29D0DBED28E100527457F052 /* hindi.json in Resources */,
 				71A7A25C244E0296B0DC3527 /* html_css.json in Resources */,
@@ -1117,6 +1216,7 @@
 				F3754169229E32B34655373B /* indonesian.json in Resources */,
 				8BE2F4F35328C59370552397 /* investing.json in Resources */,
 				78189777534DD3DA86B3D82D /* ios_internals.json in Resources */,
+				A10482056524CD340B0BB06F /* irish.json in Resources */,
 				4EC73EE099FB9880E11646D2 /* italian.json in Resources */,
 				65FE01B3E495B031D58BD547 /* japanese.json in Resources */,
 				83D3B93DE2F0C86834070045 /* java.json in Resources */,
@@ -1125,6 +1225,7 @@
 				1A1CDA93B9DB5E88A822D412 /* klingon.json in Resources */,
 				4A412200E23DD8B1A9779AE6 /* korean.json in Resources */,
 				1BE345A55DA5C48B58F02BED /* kotlin.json in Resources */,
+				DBA39047145E7F51EB6F9246 /* latin.json in Resources */,
 				3089398528823534E2C259E7 /* linear_algebra.json in Resources */,
 				5FA9F718AFDDC5D3E9188C3C /* lithuanian.json in Resources */,
 				247FA54CF79E95F1B6554112 /* logic.json in Resources */,
@@ -1137,6 +1238,7 @@
 				9C4AF6466486E97B74736BBE /* mobile_hardware.json in Resources */,
 				4AAD0B539B93E7C562774D34 /* music_history.json in Resources */,
 				387E27121537E21010F2647A /* music_theory.json in Resources */,
+				2D1D33E6893B8AC49154B93D /* navajo.json in Resources */,
 				03E2B9FFF0E1107DD7A73C30 /* networking_hardware.json in Resources */,
 				A1CD5E4A5C83FA27AFF9C4CC /* norwegian.json in Resources */,
 				551680E29E9C19CA6FC8A185 /* objective_c.json in Resources */,
@@ -1168,6 +1270,7 @@
 				E8DEFF56521D901F1FAF31BC /* russian.json in Resources */,
 				3081F31BFDC7492F939C1C15 /* rust.json in Resources */,
 				CB17A48ECDCA8923C9D35439 /* scala.json in Resources */,
+				690061D8FC05878056C828FD /* scottish_gaelic.json in Resources */,
 				1E50029F8F7C76F1BFDF97AC /* semiconductors.json in Resources */,
 				86A7BA3C409C17A918CEEDBF /* sensors.json in Resources */,
 				BF488289CF5FE8AACA54A3C9 /* serbian.json in Resources */,
@@ -1180,8 +1283,10 @@
 				367E4A3280CF18A826449055 /* sql.json in Resources */,
 				13BE5B84EB37A9EDBBE94227 /* statistics.json in Resources */,
 				45F5B2896963EC38EDA0E55E /* storage_devices.json in Resources */,
+				A3F9E91365A7D4E3D79D0566 /* swahili.json in Resources */,
 				5D1F3DFA8F947D43B651CA2C /* swedish.json in Resources */,
 				6B9B072777ABD9B495478F85 /* swift.json in Resources */,
+				A5DD820C63261259C7F7A725 /* tagalog.json in Resources */,
 				926AD34883D3D4DB7451AA01 /* thai.json in Resources */,
 				1FF54211714D53B2D40ED991 /* theory_of_computation.json in Resources */,
 				D1704234CB203107E2EAF036 /* trigonometry.json in Resources */,
@@ -1189,9 +1294,11 @@
 				2AE3890976B28F3D1A73A364 /* typescript.json in Resources */,
 				5A8597ECB2F68E23F4AF70CD /* ukrainian.json in Resources */,
 				043518DB37BB15400CD1A0D6 /* vietnamese.json in Resources */,
+				BB4967C4F5B867C391BF0A52 /* welsh.json in Resources */,
 				E8D3FD83E83E3B650BEE8812 /* world_history.json in Resources */,
 				5397FFF3434BAAEB33A9F3E8 /* yiddish.json in Resources */,
 				7D2F8127D29EA249E8EC3EF6 /* zig.json in Resources */,
+				7C334579CBE9F6D99CF3FA8E /* zulu.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1258,6 +1365,7 @@
 				F7A80F5704AFA68AC334E903 /* electronics.json in Resources */,
 				45B56A70572DA9B87741C121 /* elixir.json in Resources */,
 				C3AA139F2B61E5D20A56991F /* embedded_systems.json in Resources */,
+				507947FC12F7D8E3B1947100 /* esperanto.json in Resources */,
 				A87603F28051E7DDB8A2F1D0 /* estonian.json in Resources */,
 				3454AC99E5FA7EF46C943C46 /* fieldbook.json in Resources */,
 				31DE76B59BB2706F8AC1BCF4 /* finnish.json in Resources */,
@@ -1273,8 +1381,11 @@
 				EFC32035248DAA79D1EC8AC5 /* go.json in Resources */,
 				EA58A4D8E023369BEF800D8D /* gpus.json in Resources */,
 				928D7102EABD111541E0AD3A /* greek.json in Resources */,
+				55623619369E4A6305AA3155 /* guarani.json in Resources */,
+				447C39175223BE5BDDF75A3B /* haitian_creole.json in Resources */,
 				981FAE43F7FAEFB5F486D209 /* hardware.json in Resources */,
 				2A5FA76A62DC4CA6497F3AC2 /* haskell.json in Resources */,
+				05164192564D6DB15D384A5B /* hawaiian.json in Resources */,
 				C63A6F76C41475683785A53B /* hebrew.json in Resources */,
 				CF33E5ECE6D9F4FC66472380 /* hindi.json in Resources */,
 				93F0BE92334D2B6DB0368EFB /* html_css.json in Resources */,
@@ -1283,6 +1394,7 @@
 				0D025C2626E7791410DEDCAA /* indonesian.json in Resources */,
 				B272B0ADBB6D2A7BB32EA7D6 /* investing.json in Resources */,
 				8D654BB4EFAC10A5E793E1CA /* ios_internals.json in Resources */,
+				B73107FC230A03B7948ED47A /* irish.json in Resources */,
 				913AD7EDC1697999EF83BC9D /* italian.json in Resources */,
 				DBF52E22BE2DCA6FBCD8C923 /* japanese.json in Resources */,
 				E28C27863E18EF25455A0C80 /* java.json in Resources */,
@@ -1291,6 +1403,7 @@
 				E18DB0B08179BBAF256A51DB /* klingon.json in Resources */,
 				045907B630F7999ACB5E5B8C /* korean.json in Resources */,
 				C7C4FE2167B41B11EACC7CE9 /* kotlin.json in Resources */,
+				C990FBEF4EACED9D9FC7E6C9 /* latin.json in Resources */,
 				BC8E6A3AEE9C4A242AE2BE28 /* linear_algebra.json in Resources */,
 				33262A2788DC2CC7A445969F /* lithuanian.json in Resources */,
 				0D16EF7668CE60A75D0595A6 /* logic.json in Resources */,
@@ -1303,6 +1416,7 @@
 				08A1E43C93E95145AF1CD5EF /* mobile_hardware.json in Resources */,
 				7A007768E4B740AA524405D3 /* music_history.json in Resources */,
 				35DA9B6CAB3A26D1AB6EBB87 /* music_theory.json in Resources */,
+				5192CC5839B909678ED894E4 /* navajo.json in Resources */,
 				95375485756A74A35ACA4E2A /* networking_hardware.json in Resources */,
 				031C70C7228F995D030EC5E5 /* norwegian.json in Resources */,
 				378411B6A373789F32C8596A /* objective_c.json in Resources */,
@@ -1334,6 +1448,7 @@
 				9A7E4ECAAFE389739FFB84D2 /* russian.json in Resources */,
 				7DB404B693AEA4EADFA4BCDC /* rust.json in Resources */,
 				8965A862BB93BE4310ADDDC0 /* scala.json in Resources */,
+				42874CFEB4FBF46F7ACA5F45 /* scottish_gaelic.json in Resources */,
 				EB759F8B44A152740DB3DFD6 /* semiconductors.json in Resources */,
 				FBBEF5D6193DDBA0154109D2 /* sensors.json in Resources */,
 				ADC6E492E34796449C5B0764 /* serbian.json in Resources */,
@@ -1346,8 +1461,10 @@
 				53A1D6C9199FB8804F8758E6 /* sql.json in Resources */,
 				366722AFB2EE4D334077114B /* statistics.json in Resources */,
 				CFFC914FD37C38C633F071B9 /* storage_devices.json in Resources */,
+				173B5754C01CA41850C37F90 /* swahili.json in Resources */,
 				5EE001FF5E895700A6BF991B /* swedish.json in Resources */,
 				DECB9683E8E1F8C3F2FB9251 /* swift.json in Resources */,
+				3049B71974BA374A2FBD9B81 /* tagalog.json in Resources */,
 				D287DD10FBF6FEB07B692AA6 /* thai.json in Resources */,
 				2E31FF476C7B5F60BDC55179 /* theory_of_computation.json in Resources */,
 				363024C112FBA06FC30C0C88 /* trigonometry.json in Resources */,
@@ -1355,9 +1472,11 @@
 				8E2F53B5A37C84A5035C9E93 /* typescript.json in Resources */,
 				2A774FF4C11B11634E823DB6 /* ukrainian.json in Resources */,
 				7418DC008D9A68325C002829 /* vietnamese.json in Resources */,
+				71C47E65AC5F1E60BBB25C54 /* welsh.json in Resources */,
 				E86CA720801E933134FF7E23 /* world_history.json in Resources */,
 				E86751650E1B22336CB30032 /* yiddish.json in Resources */,
 				060A58AAB9C777EAEF197A64 /* zig.json in Resources */,
+				E48B835981D3D8B9127A2A44 /* zulu.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1370,6 +1489,14 @@
 			files = (
 				EF35A36622B744B3EF034DFD /* LingoWidget.swift in Sources */,
 				F18C0A6C1377A37894775E6C /* LingoWidgetBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4BB67C6A27EC89BB681F52D8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1920D5A45585CF2041516088 /* PaywallTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1400,6 +1527,7 @@
 				187B0E7F16D72A7E9BDA4D98 /* MathGrader.swift in Sources */,
 				597CA4E3D0C3A5A35B6726C4 /* Models.swift in Sources */,
 				2A6BF7D993648F90F7AD9079 /* NotesView.swift in Sources */,
+				7909C2A30DE1085C0E8BAAA0 /* PatoisPro.swift in Sources */,
 				8C091EA94AA06C815E76ABD4 /* SessionKeychainStorage.swift in Sources */,
 				3494E03A6BC345057FA030D0 /* SettingsView.swift in Sources */,
 				F8D0B809D0D3B9954DB3BF74 /* SplashView.swift in Sources */,
@@ -1425,6 +1553,7 @@
 				F6FFC8861724542204146241 /* MathGrader.swift in Sources */,
 				01789627621AF263B1E6C6B2 /* Models.swift in Sources */,
 				32436A999EF81FAE739E12E4 /* NotesView.swift in Sources */,
+				5264B5E7F822811953AA3B22 /* PatoisPro.swift in Sources */,
 				8ECA11B8D1BBFB4144DE6AA2 /* SessionKeychainStorage.swift in Sources */,
 				66AE67918261360F6C0269E6 /* SettingsView.swift in Sources */,
 				AAFBB48EFC5214384FC52358 /* SplashView.swift in Sources */,
@@ -1440,6 +1569,11 @@
 			target = 2B0A8481F5C4FDED8C3532E4 /* Lingo-iOS */;
 			targetProxy = A86DCB672EDE27D5068E306C /* PBXContainerItemProxy */;
 		};
+		5E5EE3B2826C5F620CF5F9ED /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2B0A8481F5C4FDED8C3532E4 /* Lingo-iOS */;
+			targetProxy = 61FBFE9F0B1C24FD066623E0 /* PBXContainerItemProxy */;
+		};
 		71C8A61A88A7570674793EF8 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 3653121C21450926E1E43BF5 /* LingoWidgetExtension */;
@@ -1453,74 +1587,22 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = "Sources/macOS/Lingo-macOS.entitlements";
-				COMBINE_HIDPI_IMAGES = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Sources/macOS/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.nulljosh.lingo;
-				SDKROOT = macosx;
+				PRODUCT_NAME = Patois;
 			};
 			name = Debug;
 		};
 		3F67D24C74E8DC041BC905AF /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
-				CLANG_CXX_LIBRARY = "libc++";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 202611101543;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = QMM486NPYC;
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MARKETING_VERSION = 1.1.6;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 5.9;
 			};
 			name = Release;
@@ -1528,64 +1610,10 @@
 		A05F742DD366B7CB5772205D /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
-				CLANG_CXX_LIBRARY = "libc++";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 202611101543;
-				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = QMM486NPYC;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_TESTABILITY = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"$(inherited)",
-					"DEBUG=1",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MARKETING_VERSION = 1.1.6;
-				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
-				MTL_FAST_MATH = YES;
-				ONLY_ACTIVE_ARCH = YES;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.9;
 			};
 			name = Debug;
@@ -1596,50 +1624,48 @@
 				CODE_SIGN_ENTITLEMENTS = Sources/Widget/LingoWidget.entitlements;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Sources/Widget/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.nulljosh.lingo.widget;
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
 		B5C12F620BE81DA8860DB336 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
 				GENERATE_INFOPLIST_FILE = YES;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.nulljosh.Lingo-iOSTests";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Lingo-iOS.app/Lingo-iOS";
 			};
 			name = Release;
+		};
+		D8A7E1B3F793D67D8069E294 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nulljosh.Lingo-iOSUITests";
+				TEST_TARGET_NAME = "Lingo-iOS";
+			};
+			name = Debug;
 		};
 		E60F73C57266D485ABD2B9A9 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = "Sources/macOS/Lingo-macOS.entitlements";
-				COMBINE_HIDPI_IMAGES = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Sources/macOS/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.nulljosh.lingo;
-				SDKROOT = macosx;
+				PRODUCT_NAME = Patois;
+			};
+			name = Release;
+		};
+		EC5A644468B1B641E1D374A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nulljosh.Lingo-iOSUITests";
+				TEST_TARGET_NAME = "Lingo-iOS";
 			};
 			name = Release;
 		};
@@ -1648,15 +1674,9 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = Sources/iOS/Lingo.entitlements;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Sources/iOS/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.nulljosh.lingo;
-				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
@@ -1664,16 +1684,8 @@
 		EE4477B2E8D9A85A2D1DF934 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
 				GENERATE_INFOPLIST_FILE = YES;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.nulljosh.Lingo-iOSTests";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Lingo-iOS.app/Lingo-iOS";
 			};
 			name = Debug;
@@ -1683,15 +1695,9 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = Sources/iOS/Lingo.entitlements;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Sources/iOS/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.nulljosh.lingo;
-				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
@@ -1702,14 +1708,7 @@
 				CODE_SIGN_ENTITLEMENTS = Sources/Widget/LingoWidget.entitlements;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Sources/Widget/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.nulljosh.lingo.widget;
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
@@ -1757,6 +1756,15 @@
 			buildConfigurations = (
 				EE4477B2E8D9A85A2D1DF934 /* Debug */,
 				B5C12F620BE81DA8860DB336 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BB713A227B187EF3A5DAB014 /* Build configuration list for PBXNativeTarget "Lingo-iOSUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8A7E1B3F793D67D8069E294 /* Debug */,
+				EC5A644468B1B641E1D374A7 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
