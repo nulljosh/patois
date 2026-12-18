@@ -333,6 +333,24 @@ body {
     font-weight: 400;
 }
 
+.profile-pro {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.profile-pro-title {
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.profile-pro-copy {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin: 0 0 12px;
+}
+
 .profile-quest {
     margin-bottom: 16px;
 }
