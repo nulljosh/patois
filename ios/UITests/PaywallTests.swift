@@ -7,17 +7,19 @@ final class PaywallTests: XCTestCase {
         let app = XCUIApplication()
         app.launchArguments += ["UITEST_PAYWALL", "-suppressWhatsNew", "YES"]
         app.launch()
-        let price = app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS '14.99'")).firstMatch
-        let loaded = price.waitForExistence(timeout: 60)
-        sleep(4)   // the sheet fades its plans in
+        // One whole snapshot every few seconds: a live query times out on a slow CI simulator.
+        var screen = ""
+        for _ in 0..<12 where !screen.contains("14.99") {
+            sleep(8)
+            if let now = try? app.snapshot() { screen = labels(in: now).joined(separator: " | ") }
+        }
+        sleep(4)   // the plans fade in
 
         let shot = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
         shot.name = "paywall"
         shot.lifetime = .keepAlways
         add(shot)
-        let screen = labels(in: try app.snapshot()).joined(separator: " | ")
-        XCTAssertTrue(loaded, "yearly price missing from: \(screen)")
-        for (what, pattern) in [("title", "Patois Pro"), ("monthly price", "[^0-9]1\\.99"), ("3-day trial", "(3|three)[ -]?days?"), ("restore", "restore")] {
+        for (what, pattern) in [("yearly price", "14\\.99"), ("title", "Patois Pro"), ("monthly price", "[^0-9]1\\.99"), ("3-day trial", "(3|three)[ -]?days?"), ("restore", "restore")] {
             XCTAssertNotNil(screen.range(of: pattern, options: [.regularExpression, .caseInsensitive]), "\(what) missing from: \(screen)")
         }
     }
