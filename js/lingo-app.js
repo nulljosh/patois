@@ -117,8 +117,7 @@ if (sb) sb.auth.onAuthStateChange((event) => { if (event === 'PASSWORD_RECOVERY'
 
 let currentUser = null;
 let userIsPro = false;
-// ponytail: owner account always gets Pro perks, no purchase flow to test against
-const ADMIN_EMAILS = ['trommatic@icloud.com'];
+let proInfo = { pro: false, source: null, trial: true };
 
 const DEFAULT_PROGRESS = {
     xp: 0,
@@ -305,6 +304,101 @@ async function initializeApp() {
     }
     updateShellForAuth();
     renderSubjects(gameState.selectedCategory);
+    handleProLink();
+}
+
+// ---- Patois Pro: unlimited hearts, and a missed day never breaks the streak. Lessons are free for everyone.
+// The shared API decides who is Pro and opens Stripe's page; nothing here can grant it.
+const PRO_PLANS = { monthly: '$1.99 a month', yearly: '$14.99 a year' };
+
+async function proCall(path, body) {
+    const session = sb ? (await sb.auth.getSession()).data.session : null;
+    if (!session) throw new Error('Sign in first.');
+    const response = await fetch(`https://api.jaybulb.com/pro/patois${path}`, {
+        method: body ? 'POST' : 'GET',
+        headers: { Authorization: `Bearer ${session.access_token}`, ...(body && { 'Content-Type': 'application/json' }) },
+        body: body && JSON.stringify(body),
+    });
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(data.error || 'Could not reach Patois Pro.');
+    return data;
+}
+
+async function refreshPro() {
+    try { proInfo = await proCall(''); } catch (_) { return; } // offline: keep what we knew
+    userIsPro = proInfo.pro;
+}
+
+// After paying, Stripe sends the person back a moment before its message reaches our server.
+async function waitForPro() {
+    for (let tries = 0; tries < 15 && !userIsPro; tries += 1) {
+        await refreshPro();
+        if (!userIsPro) await new Promise((done) => setTimeout(done, 2000));
+    }
+    updateStats();
+    renderProfilePanel();
+}
+
+// ?pro=1 opens the Pro offer, &pay=now skips the free days (used to check that real payments work).
+async function handleProLink() {
+    const params = new URLSearchParams(window.location.search);
+    const pro = params.get('pro');
+    if (!pro) return;
+    if (params.get('pay') === 'now') sessionStorage.setItem('lingo_pay_now', '1');
+    if (!currentUser || !localProfile) return; // asked again after sign-in, the address still has it
+    history.replaceState(null, '', window.location.pathname);
+    if (pro === 'done') { sessionStorage.removeItem('lingo_pay_now'); await waitForPro(); } else renderProfilePanel();
+}
+
+function renderProCard() {
+    const card = document.createElement('section');
+    card.className = 'profile-pro';
+    const title = document.createElement('div');
+    title.className = 'profile-pro-title';
+    title.textContent = userIsPro ? 'You have Patois Pro' : 'Patois Pro';
+    const copy = document.createElement('p');
+    copy.className = 'profile-pro-copy';
+    copy.textContent = 'Unlimited hearts, and a missed day never breaks your streak. Every lesson is free either way.';
+    card.append(title, copy);
+    const row = document.createElement('div');
+    row.className = 'profile-actions';
+    const note = document.createElement('div');
+    note.className = 'auth-feedback';
+    note.setAttribute('aria-live', 'polite');
+    const button = (label, primary, path, body) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = primary ? 'btn btn-primary' : 'btn';
+        b.textContent = label;
+        b.addEventListener('click', async () => {
+            b.disabled = true;
+            note.textContent = 'Opening…';
+            note.className = 'auth-feedback';
+            try {
+                window.location.href = (await proCall(path, body)).url;
+            } catch (error) {
+                note.textContent = error.message;
+                note.className = 'auth-feedback error';
+                b.disabled = false;
+            }
+        });
+        row.appendChild(b);
+    };
+    if (userIsPro) {
+        if (proInfo.source !== 'stripe') return card;
+        button('Manage or cancel', false, '/portal', {});
+    } else {
+        const payNow = sessionStorage.getItem('lingo_pay_now') === '1';
+        const trial = proInfo.trial && !payNow;
+        const terms = document.createElement('p');
+        terms.className = 'profile-pro-copy';
+        terms.textContent = trial ? 'Free for 3 days, then it renews until you cancel. Cancel any time.' : 'Starts today and renews until you cancel. Cancel any time.';
+        card.appendChild(terms);
+        button(PRO_PLANS.yearly, true, '/checkout', { plan: 'yearly', trial });
+        button(PRO_PLANS.monthly, false, '/checkout', { plan: 'monthly', trial });
+    }
+    card.append(row, note);
+    return card;
 }
 
 async function hydrateFromDb(uid) {
@@ -314,8 +408,8 @@ async function hydrateFromDb(uid) {
     ]);
     if (prof) {
         localStorage.setItem(PROFILE_KEY, JSON.stringify({ display_name: prof.display_name, avatar_id: prof.avatar_id }));
-        userIsPro = !!prof.is_pro || ADMIN_EMAILS.includes(currentUser?.email);
     }
+    await refreshPro();
     if (prog) {
         localStorage.setItem(PROGRESS_KEY, JSON.stringify({
             xp: prog.xp, streak: prog.streak, hearts: prog.hearts,
@@ -754,6 +848,7 @@ function renderProfilePanel() {
         overview.appendChild(item);
     });
     panel.appendChild(overview);
+    if (currentUser) panel.appendChild(renderProCard());
 
     const form = document.createElement('form');
     form.className = 'profile-form';
@@ -870,6 +965,8 @@ function renderProfilePanel() {
         if (sb) await sb.auth.signOut();
         clearAuthCookie();
         currentUser = null;
+        userIsPro = false;
+        proInfo = { pro: false, source: null, trial: true };
         localProfile = null;
         localStorage.removeItem(PROFILE_KEY);
         localStorage.removeItem(PROGRESS_KEY);
@@ -1000,6 +1097,7 @@ function setupEventListeners() {
         updateStats();
         updateShellForAuth();
         renderSubjects(gameState.selectedCategory);
+        handleProLink();
     });
 }
 
@@ -2349,7 +2447,7 @@ function checkAnswer() {
             gameState.lessonQuestions.push(question);
             gameState.totalQuestions += 1;
         }
-        gameState.hearts -= 1;
+        if (!userIsPro) gameState.hearts -= 1;
         vibrate([50, 30, 50]);
         questionCard.classList.add('incorrect-anim');
         setTimeout(() => questionCard.classList.remove('incorrect-anim'), 600);
@@ -2462,10 +2560,10 @@ function showResults() {
             gameState.streak += 1;
         } else {
             const diff = Math.floor((new Date(today) - new Date(progress.last_played)) / (1000 * 60 * 60 * 24));
-            if (diff > 1 && diff <= 2 && streakFreezes > 0) {
+            if (diff > 1 && diff <= 2 && (streakFreezes > 0 || userIsPro)) {
                 // Missed exactly one day and have a freeze banked: spend it to
-                // preserve the streak instead of resetting to 1.
-                streakFreezes -= 1;
+                // preserve the streak instead of resetting to 1. Pro never spends one.
+                if (!userIsPro) streakFreezes -= 1;
                 usedFreeze = true;
                 gameState.streak += 1;
             } else {
@@ -2473,8 +2571,8 @@ function showResults() {
             }
         }
     }
-    // Grant a freeze at every 7-day streak milestone (cap 2 banked, unlimited for Pro).
-    const freezeCap = userIsPro ? Infinity : 2;
+    // Grant a freeze at every 7-day streak milestone (cap 2 banked).
+    const freezeCap = 2;
     if (progress.last_played !== today && gameState.streak > 0 && gameState.streak % 7 === 0 && streakFreezes < freezeCap) {
         streakFreezes += 1;
     }
@@ -2569,7 +2667,7 @@ function continueLearning() {
 function updateStats() {
     document.getElementById('xp').textContent = gameState.xp;
     document.getElementById('streak').textContent = gameState.streak;
-    document.getElementById('hearts').textContent = gameState.hearts;
+    document.getElementById('hearts').textContent = userIsPro ? '\u221e' : gameState.hearts;
 }
 
 function shuffle(items) {

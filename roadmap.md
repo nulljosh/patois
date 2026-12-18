@@ -166,7 +166,7 @@ deployed and logged `deploy verified`, which is deploy.sh curling production and
 
 ## Shipped 2026-08-28, Sign in with Apple + Google sign-in (iOS + macOS)
 
-Added Sign in with Apple to both platforms (commit 8d59f7f). Bundle ID `com.nulljosh.lingo` was already registered on the shared Supabase `external_apple_client_id`. Added Google sign-in via OAuth browser flow (commit 4304ed0), the shared Supabase project already has working Google credentials. Both flows tested end to end on iOS and macOS. Reference implementation is Healstack macOS (tested 2026-08-28 by Joshua signing in as trommatic@icloud.com).
+Added Sign in with Apple to both platforms (commit 8d59f7f). Bundle ID `com.nulljosh.lingo` was already registered on the shared Supabase `external_apple_client_id`. Added Google sign-in via OAuth browser flow (commit 4304ed0), the shared Supabase project already has working Google credentials. Both flows tested end to end on iOS and macOS. Reference implementation is Healstack macOS (tested 2026-08-28 by Joshua signing in as info@jaybulb.com).
 
 **Joshua must physically test Apple/Google sign-in on macOS** to verify the system sheets work (cannot be automated; requires Touch ID).
 file per asset class. The "a plain git push publishes nothing" trap that staled the site for 2 weeks
@@ -333,7 +333,7 @@ Two Mac records, two different rejections. Both are macOS 1.1.1; iOS 1.1.3 is li
 
 Sign-in failure is shared with healstack and sparkjar, one root cause, three apps.
 
-Source: `asc web review show --app 6783501611 --apple-id trommatic@icloud.com` (needs `asc-login`;
+Source: `asc web review show --app 6783501611 --apple-id info@jaybulb.com` (needs `asc-login`;
 the public API only returns a generic "unresolved issues" wrapper). Submissions frozen
 The freeze lifted 2026-08-18; submission is now gated only on the four in-flight review verdicts.
 

@@ -1,7 +1,7 @@
 # Patois API
 
 Patois is a client-side learning app. Course content is static JSON under
-`/content` and progress lives in `localStorage`, mirrored to Supabase with the
+`/content` and progress lives in `localStorage`, mirrored to the shared API with the
 user's own session. There is no REST API of its own; the agent-facing interface
 is WebMCP.
 
@@ -11,6 +11,17 @@ Plain static files, no auth:
 
 - `GET /content/catalog.json` — categories and their subjects
 - `GET /content/courses/:subjectId.json` — one course pack (units → lessons → exercises)
+
+## Patois Pro
+
+Served by the shared API (`api.jaybulb.com`, repo `jaybulb-api`, `src/pro.js`), with the user's own session:
+
+- `GET /pro/patois` returns `{ pro, source, trial }`
+- `POST /pro/patois/checkout` `{ plan: 'monthly' | 'yearly', trial }` returns a Stripe page `{ url }`
+- `POST /pro/patois/portal` returns the page to change card or cancel
+
+Pro is $1.99 a month or $14.99 a year after 3 free days: unlimited hearts, and a missed day never breaks the streak.
+Lessons are free for everyone. `/app/?pro=1` opens the offer; `&pay=now` skips the free days to test a real payment.
 
 ## WebMCP
 

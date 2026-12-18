@@ -32,6 +32,7 @@ lexly/tonchi.jaybulb.com (aliases), the `lexly` URL scheme, and storage keys (`l
 
 - Data-driven JSON, framework-free, no build step. Web and iOS/macOS change together. No emojis, no em dashes.
 - Web gates the catalog behind an account; iOS/macOS deliberately do not (App Review 5.1.1(v)). Do not unify them.
+- Patois Pro (unlimited hearts, unbreakable streak) is decided by the shared API, `jaybulb-api/src/pro.js`; nothing in this repo may grant it. Lessons stay free.
 - Keep the `srs` card shape identical on both platforms; both write the `srs` column.
 
 ## Deploy and test
