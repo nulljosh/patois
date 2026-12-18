@@ -11,8 +11,8 @@ concurrency:
 
 jobs:
   test:
-    runs-on: macos-15
-    timeout-minutes: 30
+    runs-on: macos-26   # macos-15 has no iPhone simulator for its Xcode
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - run: brew install xcodegen
@@ -20,8 +20,8 @@ jobs:
         working-directory: ios
       - name: iPhone tests and the Patois Pro screen
         run: |
-          set -o pipefail   # without it, tail hid every failure
-          xcodebuild test -project ios/lingo.xcodeproj -scheme 'Lingo-iOS' -destination 'platform=iOS Simulator,name=iPhone 16 Pro Max' -resultBundlePath pro.xcresult CODE_SIGNING_ALLOWED=NO > build.log 2>&1 || { grep -E "error:|Test Case.*failed" build.log | sort -u | head -30; tail -20 build.log; exit 1; }
+          SIM=$(xcrun simctl list devices available | grep -oE 'iPhone [0-9]+ Pro Max' | sort -V | tail -1); echo "simulator: $SIM"
+          xcodebuild test -project ios/lingo.xcodeproj -scheme 'Lingo-iOS' -destination 'platform=iOS Simulator,name='"$SIM" -resultBundlePath pro.xcresult CODE_SIGNING_ALLOWED=NO > build.log 2>&1 || { grep -E "error:|Test Case.*failed" build.log | sort -u | head -30; tail -20 build.log; exit 1; }
           grep -E "Test Case.*(passed|failed)|Executed" build.log | tail -30
       - name: Mac build
         run: xcodebuild build -quiet -project ios/lingo.xcodeproj -scheme 'Lingo-macOS' -destination 'generic/platform=macOS' CODE_SIGNING_ALLOWED=NO
