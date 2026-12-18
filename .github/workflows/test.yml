@@ -12,13 +12,26 @@ concurrency:
 jobs:
   test:
     runs-on: macos-15
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - run: brew install xcodegen
       - run: xcodegen generate
         working-directory: ios
-      - run: xcodebuild test -project ios/*.xcodeproj -scheme 'Lingo-iOS' -destination 'platform=iOS Simulator,name=iPhone 16' CODE_SIGNING_ALLOWED=NO | tail -40
+      - name: iPhone tests and the Patois Pro screen
+        run: |
+          set -o pipefail   # without it, tail hid every failure
+          xcodebuild test -project ios/lingo.xcodeproj -scheme 'Lingo-iOS' -destination 'platform=iOS Simulator,name=iPhone 16 Pro Max' -resultBundlePath pro.xcresult CODE_SIGNING_ALLOWED=NO > build.log 2>&1 || { grep -E "error:|Test Case.*failed" build.log | sort -u | head -30; tail -20 build.log; exit 1; }
+          grep -E "Test Case.*(passed|failed)|Executed" build.log | tail -30
+      - name: Mac build
+        run: xcodebuild build -quiet -project ios/lingo.xcodeproj -scheme 'Lingo-macOS' -destination 'generic/platform=macOS' CODE_SIGNING_ALLOWED=NO
+      - if: always()
+        run: xcrun xcresulttool export attachments --path pro.xcresult --output-path shots || true
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: shots
+          path: shots
 
   docs:
     runs-on: ubuntu-latest

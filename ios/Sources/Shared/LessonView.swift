@@ -55,7 +55,7 @@ struct LessonView: View {
                         HStack(spacing: 12) {
                             ProgressTrack(fraction: Double(index) / Double(max(queue.count, 1)))
                             if combo >= 2 { ComboBadge(count: combo) }
-                            HeartsRow(hearts: store.progress.hearts)
+                            HeartsRow(hearts: store.progress.hearts, unlimited: store.isPro)
                         }
                         Text(prompt(for: exercise)).font(.largeTitle.bold()).padding(.vertical, 8)
                         if let fen = exercise.fen { ChessBoard(fen: fen) }
@@ -456,17 +456,24 @@ private struct FlowRow: Layout {
 
 private struct HeartsRow: View {
     let hearts: Int
+    let unlimited: Bool
 
     var body: some View {
         HStack(spacing: 4) {
-            ForEach(0..<5, id: \.self) { index in
-                Image(systemName: index < hearts ? "heart.fill" : "heart")
-                    .foregroundStyle(index < hearts ? Color(hex: "c44040") : Color.secondary.opacity(0.4))
-                    .symbolEffect(.bounce, value: hearts)
+            if unlimited {
+                Image(systemName: "heart.fill").foregroundStyle(Color(hex: "c44040"))
+                Image(systemName: "infinity").foregroundStyle(.secondary)
+            } else {
+                ForEach(0..<5, id: \.self) { index in
+                    Image(systemName: index < hearts ? "heart.fill" : "heart")
+                        .foregroundStyle(index < hearts ? Color(hex: "c44040") : Color.secondary.opacity(0.4))
+                        .symbolEffect(.bounce, value: hearts)
+                }
             }
         }
         .font(.footnote)
-        .accessibilityLabel("\(hearts) hearts remaining")
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(unlimited ? "Unlimited hearts" : "\(hearts) hearts remaining")
     }
 }
 

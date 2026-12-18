@@ -51,4 +51,32 @@ final class ContentStoreTests: XCTestCase {
         let notes = try JSONDecoder().decode(Notes.self, from: data)
         XCTAssertFalse(notes.sections.isEmpty)
     }
+
+    private func store(pro: Bool, streak: Int, daysAgo: Int) -> ContentStore {
+        UserDefaults.standard.removeObject(forKey: "lingo.progress")
+        let fmt = DateFormatter(); fmt.dateFormat = "yyyy-MM-dd"
+        let store = ContentStore()
+        store.isPro = pro
+        store.progress = LingoProgress()
+        store.progress.streak = streak
+        store.progress.lastPlayed = fmt.string(from: Calendar.current.date(byAdding: .day, value: -daysAgo, to: Date())!)
+        return store
+    }
+
+    func testProKeepsEveryHeart() {
+        for pro in [false, true] {
+            let store = store(pro: pro, streak: 0, daysAgo: 0)
+            for i in 0..<6 { store.recordAnswer(correct: false, exerciseId: "e\(i)", lessonId: "l") }
+            XCTAssertEqual(store.progress.hearts, pro ? 5 : 0)
+            XCTAssertEqual(store.lessonPassed(correct: 6, total: 10), pro)
+        }
+    }
+
+    func testProForgivesOneMissedDayOnly() {
+        for (pro, daysAgo, streak) in [(false, 1, 9), (false, 2, 1), (true, 2, 9), (true, 3, 1)] {
+            let store = store(pro: pro, streak: 8, daysAgo: daysAgo)
+            store.completeLesson("spanish", "l1")
+            XCTAssertEqual(store.progress.streak, streak, "pro \(pro), last played \(daysAgo) days ago")
+        }
+    }
 }

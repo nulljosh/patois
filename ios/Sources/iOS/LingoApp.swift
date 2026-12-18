@@ -17,6 +17,8 @@ struct LingoApp: App {
             }
             .tint(Color(hex: "5B9BD5"))
             .overlay { WhatsNewSheet() }
+            .tracksPro(store, auth: auth)
+            .sheet(isPresented: .constant(CommandLine.arguments.contains("UITEST_PAYWALL"))) { PatoisProView(store: store) }  // the App Review image
             .onChange(of: scenePhase) { _, phase in
                 guard phase == .active else { return }
                 Task { await DailyReminder.reschedule(playedToday: store.playedToday) }

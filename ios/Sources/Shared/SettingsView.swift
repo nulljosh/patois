@@ -55,6 +55,7 @@ struct SettingsView: View {
                     Text("Sign in to sync your progress across devices.")
                 }
             }
+            PatoisProSection(store: store)
             #if os(iOS)
             Section {
                 Toggle("Daily reminder", isOn: $dailyReminder)

@@ -19,9 +19,11 @@ schemes:
       targets:
         Lingo-iOS: all
         Lingo-iOSTests: [test]
+        Lingo-iOSUITests: [test]
     test:
       targets:
         - Lingo-iOSTests
+        - Lingo-iOSUITests
   Lingo-macOS:
     build:
       targets:
@@ -102,6 +104,17 @@ targets:
     platform: iOS
     sources:
       - path: Tests
+    dependencies:
+      - target: Lingo-iOS
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+
+  Lingo-iOSUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: UITests
     dependencies:
       - target: Lingo-iOS
     settings:
