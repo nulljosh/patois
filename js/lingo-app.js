@@ -2098,7 +2098,7 @@ function renderQuestion(question) {
                 btn.className = 'match-btn';
                 btn.dataset.key = String(cell.key);
                 btn.dataset.side = cell.side;
-                btn.textContent = cell.text;
+                btn.textContent = mt(cell.text);
                 btn.addEventListener('click', () => selectMatch(btn, question, total));
                 col.appendChild(btn);
             });

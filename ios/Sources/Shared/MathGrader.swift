@@ -38,7 +38,7 @@ extension CoursePack {
             Unit(id: u.id, title: u.title, tip: u.tip.map(p), preview: u.preview, lessons: u.lessons.map { l in
                 Lesson(id: l.id, title: l.title, exercises: l.exercises.map { e in
                     Exercise(type: e.type, question: p(e.question), answer: p(e.answer), choices: e.choices?.map(p),
-                             words: e.words, audio: e.audio, pairs: e.pairs, fen: e.fen, explain: e.explain.map(p), id: e.id)
+                             words: e.words, audio: e.audio, pairs: e.pairs?.map { $0.map(p) }, fen: e.fen, explain: e.explain.map(p), id: e.id)
                 })
             })
         })

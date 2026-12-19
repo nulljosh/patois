@@ -3,16 +3,16 @@
   "name": "Trigonometry",
   "category": "math",
   "icon": "fa-solid fa-wave-square",
-  "level": "Sine, Cosine, Tangent",
-  "version": 1,
+  "level": "Triangles to Equations",
+  "version": 2,
   "units": [
     {
       "id": "u1",
-      "title": "All",
+      "title": "The Basics",
       "lessons": [
         {
           "id": "u1l1",
-          "title": "Lesson 1",
+          "title": "First values",
           "exercises": [
             {
               "type": "math",
@@ -66,7 +66,7 @@
         },
         {
           "id": "u1l2",
-          "title": "Lesson 2",
+          "title": "Names and formulas",
           "exercises": [
             {
               "type": "math",
@@ -138,7 +138,7 @@
         },
         {
           "id": "u1l3",
-          "title": "Lesson 3",
+          "title": "Mixed practice",
           "exercises": [
             {
               "type": "mathChoice",
@@ -151,6 +151,647 @@
                 "57.3 approximately"
               ],
               "id": "trigonometry_14"
+            },
+            {
+              "type": "math",
+              "question": "sin(0)",
+              "answer": "0",
+              "explain": "At 0 degrees the point on the unit circle has height 0.",
+              "id": "trigonometry_15"
+            },
+            {
+              "type": "math",
+              "question": "cos(90)",
+              "answer": "0",
+              "explain": "At 90 degrees the point is straight up, so its x is 0.",
+              "id": "trigonometry_16"
+            },
+            {
+              "type": "mathChoice",
+              "question": "How many radians are in a full turn?",
+              "answer": "2pi",
+              "choices": [
+                "2pi",
+                "360",
+                "pi",
+                "4pi"
+              ],
+              "explain": "The circumference of a circle with radius 1 is 2pi.",
+              "id": "trigonometry_17"
+            },
+            {
+              "type": "mathChoice",
+              "question": "In a right triangle, which side is the hypotenuse?",
+              "answer": "The side across from the right angle",
+              "choices": [
+                "The side along the bottom",
+                "The side across from the right angle",
+                "The shortest side",
+                "Either side touching the right angle"
+              ],
+              "explain": "It is always the longest side.",
+              "id": "trigonometry_18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Right Triangles",
+      "tip": "SOH CAH TOA: sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, tangent is opposite over adjacent. Angles here are in degrees.",
+      "lessons": [
+        {
+          "id": "u2l1",
+          "title": "The three ratios",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "A right triangle has opposite 3, adjacent 4 and hypotenuse 5. What is sin of the angle?",
+              "answer": "3/5",
+              "explain": "Opposite over hypotenuse.",
+              "id": "trigonometry_u2_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "A right triangle has opposite 5 and adjacent 12. What is tan of the angle?",
+              "answer": "5/12",
+              "explain": "Opposite over adjacent.",
+              "id": "trigonometry_u2_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "A right triangle has opposite 5 and adjacent 12. What is cos of the angle?",
+              "answer": "12/13",
+              "explain": "The hypotenuse is sqrt(25 + 144) = 13.",
+              "id": "trigonometry_u2_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "sin(A) = 4/5 and A is acute. What is cos(A)?",
+              "answer": "3/5",
+              "explain": "cos(A) = sqrt(1 - 16/25) = 3/5.",
+              "id": "trigonometry_u2_l1_3"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "sin(30)",
+                  "1/2"
+                ],
+                [
+                  "sin(60)",
+                  "sqrt(3)/2"
+                ],
+                [
+                  "tan(45)",
+                  "1"
+                ],
+                [
+                  "cos(90)",
+                  "0"
+                ]
+              ],
+              "explain": "These come from the half square and the half equilateral triangle.",
+              "id": "trigonometry_u2_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u2l2",
+          "title": "Finding sides and angles",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "The hypotenuse is 10 and an angle is 30 degrees. How long is the opposite side?",
+              "answer": "5",
+              "explain": "10 x sin(30) = 10 x 0.5 = 5.",
+              "id": "trigonometry_u2_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "The hypotenuse is 8 and an angle is 60 degrees. How long is the adjacent side?",
+              "answer": "4",
+              "explain": "8 x cos(60) = 4.",
+              "id": "trigonometry_u2_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "Opposite and adjacent sides are both 7. How many degrees is the angle?",
+              "answer": "45",
+              "explain": "tan of the angle is 7/7 = 1, so it is 45 degrees.",
+              "id": "trigonometry_u2_l2_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "A 6 m ladder leans at 60 degrees to the ground. How high up the wall does it reach?",
+              "answer": "3sqrt(3) m",
+              "choices": [
+                "2sqrt(3) m",
+                "6sqrt(3) m",
+                "3 m",
+                "3sqrt(3) m"
+              ],
+              "explain": "6 x sin(60) = 6 x sqrt(3)/2 = 3sqrt(3).",
+              "id": "trigonometry_u2_l2_3"
+            },
+            {
+              "type": "math",
+              "question": "From 20 m away, the top of a tree is at 45 degrees from the ground. How many metres tall is the tree?",
+              "answer": "20",
+              "explain": "tan(45) = 1, so the height equals the distance.",
+              "id": "trigonometry_u2_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "The Unit Circle",
+      "tip": "180 degrees is pi radians. On the unit circle, cos is the x coordinate and sin is the y coordinate.",
+      "lessons": [
+        {
+          "id": "u3l1",
+          "title": "Radians",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "Convert 60 degrees to radians",
+              "answer": "pi/3",
+              "choices": [
+                "pi/4",
+                "pi/6",
+                "pi/3",
+                "2pi/3"
+              ],
+              "explain": "60/180 = 1/3.",
+              "id": "trigonometry_u3_l1_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Convert 135 degrees to radians",
+              "answer": "3pi/4",
+              "choices": [
+                "5pi/4",
+                "3pi/4",
+                "4pi/3",
+                "2pi/3"
+              ],
+              "explain": "135/180 = 3/4.",
+              "id": "trigonometry_u3_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "Convert pi/6 to degrees",
+              "answer": "30",
+              "explain": "180 / 6 = 30.",
+              "id": "trigonometry_u3_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "Convert 3pi/2 to degrees",
+              "answer": "270",
+              "explain": "3 x 180 / 2 = 270.",
+              "id": "trigonometry_u3_l1_3"
+            },
+            {
+              "type": "math",
+              "question": "A circle has radius 5. How long is the arc for an angle of 2 radians?",
+              "answer": "10",
+              "explain": "Arc length is radius times angle: 5 x 2 = 10.",
+              "id": "trigonometry_u3_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u3l2",
+          "title": "All four quadrants",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "In which quadrant is sine positive and cosine negative?",
+              "answer": "Quadrant 2",
+              "choices": [
+                "Quadrant 2",
+                "Quadrant 1",
+                "Quadrant 3",
+                "Quadrant 4"
+              ],
+              "explain": "Top left: y is up and x is left.",
+              "id": "trigonometry_u3_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "sin(150 degrees)",
+              "answer": "1/2",
+              "explain": "150 has reference angle 30, and sine is positive in quadrant 2.",
+              "id": "trigonometry_u3_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "cos(240 degrees)",
+              "answer": "-1/2",
+              "explain": "240 has reference angle 60, and cosine is negative in quadrant 3.",
+              "id": "trigonometry_u3_l2_2"
+            },
+            {
+              "type": "math",
+              "question": "tan(315 degrees)",
+              "answer": "-1",
+              "explain": "315 has reference angle 45, and tangent is negative in quadrant 4.",
+              "id": "trigonometry_u3_l2_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which angle points the same way as 400 degrees?",
+              "answer": "40 degrees",
+              "choices": [
+                "320 degrees",
+                "80 degrees",
+                "140 degrees",
+                "40 degrees"
+              ],
+              "explain": "400 - 360 = 40.",
+              "id": "trigonometry_u3_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Graphs",
+      "tip": "In y = a sin(bx) + c, the amplitude is |a|, the period is 2pi/b and the middle line is y = c.",
+      "lessons": [
+        {
+          "id": "u4l1",
+          "title": "Amplitude and period",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Amplitude of y = 4sin(x)",
+              "answer": "4",
+              "explain": "The graph reaches 4 above and 4 below the middle.",
+              "id": "trigonometry_u4_l1_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Period of y = sin(2x)",
+              "answer": "pi",
+              "choices": [
+                "pi/2",
+                "2pi",
+                "pi",
+                "4pi"
+              ],
+              "explain": "2pi / 2 = pi.",
+              "id": "trigonometry_u4_l1_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Period of y = tan(x)",
+              "answer": "pi",
+              "choices": [
+                "3pi",
+                "pi/2",
+                "pi",
+                "2pi"
+              ],
+              "explain": "Tangent repeats every half turn.",
+              "id": "trigonometry_u4_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "Largest value of y = 3cos(x) + 2",
+              "answer": "5",
+              "explain": "Cosine tops out at 1, so 3 + 2 = 5.",
+              "id": "trigonometry_u4_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Period of y = cos(x/2)",
+              "answer": "4pi",
+              "choices": [
+                "4pi",
+                "2pi",
+                "pi/2",
+                "pi"
+              ],
+              "explain": "2pi divided by 1/2 is 4pi.",
+              "id": "trigonometry_u4_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u4l2",
+          "title": "Shifts and shapes",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "y = sin(x - pi/2) is the sine graph moved",
+              "answer": "Right by pi/2",
+              "choices": [
+                "Down by pi/2",
+                "Right by pi/2",
+                "Left by pi/2",
+                "Up by pi/2"
+              ],
+              "explain": "Subtracting inside the bracket moves the graph right.",
+              "id": "trigonometry_u4_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "What is the middle line of y = 2sin(x) - 3? y = ?",
+              "answer": "-3",
+              "explain": "The graph swings 2 above and below y = -3.",
+              "id": "trigonometry_u4_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "What is y = cos(x) at x = 0?",
+              "answer": "1",
+              "explain": "The cosine graph starts at its highest point.",
+              "id": "trigonometry_u4_l2_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Where does tan(x) have no value?",
+              "answer": "x = pi/2",
+              "choices": [
+                "x = pi/4",
+                "x = pi",
+                "x = 0",
+                "x = pi/2"
+              ],
+              "explain": "cos(pi/2) = 0, and you cannot divide by 0.",
+              "id": "trigonometry_u4_l2_3"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "y = 2sin(x)",
+                  "amplitude 2"
+                ],
+                [
+                  "y = sin(4x)",
+                  "period pi/2"
+                ],
+                [
+                  "y = sin(x) + 2",
+                  "up 2"
+                ],
+                [
+                  "y = -sin(x)",
+                  "flipped over the x-axis"
+                ]
+              ],
+              "explain": "Outside numbers change heights, inside numbers change the period.",
+              "id": "trigonometry_u4_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Identities",
+      "tip": "sin^2(x) + cos^2(x) = 1 is the parent identity. Divide it by cos^2(x) to get tan^2(x) + 1 = sec^2(x).",
+      "lessons": [
+        {
+          "id": "u5l1",
+          "title": "Basic identities",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "Which is equal to 1 - sin^2(x)?",
+              "answer": "cos^2(x)",
+              "choices": [
+                "-cos^2(x)",
+                "1 + cos^2(x)",
+                "tan^2(x)",
+                "cos^2(x)"
+              ],
+              "explain": "Move sin^2(x) to the other side of sin^2(x) + cos^2(x) = 1.",
+              "id": "trigonometry_u5_l1_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "sec(x) is the same as",
+              "answer": "1/cos(x)",
+              "choices": [
+                "cos(x)/sin(x)",
+                "1/cos(x)",
+                "1/sin(x)",
+                "1/tan(x)"
+              ],
+              "explain": "Secant goes with cosine, cosecant goes with sine.",
+              "id": "trigonometry_u5_l1_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Simplify tan(x) * cos(x)",
+              "answer": "sin(x)",
+              "choices": [
+                "sin(x)",
+                "1/sin(x)",
+                "cos(x)",
+                "1"
+              ],
+              "explain": "tan(x) = sin(x)/cos(x), so the cosines cancel.",
+              "id": "trigonometry_u5_l1_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "sin(-x) is equal to",
+              "answer": "-sin(x)",
+              "choices": [
+                "sin(x)",
+                "-cos(x)",
+                "-sin(x)",
+                "cos(x)"
+              ],
+              "explain": "Sine is an odd function.",
+              "id": "trigonometry_u5_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "cos(90 - x), in degrees, is equal to",
+              "answer": "sin(x)",
+              "choices": [
+                "sin(x)",
+                "cos(x)",
+                "tan(x)",
+                "-sin(x)"
+              ],
+              "explain": "The two acute angles of a right triangle swap sine and cosine.",
+              "id": "trigonometry_u5_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u5l2",
+          "title": "Sums and double angles",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "sin(2x) is equal to",
+              "answer": "2sin(x)cos(x)",
+              "choices": [
+                "2sin(x)",
+                "sin(x)cos(x)",
+                "2sin(x)cos(x)",
+                "sin^2(x) + cos^2(x)"
+              ],
+              "explain": "Put A = B = x into the sine sum formula.",
+              "id": "trigonometry_u5_l2_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "cos(2x) is equal to",
+              "answer": "1 - 2sin^2(x)",
+              "choices": [
+                "2cos(x)",
+                "1 - 2sin^2(x)",
+                "1 + 2sin^2(x)",
+                "1 - sin^2(x)"
+              ],
+              "explain": "cos^2(x) - sin^2(x) with cos^2(x) = 1 - sin^2(x).",
+              "id": "trigonometry_u5_l2_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "sin(A + B) is equal to",
+              "answer": "sin(A)cos(B) + cos(A)sin(B)",
+              "choices": [
+                "sin(A)cos(B) - cos(A)sin(B)",
+                "cos(A)cos(B) - sin(A)sin(B)",
+                "sin(A) + sin(B)",
+                "sin(A)cos(B) + cos(A)sin(B)"
+              ],
+              "explain": "Sine mixes: sin cos plus cos sin.",
+              "id": "trigonometry_u5_l2_2"
+            },
+            {
+              "type": "math",
+              "question": "sin(x) = 3/5 and cos(x) = 4/5. What is sin(2x)?",
+              "answer": "24/25",
+              "explain": "2 x 3/5 x 4/5 = 24/25.",
+              "id": "trigonometry_u5_l2_3"
+            },
+            {
+              "type": "math",
+              "question": "cos(x) = 1/3. What is cos(2x)?",
+              "answer": "-7/9",
+              "explain": "2cos^2(x) - 1 = 2/9 - 1 = -7/9.",
+              "id": "trigonometry_u5_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Equations & Laws",
+      "tip": "Sine law: a/sin(A) = b/sin(B). Cosine law: c^2 = a^2 + b^2 - 2ab cos(C).",
+      "lessons": [
+        {
+          "id": "u6l1",
+          "title": "Solving equations",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Solve sin(x) = 1/2 for 0 to 360 degrees. Type both angles",
+              "answer": "30, 150",
+              "explain": "Sine is positive in quadrants 1 and 2: 30 and 180 - 30.",
+              "id": "trigonometry_u6_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "Solve cos(x) = -1 for 0 to 360 degrees",
+              "answer": "180",
+              "explain": "The point on the unit circle is at the far left.",
+              "id": "trigonometry_u6_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "Solve tan(x) = 1 for 0 to 360 degrees. Type both angles",
+              "answer": "45, 225",
+              "explain": "Tangent repeats every 180 degrees.",
+              "id": "trigonometry_u6_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "How many solutions does sin(x) = 0.3 have from 0 to 360 degrees?",
+              "answer": "2",
+              "explain": "The line y = 0.3 crosses one arch of the sine graph twice.",
+              "id": "trigonometry_u6_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which equation has no solution?",
+              "answer": "cos(x) = 2",
+              "choices": [
+                "cos(x) = 0",
+                "tan(x) = 2",
+                "sin(x) = -1",
+                "cos(x) = 2"
+              ],
+              "explain": "Sine and cosine never go above 1. Tangent can be anything.",
+              "id": "trigonometry_u6_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u6l2",
+          "title": "Any triangle",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "A triangle has sides 5 and 8 with a 60 degree angle between them. How long is the third side?",
+              "answer": "7",
+              "explain": "25 + 64 - 2 x 5 x 8 x 0.5 = 49, and sqrt(49) = 7.",
+              "id": "trigonometry_u6_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "A = 30 degrees, a = 6 and B = 90 degrees. What is b?",
+              "answer": "12",
+              "explain": "6/sin(30) = 12, and sin(90) = 1.",
+              "id": "trigonometry_u6_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "Area of a triangle with sides 10 and 6 and a 30 degree angle between them",
+              "answer": "15",
+              "explain": "1/2 x 10 x 6 x sin(30) = 15.",
+              "id": "trigonometry_u6_l2_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "You know all three sides of a triangle and want an angle. Which tool do you start with?",
+              "answer": "Cosine law",
+              "choices": [
+                "Cosine law",
+                "Pythagorean theorem",
+                "SOH CAH TOA",
+                "Sine law"
+              ],
+              "explain": "The sine law needs an angle to start from, and the others need a right angle.",
+              "id": "trigonometry_u6_l2_3"
+            },
+            {
+              "type": "math",
+              "question": "A triangle has sides 3, 5 and 7. How many degrees is the angle across from the 7?",
+              "answer": "120",
+              "explain": "cos(C) = (9 + 25 - 49)/30 = -1/2, so C = 120.",
+              "id": "trigonometry_u6_l2_4"
             }
           ]
         }

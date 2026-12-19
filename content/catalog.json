@@ -865,28 +865,28 @@
           "id": "arithmetic",
           "name": "Arithmetic",
           "icon": "fa-solid fa-plus",
-          "level": "Basic Math",
+          "level": "Basics to Ratios",
           "packPath": "/content/courses/arithmetic.json"
         },
         {
           "id": "algebra",
           "name": "Algebra",
           "icon": "fa-solid fa-superscript",
-          "level": "Equations & Variables",
+          "level": "Equations to Quadratics",
           "packPath": "/content/courses/algebra.json"
         },
         {
           "id": "geometry",
           "name": "Geometry",
           "icon": "fa-solid fa-draw-polygon",
-          "level": "Shapes & Angles",
+          "level": "Angles to Coordinates",
           "packPath": "/content/courses/geometry.json"
         },
         {
           "id": "trigonometry",
           "name": "Trigonometry",
           "icon": "fa-solid fa-wave-square",
-          "level": "Sine, Cosine, Tangent",
+          "level": "Triangles to Equations",
           "packPath": "/content/courses/trigonometry.json"
         },
         {
@@ -914,21 +914,21 @@
           "id": "statistics",
           "name": "Statistics",
           "icon": "fa-solid fa-chart-bar",
-          "level": "Data Analysis",
+          "level": "Averages to Testing",
           "packPath": "/content/courses/statistics.json"
         },
         {
           "id": "linear_algebra",
           "name": "Linear Algebra",
           "icon": "fa-solid fa-table-cells",
-          "level": "Matrices & Vectors",
+          "level": "Vectors to Eigenvalues",
           "packPath": "/content/courses/linear_algebra.json"
         },
         {
           "id": "logic",
           "name": "Logic",
           "icon": "fa-solid fa-puzzle-piece",
-          "level": "Puzzles & Reasoning",
+          "level": "Connectives to Proof",
           "packPath": "/content/courses/logic.json"
         },
         {

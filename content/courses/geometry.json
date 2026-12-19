@@ -3,16 +3,16 @@
   "name": "Geometry",
   "category": "math",
   "icon": "fa-solid fa-draw-polygon",
-  "level": "Shapes & Angles",
-  "version": 1,
+  "level": "Angles to Coordinates",
+  "version": 2,
   "units": [
     {
       "id": "u1",
-      "title": "All",
+      "title": "The Basics",
       "lessons": [
         {
           "id": "u1l1",
-          "title": "Lesson 1",
+          "title": "Area and perimeter",
           "exercises": [
             {
               "type": "math",
@@ -60,7 +60,7 @@
         },
         {
           "id": "u1l2",
-          "title": "Lesson 2",
+          "title": "Shapes and formulas",
           "exercises": [
             {
               "type": "math",
@@ -132,7 +132,7 @@
         },
         {
           "id": "u1l3",
-          "title": "Lesson 3",
+          "title": "Mixed practice",
           "exercises": [
             {
               "type": "mathChoice",
@@ -145,6 +145,629 @@
                 "Nonagon"
               ],
               "id": "geometry_14"
+            },
+            {
+              "type": "math",
+              "question": "Area of a parallelogram: base 12, height 5",
+              "answer": "60",
+              "explain": "Base times height: 12 x 5 = 60.",
+              "id": "geometry_15"
+            },
+            {
+              "type": "math",
+              "question": "Perimeter of a rectangle: length 9, width 4",
+              "answer": "26",
+              "explain": "2 x 9 + 2 x 4 = 26.",
+              "id": "geometry_16"
+            },
+            {
+              "type": "math",
+              "question": "Area of a trapezoid: parallel sides 6 and 10, height 4",
+              "answer": "32",
+              "explain": "The average of the sides is 8, and 8 x 4 = 32.",
+              "id": "geometry_17"
+            },
+            {
+              "type": "mathChoice",
+              "question": "A triangle with all three sides different is called",
+              "answer": "Scalene",
+              "choices": [
+                "Equilateral",
+                "Isosceles",
+                "Right",
+                "Scalene"
+              ],
+              "explain": "Isosceles has two equal sides and equilateral has three.",
+              "id": "geometry_18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Angles",
+      "tip": "Angles on a straight line add to 180 degrees, and angles around a point add to 360.",
+      "lessons": [
+        {
+          "id": "u2l1",
+          "title": "Lines and angles",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Two angles on a straight line. One is 65 degrees. What is the other, in degrees?",
+              "answer": "115",
+              "explain": "180 - 65 = 115.",
+              "id": "geometry_u2_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "What is the complement of a 38 degree angle, in degrees?",
+              "answer": "52",
+              "explain": "Complementary angles add to 90: 90 - 38 = 52.",
+              "id": "geometry_u2_l1_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Two straight lines cross. The angles opposite each other are",
+              "answer": "Equal",
+              "choices": [
+                "Equal",
+                "Complementary",
+                "Always 90 degrees",
+                "Different sizes"
+              ],
+              "explain": "Opposite angles at a crossing are always equal.",
+              "id": "geometry_u2_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "Parallel lines are cut by a third line. One angle is 70 degrees. What is its corresponding angle, in degrees?",
+              "answer": "70",
+              "explain": "Corresponding angles on parallel lines are equal.",
+              "id": "geometry_u2_l1_3"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "Acute",
+                  "40 degrees"
+                ],
+                [
+                  "Right",
+                  "90 degrees"
+                ],
+                [
+                  "Obtuse",
+                  "130 degrees"
+                ],
+                [
+                  "Straight",
+                  "180 degrees"
+                ]
+              ],
+              "explain": "Acute is under 90, obtuse is between 90 and 180.",
+              "id": "geometry_u2_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u2l2",
+          "title": "Angles in polygons",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Two angles of a triangle are 50 and 60 degrees. What is the third, in degrees?",
+              "answer": "70",
+              "explain": "180 - 50 - 60 = 70.",
+              "id": "geometry_u2_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "An isosceles triangle has a 40 degree angle between its equal sides. How many degrees is each other angle?",
+              "answer": "70",
+              "explain": "(180 - 40) / 2 = 70.",
+              "id": "geometry_u2_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "Sum of the interior angles of a pentagon, in degrees",
+              "answer": "540",
+              "explain": "(5 - 2) x 180 = 540.",
+              "id": "geometry_u2_l2_2"
+            },
+            {
+              "type": "math",
+              "question": "Each interior angle of a regular octagon, in degrees",
+              "answer": "135",
+              "explain": "The sum is 6 x 180 = 1080, and 1080 / 8 = 135.",
+              "id": "geometry_u2_l2_3"
+            },
+            {
+              "type": "math",
+              "question": "A regular polygon has exterior angles of 30 degrees. How many sides does it have?",
+              "answer": "12",
+              "explain": "Exterior angles add to 360, and 360 / 30 = 12.",
+              "id": "geometry_u2_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Triangles",
+      "tip": "In a right triangle, a^2 + b^2 = c^2, where c is the side across from the right angle.",
+      "lessons": [
+        {
+          "id": "u3l1",
+          "title": "The Pythagorean theorem",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Hypotenuse of a right triangle with legs 5 and 12",
+              "answer": "13",
+              "explain": "25 + 144 = 169, and sqrt(169) = 13.",
+              "id": "geometry_u3_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "A right triangle has hypotenuse 10 and one leg 6. How long is the other leg?",
+              "answer": "8",
+              "explain": "100 - 36 = 64, and sqrt(64) = 8.",
+              "id": "geometry_u3_l1_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which side lengths make a right triangle?",
+              "answer": "8, 15, 17",
+              "choices": [
+                "4, 5, 6",
+                "5, 10, 12",
+                "8, 15, 17",
+                "7, 8, 9"
+              ],
+              "explain": "64 + 225 = 289 = 17^2.",
+              "id": "geometry_u3_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "A 13 m ladder stands 5 m from a wall. How many metres up does it reach?",
+              "answer": "12",
+              "explain": "169 - 25 = 144, and sqrt(144) = 12.",
+              "id": "geometry_u3_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Diagonal of a square with side 4",
+              "answer": "4sqrt(2)",
+              "choices": [
+                "8",
+                "4sqrt(2)",
+                "16",
+                "2sqrt(2)"
+              ],
+              "explain": "sqrt(16 + 16) = sqrt(32) = 4sqrt(2).",
+              "id": "geometry_u3_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u3l2",
+          "title": "Similar and congruent",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "Similar triangles always have",
+              "answer": "The same angles",
+              "choices": [
+                "The same angles",
+                "The same side lengths",
+                "The same perimeter",
+                "The same area"
+              ],
+              "explain": "Similar means the same shape, not the same size.",
+              "id": "geometry_u3_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "Similar triangles have matching sides 4 and 10. Another side of the small one is 6. What is the matching side of the big one?",
+              "answer": "15",
+              "explain": "The scale factor is 10/4 = 2.5, and 6 x 2.5 = 15.",
+              "id": "geometry_u3_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "A shape is enlarged by scale factor 3. Its area is multiplied by what?",
+              "answer": "9",
+              "explain": "Area grows with the square: 3^2 = 9.",
+              "id": "geometry_u3_l2_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which of these does NOT prove two triangles congruent?",
+              "answer": "AAA",
+              "choices": [
+                "SAS",
+                "SSS",
+                "AAA",
+                "ASA"
+              ],
+              "explain": "Equal angles only prove the same shape. The size can differ.",
+              "id": "geometry_u3_l2_3"
+            },
+            {
+              "type": "math",
+              "question": "A 2 m pole casts a 3 m shadow. A tree casts a 12 m shadow. How many metres tall is the tree?",
+              "answer": "8",
+              "explain": "12 is 4 times 3, so the tree is 4 x 2 = 8.",
+              "id": "geometry_u3_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Circles",
+      "tip": "Circumference is 2 * pi * r and area is pi * r^2. The diameter is twice the radius.",
+      "lessons": [
+        {
+          "id": "u4l1",
+          "title": "Around and inside",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "Area of a circle with radius 5",
+              "answer": "25pi",
+              "choices": [
+                "5pi",
+                "25pi",
+                "100pi",
+                "10pi"
+              ],
+              "explain": "pi * 5^2 = 25pi.",
+              "id": "geometry_u4_l1_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Circumference of a circle with diameter 12",
+              "answer": "12pi",
+              "choices": [
+                "24pi",
+                "36pi",
+                "6pi",
+                "12pi"
+              ],
+              "explain": "pi times the diameter.",
+              "id": "geometry_u4_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "A circle has area 49pi. What is its radius?",
+              "answer": "7",
+              "explain": "r^2 = 49, so r = 7.",
+              "id": "geometry_u4_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "A circle has circumference 18pi. What is its radius?",
+              "answer": "9",
+              "explain": "2r = 18, so r = 9.",
+              "id": "geometry_u4_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "The area between circles of radius 3 and radius 5 with the same centre",
+              "answer": "16pi",
+              "choices": [
+                "16pi",
+                "34pi",
+                "4pi",
+                "2pi"
+              ],
+              "explain": "25pi - 9pi = 16pi.",
+              "id": "geometry_u4_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u4l2",
+          "title": "Arcs, sectors and angles",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "Area of a 90 degree sector of a circle with radius 4",
+              "answer": "4pi",
+              "choices": [
+                "16pi",
+                "4pi",
+                "8pi",
+                "2pi"
+              ],
+              "explain": "A quarter of 16pi is 4pi.",
+              "id": "geometry_u4_l2_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Arc length for 60 degrees in a circle with radius 9",
+              "answer": "3pi",
+              "choices": [
+                "18pi",
+                "6pi",
+                "3pi",
+                "9pi"
+              ],
+              "explain": "60/360 is a sixth, and a sixth of 18pi is 3pi.",
+              "id": "geometry_u4_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "An angle drawn inside a semicircle, standing on the diameter, is how many degrees?",
+              "answer": "90",
+              "explain": "The diameter spans 180 degrees, and the angle at the edge is half of that.",
+              "id": "geometry_u4_l2_2"
+            },
+            {
+              "type": "math",
+              "question": "A central angle is 80 degrees. An inscribed angle stands on the same arc. How many degrees is it?",
+              "answer": "40",
+              "explain": "An inscribed angle is half the central angle.",
+              "id": "geometry_u4_l2_3"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "Chord",
+                  "joins two points on the circle"
+                ],
+                [
+                  "Tangent",
+                  "touches the circle once"
+                ],
+                [
+                  "Radius",
+                  "centre to edge"
+                ],
+                [
+                  "Diameter",
+                  "chord through the centre"
+                ]
+              ],
+              "explain": "A diameter is the longest chord.",
+              "id": "geometry_u4_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Solids",
+      "tip": "The volume of a prism or cylinder is the area of its base times its height. A cone or pyramid holds a third of that.",
+      "lessons": [
+        {
+          "id": "u5l1",
+          "title": "Volume",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "Volume of a cylinder with radius 3 and height 10",
+              "answer": "90pi",
+              "choices": [
+                "60pi",
+                "30pi",
+                "900pi",
+                "90pi"
+              ],
+              "explain": "pi * 3^2 * 10 = 90pi.",
+              "id": "geometry_u5_l1_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Volume of a cone with radius 3 and height 10",
+              "answer": "30pi",
+              "choices": [
+                "90pi",
+                "30pi",
+                "10pi",
+                "45pi"
+              ],
+              "explain": "A third of the cylinder: 90pi / 3.",
+              "id": "geometry_u5_l1_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Volume of a sphere with radius 3",
+              "answer": "36pi",
+              "choices": [
+                "27pi",
+                "108pi",
+                "12pi",
+                "36pi"
+              ],
+              "explain": "4/3 * pi * 27 = 36pi.",
+              "id": "geometry_u5_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "Volume of a square pyramid: base side 6, height 4",
+              "answer": "48",
+              "explain": "36 x 4 / 3 = 48.",
+              "id": "geometry_u5_l1_3"
+            },
+            {
+              "type": "math",
+              "question": "Volume of a triangular prism: the triangle has area 15 and the length is 8",
+              "answer": "120",
+              "explain": "Base area times length: 15 x 8 = 120.",
+              "id": "geometry_u5_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u5l2",
+          "title": "Surface area",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Surface area of a cube with side 5",
+              "answer": "150",
+              "explain": "Six faces of 25 make 150.",
+              "id": "geometry_u5_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "Surface area of a 2 by 3 by 4 box",
+              "answer": "52",
+              "explain": "2(6 + 8 + 12) = 52.",
+              "id": "geometry_u5_l2_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Surface area of a sphere with radius 2",
+              "answer": "16pi",
+              "choices": [
+                "16pi",
+                "32pi",
+                "8pi",
+                "4pi"
+              ],
+              "explain": "4 * pi * 2^2 = 16pi.",
+              "id": "geometry_u5_l2_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Surface area of a closed cylinder with radius 2 and height 5",
+              "answer": "28pi",
+              "choices": [
+                "24pi",
+                "20pi",
+                "28pi",
+                "14pi"
+              ],
+              "explain": "Two ends are 8pi and the side is 2 * pi * 2 * 5 = 20pi.",
+              "id": "geometry_u5_l2_3"
+            },
+            {
+              "type": "math",
+              "question": "Every side of a box is doubled. Its volume is multiplied by what?",
+              "answer": "8",
+              "explain": "2 x 2 x 2 = 8.",
+              "id": "geometry_u5_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Coordinates & Transformations",
+      "tip": "The midpoint averages the coordinates. The distance is the Pythagorean theorem on the gaps in x and y.",
+      "lessons": [
+        {
+          "id": "u6l1",
+          "title": "Distance and midpoint",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Distance between (1, 2) and (4, 6)",
+              "answer": "5",
+              "explain": "The gaps are 3 and 4, so the distance is sqrt(9 + 16) = 5.",
+              "id": "geometry_u6_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "Midpoint of (2, 3) and (8, 7)",
+              "answer": "(5, 5)",
+              "explain": "Average each coordinate: (2 + 8)/2 = 5 and (3 + 7)/2 = 5.",
+              "id": "geometry_u6_l1_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Distance from (0, 0) to (2, 2)",
+              "answer": "2sqrt(2)",
+              "choices": [
+                "sqrt(2)",
+                "2sqrt(2)",
+                "2",
+                "4"
+              ],
+              "explain": "sqrt(4 + 4) = sqrt(8) = 2sqrt(2).",
+              "id": "geometry_u6_l1_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Circle with centre (0, 0) and radius 6",
+              "answer": "x^2 + y^2 = 36",
+              "choices": [
+                "(x - 6)^2 + y^2 = 0",
+                "x^2 + y^2 = 12",
+                "x^2 + y^2 = 6",
+                "x^2 + y^2 = 36"
+              ],
+              "explain": "The right side is the radius squared.",
+              "id": "geometry_u6_l1_3"
+            },
+            {
+              "type": "math",
+              "question": "(1, 4) is the midpoint of (-2, 1) and which point?",
+              "answer": "(4, 7)",
+              "explain": "Move the same step again: 3 right and 3 up.",
+              "id": "geometry_u6_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u6l2",
+          "title": "Moves and flips",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Reflect (3, 5) over the x-axis",
+              "answer": "(3, -5)",
+              "explain": "The x stays and the y changes sign.",
+              "id": "geometry_u6_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "Reflect (-2, 4) over the y-axis",
+              "answer": "(2, 4)",
+              "explain": "The y stays and the x changes sign.",
+              "id": "geometry_u6_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "Move (1, -1) by 4 right and 3 up",
+              "answer": "(5, 2)",
+              "explain": "1 + 4 = 5 and -1 + 3 = 2.",
+              "id": "geometry_u6_l2_2"
+            },
+            {
+              "type": "math",
+              "question": "Rotate (2, 0) by 90 degrees counterclockwise about the origin",
+              "answer": "(0, 2)",
+              "explain": "(x, y) goes to (-y, x).",
+              "id": "geometry_u6_l2_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which move changes the size of a shape?",
+              "answer": "Dilation",
+              "choices": [
+                "Dilation",
+                "Rotation",
+                "Reflection",
+                "Translation"
+              ],
+              "explain": "The other three keep every length the same.",
+              "id": "geometry_u6_l2_4"
             }
           ]
         }

@@ -3,16 +3,16 @@
   "name": "Statistics",
   "category": "math",
   "icon": "fa-solid fa-chart-bar",
-  "level": "Data Analysis",
-  "version": 1,
+  "level": "Averages to Testing",
+  "version": 2,
   "units": [
     {
       "id": "u1",
-      "title": "All",
+      "title": "The Basics",
       "lessons": [
         {
           "id": "u1l1",
-          "title": "Lesson 1",
+          "title": "Averages",
           "exercises": [
             {
               "type": "math",
@@ -60,7 +60,7 @@
         },
         {
           "id": "u1l2",
-          "title": "Lesson 2",
+          "title": "Counting and curves",
           "exercises": [
             {
               "type": "math",
@@ -132,7 +132,7 @@
         },
         {
           "id": "u1l3",
-          "title": "Lesson 3",
+          "title": "Mixed practice",
           "exercises": [
             {
               "type": "mathChoice",
@@ -145,6 +145,617 @@
                 "Entire population"
               ],
               "id": "statistics_14"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which average does one huge value change the most?",
+              "answer": "Mean",
+              "choices": [
+                "None of them",
+                "Median",
+                "Mode",
+                "Mean"
+              ],
+              "explain": "The median only cares about the middle, but the mean uses every value.",
+              "id": "statistics_15"
+            },
+            {
+              "type": "math",
+              "question": "Mean of 3, 5 and 10",
+              "answer": "6",
+              "explain": "18 / 3 = 6.",
+              "id": "statistics_16"
+            },
+            {
+              "type": "math",
+              "question": "Probability of rolling a 4 on a fair six-sided die",
+              "answer": "1/6",
+              "explain": "One face out of six.",
+              "id": "statistics_17"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Eye colour is which kind of data?",
+              "answer": "Categorical",
+              "choices": [
+                "Discrete numbers",
+                "Categorical",
+                "Ordinal",
+                "Continuous"
+              ],
+              "explain": "It is a label with no order and no arithmetic.",
+              "id": "statistics_18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Centre & Spread",
+      "tip": "The mean is the balance point. The standard deviation says how far values usually sit from it.",
+      "lessons": [
+        {
+          "id": "u2l1",
+          "title": "Averages",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "The mean of 4 numbers is 9. What is their sum?",
+              "answer": "36",
+              "explain": "Mean times count: 9 x 4 = 36.",
+              "id": "statistics_u2_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "Median of 4, 9, 1, 7, 6",
+              "answer": "6",
+              "explain": "In order: 1, 4, 6, 7, 9. The middle is 6.",
+              "id": "statistics_u2_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "Four quizzes average 80. What score on a fifth quiz makes the average 82?",
+              "answer": "90",
+              "explain": "5 x 82 = 410, and 410 - 4 x 80 = 90.",
+              "id": "statistics_u2_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "A test is worth 60% and homework 40%. You got 70 and 95. What is your final mark?",
+              "answer": "80",
+              "explain": "0.6 x 70 + 0.4 x 95 = 42 + 38 = 80.",
+              "id": "statistics_u2_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "House prices: most are near $500k and a few are over $5M. Which average describes a typical house best?",
+              "answer": "Median",
+              "choices": [
+                "Mean",
+                "Maximum",
+                "Median",
+                "Range"
+              ],
+              "explain": "A few huge prices pull the mean up, but barely move the median.",
+              "id": "statistics_u2_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u2l2",
+          "title": "Spread",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Interquartile range when Q1 = 12 and Q3 = 30",
+              "answer": "18",
+              "explain": "Q3 - Q1 = 18.",
+              "id": "statistics_u2_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "Population variance of 1, 3, 5, 7",
+              "answer": "5",
+              "explain": "The mean is 4. Squared gaps 9, 1, 1, 9 average to 5.",
+              "id": "statistics_u2_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "Sample variance of 2, 4, 6",
+              "answer": "4",
+              "explain": "Squared gaps 4, 0, 4 add to 8. Divide by n - 1 = 2.",
+              "id": "statistics_u2_l2_2"
+            },
+            {
+              "type": "math",
+              "question": "Every value in a list goes up by 10. How much does the standard deviation change?",
+              "answer": "0",
+              "explain": "The values all move together, so the gaps stay the same.",
+              "id": "statistics_u2_l2_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which list has the largest standard deviation?",
+              "answer": "1, 1, 9, 9",
+              "choices": [
+                "1, 1, 9, 9",
+                "4, 5, 5, 6",
+                "5, 5, 5, 5",
+                "3, 4, 6, 7"
+              ],
+              "explain": "Its values sit farthest from the mean of 5.",
+              "id": "statistics_u2_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Probability",
+      "tip": "For independent events, multiply to get \"and\". For events that cannot both happen, add to get \"or\".",
+      "lessons": [
+        {
+          "id": "u3l1",
+          "title": "One and two events",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Two fair coins are tossed. What is the probability of two heads?",
+              "answer": "1/4",
+              "explain": "1/2 x 1/2 = 1/4.",
+              "id": "statistics_u3_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "A bag has 3 red and 5 blue balls. What is the probability of red?",
+              "answer": "3/8",
+              "explain": "3 of the 8 balls are red.",
+              "id": "statistics_u3_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "Two dice are rolled. What is the probability that the sum is 7?",
+              "answer": "1/6",
+              "explain": "6 of the 36 outcomes add to 7.",
+              "id": "statistics_u3_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "The chance of rain is 0.35. What is the chance of no rain?",
+              "answer": "0.65",
+              "explain": "1 - 0.35 = 0.65.",
+              "id": "statistics_u3_l1_3"
+            },
+            {
+              "type": "math",
+              "question": "Probability of at least one head in three coin tosses",
+              "answer": "7/8",
+              "explain": "Only one of the 8 outcomes has no heads.",
+              "id": "statistics_u3_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u3l2",
+          "title": "Conditional probability",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "A bag has 4 red and 6 blue balls. You draw two without putting back. What is the probability both are red?",
+              "answer": "2/15",
+              "explain": "4/10 x 3/9 = 12/90 = 2/15.",
+              "id": "statistics_u3_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "P(A and B) = 0.12 and P(B) = 0.4. What is P(A given B)?",
+              "answer": "0.3",
+              "explain": "0.12 / 0.4 = 0.3.",
+              "id": "statistics_u3_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "P(A) = 0.5, P(B) = 0.3 and P(A and B) = 0.1. What is P(A or B)?",
+              "answer": "0.7",
+              "explain": "0.5 + 0.3 - 0.1 = 0.7. Take away the overlap once.",
+              "id": "statistics_u3_l2_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "A card is a face card. What is the probability it is a king?",
+              "answer": "1/3",
+              "choices": [
+                "1/12",
+                "1/13",
+                "1/3",
+                "1/4"
+              ],
+              "explain": "12 face cards, and 4 of them are kings.",
+              "id": "statistics_u3_l2_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "A and B are independent. P(A given B) is",
+              "answer": "P(A)",
+              "choices": [
+                "P(A)",
+                "P(A) + P(B)",
+                "P(B)",
+                "0"
+              ],
+              "explain": "Knowing B tells you nothing about A.",
+              "id": "statistics_u3_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Counting & Distributions",
+      "tip": "Order matters in a permutation and does not in a combination.",
+      "lessons": [
+        {
+          "id": "u4l1",
+          "title": "Counting",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "How many ways can 4 people stand in a line?",
+              "answer": "24",
+              "explain": "4 x 3 x 2 x 1 = 24.",
+              "id": "statistics_u4_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "How many ways can you pick 2 people from 6 for a team?",
+              "answer": "15",
+              "explain": "6 x 5 / 2 = 15.",
+              "id": "statistics_u4_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "Gold, silver and bronze go to 3 of 5 runners. How many results are possible?",
+              "answer": "60",
+              "explain": "Order matters: 5 x 4 x 3 = 60.",
+              "id": "statistics_u4_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "3 shirts, 4 trousers and 2 pairs of shoes. How many outfits?",
+              "answer": "24",
+              "explain": "3 x 4 x 2 = 24.",
+              "id": "statistics_u4_l1_3"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "5!",
+                  "120"
+                ],
+                [
+                  "C(4, 2)",
+                  "6"
+                ],
+                [
+                  "P(5, 2)",
+                  "20"
+                ],
+                [
+                  "C(7, 1)",
+                  "7"
+                ]
+              ],
+              "explain": "C ignores order and P counts it.",
+              "id": "statistics_u4_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u4l2",
+          "title": "Expected value and binomial",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Expected value of one roll of a fair six-sided die",
+              "answer": "3.5",
+              "explain": "(1 + 2 + 3 + 4 + 5 + 6) / 6 = 21/6 = 3.5.",
+              "id": "statistics_u4_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "A ticket pays $100 with probability 0.02 and nothing otherwise. What is its expected value in dollars?",
+              "answer": "2",
+              "explain": "100 x 0.02 = 2.",
+              "id": "statistics_u4_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "Probability of exactly 2 heads in 4 tosses of a fair coin",
+              "answer": "3/8",
+              "explain": "C(4, 2) = 6 ways out of 16.",
+              "id": "statistics_u4_l2_2"
+            },
+            {
+              "type": "math",
+              "question": "20 shots, each with a 0.7 chance of going in. How many do you expect to go in?",
+              "answer": "14",
+              "explain": "n times p: 20 x 0.7 = 14.",
+              "id": "statistics_u4_l2_3"
+            },
+            {
+              "type": "math",
+              "question": "Variance of a binomial with n = 100 and p = 0.5",
+              "answer": "25",
+              "explain": "np(1 - p) = 100 x 0.5 x 0.5 = 25.",
+              "id": "statistics_u4_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "The Normal Curve",
+      "tip": "A z-score counts standard deviations from the mean: z = (value - mean) / standard deviation.",
+      "lessons": [
+        {
+          "id": "u5l1",
+          "title": "z-scores",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Mean 70, standard deviation 8. What is the z-score of 86?",
+              "answer": "2",
+              "explain": "(86 - 70) / 8 = 2.",
+              "id": "statistics_u5_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "Mean 50, standard deviation 10. What is the z-score of 35?",
+              "answer": "-1.5",
+              "explain": "(35 - 50) / 10 = -1.5.",
+              "id": "statistics_u5_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "Mean 100, standard deviation 15. Which score has z = 2?",
+              "answer": "130",
+              "explain": "100 + 2 x 15 = 130.",
+              "id": "statistics_u5_l1_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "You got 80 in maths (mean 70, SD 10) and 75 in art (mean 60, SD 5). Which is better compared with the class?",
+              "answer": "Art",
+              "choices": [
+                "Maths",
+                "Art",
+                "They are equal",
+                "Not enough information"
+              ],
+              "explain": "Art has z = 3 and maths has z = 1.",
+              "id": "statistics_u5_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "A z-score of 0 means the value is",
+              "answer": "Equal to the mean",
+              "choices": [
+                "The smallest value",
+                "One SD below the mean",
+                "Impossible",
+                "Equal to the mean"
+              ],
+              "explain": "It is zero standard deviations away from the mean.",
+              "id": "statistics_u5_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u5l2",
+          "title": "The 68-95-99.7 rule",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "About what share of a normal distribution is within 1 standard deviation of the mean?",
+              "answer": "68%",
+              "choices": [
+                "95%",
+                "68%",
+                "99.7%",
+                "50%"
+              ],
+              "explain": "The rule is 68, 95, 99.7 for 1, 2 and 3 standard deviations.",
+              "id": "statistics_u5_l2_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Heights have mean 170 cm and SD 10 cm. About 95% of people are between",
+              "answer": "150 and 190 cm",
+              "choices": [
+                "160 and 180 cm",
+                "140 and 200 cm",
+                "165 and 175 cm",
+                "150 and 190 cm"
+              ],
+              "explain": "Two standard deviations each way: 170 - 20 and 170 + 20.",
+              "id": "statistics_u5_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "About what percent of a normal distribution is above the mean?",
+              "answer": "50",
+              "explain": "The curve is symmetric about the mean.",
+              "id": "statistics_u5_l2_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "About what percent of a normal distribution is more than 2 standard deviations above the mean?",
+              "answer": "2.5%",
+              "choices": [
+                "2.5%",
+                "16%",
+                "5%",
+                "0.15%"
+              ],
+              "explain": "About 5% is outside 2 SD, and half of that is on the high side.",
+              "id": "statistics_u5_l2_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Means of many large random samples form a shape close to",
+              "answer": "A normal curve",
+              "choices": [
+                "Whatever shape the population has",
+                "A U shape",
+                "A normal curve",
+                "A flat line"
+              ],
+              "explain": "That is the central limit theorem.",
+              "id": "statistics_u5_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Samples & Testing",
+      "tip": "A p-value is the chance of data at least this extreme if the null hypothesis were true. It is not the chance that the null is true.",
+      "lessons": [
+        {
+          "id": "u6l1",
+          "title": "Sampling and relationships",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "A radio show asks listeners to call in with their opinion. This sample is",
+              "answer": "Voluntary response",
+              "choices": [
+                "Voluntary response",
+                "Simple random",
+                "Stratified",
+                "Systematic"
+              ],
+              "explain": "People choose themselves, so strong opinions are overrepresented.",
+              "id": "statistics_u6_l1_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Ice cream sales and drownings rise together. The best explanation is",
+              "answer": "Hot weather raises both",
+              "choices": [
+                "Ice cream causes drowning",
+                "Drowning causes ice cream sales",
+                "The data must be wrong",
+                "Hot weather raises both"
+              ],
+              "explain": "A third factor can drive both. Correlation is not causation.",
+              "id": "statistics_u6_l1_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which correlation is the strongest?",
+              "answer": "-0.9",
+              "choices": [
+                "-0.4",
+                "0.7",
+                "-0.9",
+                "0.2"
+              ],
+              "explain": "Strength is the distance from 0. The sign only gives the direction.",
+              "id": "statistics_u6_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "A line of best fit is y = 3x + 10. What does it predict for x = 5?",
+              "answer": "25",
+              "explain": "3 x 5 + 10 = 25.",
+              "id": "statistics_u6_l1_3"
+            },
+            {
+              "type": "math",
+              "question": "The standard deviation is 12 and the sample size is 36. What is the standard error of the mean?",
+              "answer": "2",
+              "explain": "12 / sqrt(36) = 2.",
+              "id": "statistics_u6_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u6l2",
+          "title": "Testing an idea",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "The null hypothesis usually says",
+              "answer": "There is no effect",
+              "choices": [
+                "The test is wrong",
+                "There is no effect",
+                "The sample is too small",
+                "There is a big effect"
+              ],
+              "explain": "The test asks whether the data would be surprising if nothing were going on.",
+              "id": "statistics_u6_l2_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "p = 0.03 and the cutoff is 0.05. You should",
+              "answer": "Reject the null hypothesis",
+              "choices": [
+                "Change the cutoff to 0.01",
+                "Fail to reject the null",
+                "Accept the null as proven",
+                "Reject the null hypothesis"
+              ],
+              "explain": "0.03 is below 0.05, so the result is statistically significant.",
+              "id": "statistics_u6_l2_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Rejecting a null hypothesis that is actually true is called",
+              "answer": "A type I error",
+              "choices": [
+                "Sampling error",
+                "A type I error",
+                "Bias",
+                "A type II error"
+              ],
+              "explain": "Type I is a false alarm. Type II is a miss.",
+              "id": "statistics_u6_l2_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Four times the sample size makes the standard error",
+              "answer": "Half as big",
+              "choices": [
+                "Twice as big",
+                "A quarter as big",
+                "Half as big",
+                "The same"
+              ],
+              "explain": "It shrinks with the square root: sqrt(4) = 2.",
+              "id": "statistics_u6_l2_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "A 95% confidence interval for a mean is 40 to 50. The sample mean is",
+              "answer": "45",
+              "choices": [
+                "45",
+                "95",
+                "50",
+                "40"
+              ],
+              "explain": "The interval is centred on the sample mean.",
+              "id": "statistics_u6_l2_4"
             }
           ]
         }

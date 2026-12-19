@@ -3,16 +3,16 @@
   "name": "Linear Algebra",
   "category": "math",
   "icon": "fa-solid fa-table-cells",
-  "level": "Matrices & Vectors",
-  "version": 1,
+  "level": "Vectors to Eigenvalues",
+  "version": 2,
   "units": [
     {
       "id": "u1",
-      "title": "All",
+      "title": "The Basics",
       "lessons": [
         {
           "id": "u1l1",
-          "title": "Lesson 1",
+          "title": "Vectors and determinants",
           "exercises": [
             {
               "type": "math",
@@ -60,7 +60,7 @@
         },
         {
           "id": "u1l2",
-          "title": "Lesson 2",
+          "title": "Words to know",
           "exercises": [
             {
               "type": "math",
@@ -132,7 +132,7 @@
         },
         {
           "id": "u1l3",
-          "title": "Lesson 3",
+          "title": "Mixed practice",
           "exercises": [
             {
               "type": "mathChoice",
@@ -145,6 +145,659 @@
                 "A squared"
               ],
               "id": "linear_algebra_14"
+            },
+            {
+              "type": "math",
+              "question": "Subtract vectors [5,7] - [2,3]",
+              "answer": "[3,4]",
+              "explain": "Subtract each part: 5 - 2 and 7 - 3.",
+              "id": "linear_algebra_15"
+            },
+            {
+              "type": "math",
+              "question": "Dot product of [2,0] and [0,5]",
+              "answer": "0",
+              "explain": "2 x 0 + 0 x 5 = 0, so they are perpendicular.",
+              "id": "linear_algebra_16"
+            },
+            {
+              "type": "mathChoice",
+              "question": "A matrix with 2 rows and 3 columns has how many entries?",
+              "answer": "6",
+              "choices": [
+                "6",
+                "9",
+                "8",
+                "5"
+              ],
+              "explain": "2 x 3 = 6.",
+              "id": "linear_algebra_17"
+            },
+            {
+              "type": "mathChoice",
+              "question": "A square matrix that equals its own transpose is called",
+              "answer": "Symmetric",
+              "choices": [
+                "Diagonal",
+                "Singular",
+                "Triangular",
+                "Symmetric"
+              ],
+              "explain": "It mirrors across the main diagonal.",
+              "id": "linear_algebra_18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Vectors",
+      "tip": "The dot product multiplies matching parts and adds. It is zero exactly when the vectors are perpendicular.",
+      "lessons": [
+        {
+          "id": "u2l1",
+          "title": "Length and combinations",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Length of [6,8]",
+              "answer": "10",
+              "explain": "sqrt(36 + 64) = 10.",
+              "id": "linear_algebra_u2_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "Length of [1,2,2]",
+              "answer": "3",
+              "explain": "sqrt(1 + 4 + 4) = 3.",
+              "id": "linear_algebra_u2_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "2[1,3] + 3[2,0]",
+              "answer": "[8,6]",
+              "explain": "[2,6] + [6,0] = [8,6].",
+              "id": "linear_algebra_u2_l1_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Unit vector in the direction of [3,4]",
+              "answer": "[3/5, 4/5]",
+              "choices": [
+                "[1, 1]",
+                "[3/5, 4/5]",
+                "[4/5, 3/5]",
+                "[3, 4]"
+              ],
+              "explain": "Divide by the length, which is 5.",
+              "id": "linear_algebra_u2_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "[2,1] + c[1,-1] = [5,-2]. What is c?",
+              "answer": "3",
+              "choices": [
+                "1",
+                "-3",
+                "3",
+                "2"
+              ],
+              "explain": "2 + c = 5 gives c = 3, and 1 - 3 = -2 agrees.",
+              "id": "linear_algebra_u2_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u2l2",
+          "title": "Dot and cross products",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Dot product of [1,2,3] and [4,5,6]",
+              "answer": "32",
+              "explain": "4 + 10 + 18 = 32.",
+              "id": "linear_algebra_u2_l2_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which vector is perpendicular to [2,3]?",
+              "answer": "[-3, 2]",
+              "choices": [
+                "[3, 2]",
+                "[-2, -3]",
+                "[-3, 2]",
+                "[2, -3]"
+              ],
+              "explain": "2 x (-3) + 3 x 2 = 0.",
+              "id": "linear_algebra_u2_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "What value of k makes [1,k] perpendicular to [4,2]?",
+              "answer": "-2",
+              "explain": "4 + 2k = 0, so k = -2.",
+              "id": "linear_algebra_u2_l2_2"
+            },
+            {
+              "type": "math",
+              "question": "Cross product of [1,0,0] and [0,1,0]",
+              "answer": "[0,0,1]",
+              "explain": "x cross y is z.",
+              "id": "linear_algebra_u2_l2_3"
+            },
+            {
+              "type": "math",
+              "question": "Two unit vectors have dot product 1/2. How many degrees is the angle between them?",
+              "answer": "60",
+              "explain": "cos(60) = 1/2.",
+              "id": "linear_algebra_u2_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Matrix Arithmetic",
+      "tip": "To multiply matrices, take rows of the first times columns of the second. The inside sizes must match.",
+      "lessons": [
+        {
+          "id": "u3l1",
+          "title": "Multiplying",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "[[1,2],[3,4]] times [[0,1],[1,0]]",
+              "answer": "[[2,1],[4,3]]",
+              "choices": [
+                "[[3,4],[1,2]]",
+                "[[2,1],[4,3]]",
+                "[[0,2],[3,0]]",
+                "[[1,2],[3,4]]"
+              ],
+              "explain": "Multiplying on the right by this matrix swaps the columns.",
+              "id": "linear_algebra_u3_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "[[2,1],[0,3]] times the column [4,5]",
+              "answer": "[13,15]",
+              "explain": "2 x 4 + 1 x 5 = 13 and 0 x 4 + 3 x 5 = 15.",
+              "id": "linear_algebra_u3_l1_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "A is 2 by 3 and B is 3 by 4. What size is AB?",
+              "answer": "2 by 4",
+              "choices": [
+                "2 by 4",
+                "3 by 3",
+                "4 by 2",
+                "AB does not exist"
+              ],
+              "explain": "The inside 3s match, and the outside sizes remain.",
+              "id": "linear_algebra_u3_l1_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "For most square matrices A and B, AB and BA are",
+              "answer": "Different",
+              "choices": [
+                "Inverses",
+                "Equal",
+                "Both zero",
+                "Different"
+              ],
+              "explain": "Matrix multiplication does not commute.",
+              "id": "linear_algebra_u3_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "(AB)^T is equal to",
+              "answer": "B^T A^T",
+              "choices": [
+                "AB",
+                "B^T A^T",
+                "A^T B^T",
+                "BA"
+              ],
+              "explain": "The order flips when you transpose a product.",
+              "id": "linear_algebra_u3_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u3l2",
+          "title": "Determinants",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Determinant of [[3,1],[4,2]]",
+              "answer": "2",
+              "explain": "3 x 2 - 1 x 4 = 2.",
+              "id": "linear_algebra_u3_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "Determinant of [[2,6],[1,3]]",
+              "answer": "0",
+              "explain": "2 x 3 - 6 x 1 = 0, because the first row is twice the second.",
+              "id": "linear_algebra_u3_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "Determinant of [[2,5,7],[0,3,1],[0,0,4]]",
+              "answer": "24",
+              "explain": "The matrix is triangular, so multiply the diagonal: 2 x 3 x 4.",
+              "id": "linear_algebra_u3_l2_2"
+            },
+            {
+              "type": "math",
+              "question": "det(A) = 3 and det(B) = 5. What is det(AB)?",
+              "answer": "15",
+              "explain": "Determinants multiply.",
+              "id": "linear_algebra_u3_l2_3"
+            },
+            {
+              "type": "math",
+              "question": "A is 2 by 2 with det(A) = 4. What is det(3A)?",
+              "answer": "36",
+              "explain": "Each of the 2 rows is scaled by 3: 9 x 4 = 36.",
+              "id": "linear_algebra_u3_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Systems & Inverses",
+      "tip": "The inverse of [[a,b],[c,d]] is 1/(ad - bc) times [[d,-b],[-c,a]].",
+      "lessons": [
+        {
+          "id": "u4l1",
+          "title": "Solving systems",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "x + 2y = 8 and 3x - 2y = 0. What is x?",
+              "answer": "2",
+              "explain": "Add the equations: 4x = 8.",
+              "id": "linear_algebra_u4_l1_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which is an allowed row operation?",
+              "answer": "Add twice one row to another",
+              "choices": [
+                "Multiply a row by 0",
+                "Swap a row with a column",
+                "Add twice one row to another",
+                "Square every entry"
+              ],
+              "explain": "You may swap rows, scale a row by a nonzero number, or add a multiple of one row to another.",
+              "id": "linear_algebra_u4_l1_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Row reduction ends with the row [0 0 | 5]. The system has",
+              "answer": "No solution",
+              "choices": [
+                "No solution",
+                "Infinitely many solutions",
+                "Two solutions",
+                "One solution"
+              ],
+              "explain": "The row says 0 = 5, which is impossible.",
+              "id": "linear_algebra_u4_l1_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "x + y = 3 and 2x + 2y = 6 have",
+              "answer": "Infinitely many solutions",
+              "choices": [
+                "No solution",
+                "One solution",
+                "Two solutions",
+                "Infinitely many solutions"
+              ],
+              "explain": "The second equation is twice the first, so they are the same line.",
+              "id": "linear_algebra_u4_l1_3"
+            },
+            {
+              "type": "math",
+              "question": "3 unknowns and a coefficient matrix of rank 2. The system has solutions. How many free variables?",
+              "answer": "1",
+              "explain": "Unknowns minus rank: 3 - 2 = 1.",
+              "id": "linear_algebra_u4_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u4l2",
+          "title": "Inverses",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "Inverse of [[2,0],[0,4]]",
+              "answer": "[[1/2,0],[0,1/4]]",
+              "choices": [
+                "[[-2,0],[0,-4]]",
+                "[[0,1/2],[1/4,0]]",
+                "[[1/2,0],[0,1/4]]",
+                "[[4,0],[0,2]]"
+              ],
+              "explain": "Flip each diagonal entry.",
+              "id": "linear_algebra_u4_l2_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Inverse of [[2,1],[1,1]]",
+              "answer": "[[1,-1],[-1,2]]",
+              "choices": [
+                "[[1,-1],[-1,2]]",
+                "[[1,1],[1,2]]",
+                "[[2,-1],[-1,1]]",
+                "[[-2,-1],[-1,-1]]"
+              ],
+              "explain": "The determinant is 1, so swap the diagonal and change the other two signs.",
+              "id": "linear_algebra_u4_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "det(A) = 5. What is det(A^-1)?",
+              "answer": "1/5",
+              "explain": "det(A) times det(A^-1) must be 1.",
+              "id": "linear_algebra_u4_l2_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which matrix has no inverse?",
+              "answer": "[[1,2],[2,4]]",
+              "choices": [
+                "[[1,0],[0,1]]",
+                "[[0,1],[1,0]]",
+                "[[1,2],[3,4]]",
+                "[[1,2],[2,4]]"
+              ],
+              "explain": "Its determinant is 4 - 4 = 0.",
+              "id": "linear_algebra_u4_l2_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "(AB)^-1 is equal to",
+              "answer": "B^-1 A^-1",
+              "choices": [
+                "AB",
+                "B^-1 A^-1",
+                "BA",
+                "A^-1 B^-1"
+              ],
+              "explain": "Undo the last step first, like taking off shoes before socks.",
+              "id": "linear_algebra_u4_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Spaces & Maps",
+      "tip": "Rank plus nullity equals the number of columns. Rank counts the independent directions.",
+      "lessons": [
+        {
+          "id": "u5l1",
+          "title": "Independence and dimension",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "Which pair of vectors is linearly dependent?",
+              "answer": "[1,2] and [3,6]",
+              "choices": [
+                "[1,0] and [0,1]",
+                "[1,1] and [1,-1]",
+                "[1,2] and [3,6]",
+                "[1,2] and [2,1]"
+              ],
+              "explain": "[3,6] is 3 times [1,2].",
+              "id": "linear_algebra_u5_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "Rank of [[1,2,3],[2,4,6]]",
+              "answer": "1",
+              "explain": "The second row is twice the first.",
+              "id": "linear_algebra_u5_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "A matrix has 5 columns and rank 3. What is the dimension of its null space?",
+              "answer": "2",
+              "explain": "5 - 3 = 2.",
+              "id": "linear_algebra_u5_l1_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "How many vectors are in a basis of 3D space?",
+              "answer": "3",
+              "choices": [
+                "6",
+                "3",
+                "1",
+                "2"
+              ],
+              "explain": "Every basis of a space has the same size, its dimension.",
+              "id": "linear_algebra_u5_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which set is a subspace of the plane?",
+              "answer": "The line y = 2x",
+              "choices": [
+                "The line y = 2x",
+                "The line y = 2x + 1",
+                "The circle x^2 + y^2 = 1",
+                "The points with x > 0"
+              ],
+              "explain": "A subspace must contain the zero vector and be closed under adding and scaling.",
+              "id": "linear_algebra_u5_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u5l2",
+          "title": "Linear maps",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "What does [[0,-1],[1,0]] do to the plane?",
+              "answer": "Rotates it 90 degrees counterclockwise",
+              "choices": [
+                "Rotates it 90 degrees clockwise",
+                "Reflects it over the x-axis",
+                "Doubles every length",
+                "Rotates it 90 degrees counterclockwise"
+              ],
+              "explain": "[1,0] goes to [0,1].",
+              "id": "linear_algebra_u5_l2_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which matrix reflects over the x-axis?",
+              "answer": "[[1,0],[0,-1]]",
+              "choices": [
+                "[[0,1],[1,0]]",
+                "[[-1,0],[0,-1]]",
+                "[[1,0],[0,-1]]",
+                "[[-1,0],[0,1]]"
+              ],
+              "explain": "It keeps x and flips the sign of y.",
+              "id": "linear_algebra_u5_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "A map has matrix [[2,0],[0,3]]. A shape with area 5 becomes what area?",
+              "answer": "30",
+              "explain": "Area scales by the determinant: 6 x 5 = 30.",
+              "id": "linear_algebra_u5_l2_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "T is linear, T([1,0]) = [2,1] and T([0,1]) = [0,3]. What is T([1,1])?",
+              "answer": "[2,4]",
+              "choices": [
+                "[2,3]",
+                "[2,4]",
+                "[3,4]",
+                "[0,3]"
+              ],
+              "explain": "Add the two outputs: [2,1] + [0,3].",
+              "id": "linear_algebra_u5_l2_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which map is linear?",
+              "answer": "T(x, y) = (2x, x + y)",
+              "choices": [
+                "T(x, y) = (2x, x + y)",
+                "T(x, y) = (x + 1, y)",
+                "T(x, y) = (x^2, y)",
+                "T(x, y) = (xy, y)"
+              ],
+              "explain": "Linear maps send zero to zero and have no products or powers of the variables.",
+              "id": "linear_algebra_u5_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Eigenvalues & Orthogonality",
+      "tip": "An eigenvector keeps its direction: Av = kv. The eigenvalues add up to the trace and multiply to the determinant.",
+      "lessons": [
+        {
+          "id": "u6l1",
+          "title": "Eigenvalues",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Larger eigenvalue of [[2,1],[1,2]]",
+              "answer": "3",
+              "explain": "(2 - k)^2 = 1 gives k = 1 or k = 3.",
+              "id": "linear_algebra_u6_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "Both eigenvalues of [[4,1],[2,3]]",
+              "answer": "2, 5",
+              "explain": "They add to 7 and multiply to 10.",
+              "id": "linear_algebra_u6_l1_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which is an eigenvector of [[2,1],[1,2]]?",
+              "answer": "[1, 1]",
+              "choices": [
+                "[2, 1]",
+                "[0, 1]",
+                "[1, 0]",
+                "[1, 1]"
+              ],
+              "explain": "The matrix sends [1,1] to [3,3], which is 3 times [1,1].",
+              "id": "linear_algebra_u6_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "A 2 by 2 matrix has trace 9 and one eigenvalue 4. What is the other?",
+              "answer": "5",
+              "explain": "The eigenvalues add to the trace: 9 - 4 = 5.",
+              "id": "linear_algebra_u6_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "A matrix has 0 as an eigenvalue. Then it is",
+              "answer": "Singular",
+              "choices": [
+                "Invertible",
+                "Singular",
+                "Symmetric",
+                "The identity"
+              ],
+              "explain": "The determinant is the product of the eigenvalues, so it is 0.",
+              "id": "linear_algebra_u6_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u6l2",
+          "title": "Projections and orthogonality",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Project [3,4] onto [1,0]",
+              "answer": "[3,0]",
+              "explain": "Keep the part along the x-axis.",
+              "id": "linear_algebra_u6_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "Project [2,4] onto [1,1]",
+              "answer": "[3,3]",
+              "explain": "The dot product is 6 and [1,1] has squared length 2, so take 3 copies.",
+              "id": "linear_algebra_u6_l2_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "An orthogonal matrix Q satisfies",
+              "answer": "Q^T Q = I",
+              "choices": [
+                "det(Q) = 0",
+                "Q^2 = Q",
+                "Q^T = Q",
+                "Q^T Q = I"
+              ],
+              "explain": "Its columns are perpendicular unit vectors, so its inverse is its transpose.",
+              "id": "linear_algebra_u6_l2_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Eigenvectors of a real symmetric matrix with different eigenvalues are",
+              "answer": "Perpendicular",
+              "choices": [
+                "Parallel",
+                "Equal",
+                "Perpendicular",
+                "Always unit length"
+              ],
+              "explain": "This is part of the spectral theorem.",
+              "id": "linear_algebra_u6_l2_3"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "trace of [[1,2],[3,5]]",
+                  "6"
+                ],
+                [
+                  "det of [[1,2],[3,5]]",
+                  "-1"
+                ],
+                [
+                  "rank of [[1,2],[2,4]]",
+                  "1"
+                ],
+                [
+                  "length of [0,5]",
+                  "5"
+                ]
+              ],
+              "explain": "Trace adds the diagonal, and a determinant can be negative.",
+              "id": "linear_algebra_u6_l2_4"
             }
           ]
         }

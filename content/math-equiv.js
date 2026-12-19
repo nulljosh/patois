@@ -125,10 +125,17 @@
             .replace(/π/g, 'pi').replace(/√/g, 'sqrt').replace(/−/g, '-')
             .replace(/\|([^|]*)\|/g, 'abs($1)');
     }
-    // "[4,6]" is an ordered list; "x = 6 or x = -1" and "pi/6, 5pi/6" are sets of answers.
+    // "$15", "25%", "45\u00b0" and "10,000" are how people write 15, 25, 45 and 10000. Only undone when the
+    // stored answer has no such mark, so a question that wants one still gets it.
+    function plain(g, a) {
+        if (!/[$%\u00b0]/.test(a)) g = g.replace(/^(-?)\$/, '$1').replace(/(\d)[%\u00b0]/g, '$1');
+        if (!a.includes(',') && /^-?\d{1,3}(,\d{3})+(\.\d+)?$/.test(g)) g = g.replace(/,/g, '');
+        return g;
+    }
+    // "[4,6]" and the point "(4, 6)" are ordered; "x = 6 or x = -1" and "pi/6, 5pi/6" are sets of answers.
     function items(s) {
         let ordered = false;
-        if (/^[[(].*[\])]$/.test(s) && s.includes(',') && depthOk(s.slice(1, -1))) { ordered = s[0] === '['; s = s.slice(1, -1); }
+        if (/^[[(].*[\])]$/.test(s) && s.includes(',') && depthOk(s.slice(1, -1))) { ordered = true; s = s.slice(1, -1); }
         const out = [];
         let d = 0, start = 0;
         for (let k = 0; k <= s.length; k++) {
@@ -143,7 +150,7 @@
     function canon(item) { try { return parse(item); } catch (e) { return '\u0000' + item; } }
 
     function mathEquivalent(input, answer) {
-        const a = clean(answer), g = clean(input);
+        const a = clean(answer), g = plain(clean(input), a);
         if (!g) return false;
         if (g === a) return true;
         if (/^[a-z]{2,}$/.test(a) && a !== 'pi') return false; // a word answer such as TRUE: spelling only

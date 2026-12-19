@@ -42,6 +42,12 @@ t('x-2*y', 'x-2y', true);
 t('-(x+1)', '-x-1', false); // ponytail: no distributing
 t('3 - x', '-x+3', true);
 t('3,1', '1,3', true);
+t('4,7', '(4, 7)', true);
+t('$15', '15', true);
+t('25%', '25', true);
+t('45\u00b0', '45', true);
+t('30\u00b0, 150\u00b0', '30, 150', true);
+t('10,000', '10000', true);
 
 t('x²-25', 'x^2 - 25', true);
 t('3π/2', '3pi/2', true);
@@ -69,6 +75,9 @@ t('', '7', false);
 t('x^2-5x+6', '(x-2)(x-3)', false);
 t('e^x', 'e^x + C', false);
 t('[6,4]', '[4,6]', false);
+t('(5, 2)', '(2, 5)', false);
+t('1,3', '13', false);
+t('$16', '15', false);
 t('ture', 'TRUE', false);
 t('x-1', 'x+1', false);
 t('6', 'x = 6 or x = -1', false);
