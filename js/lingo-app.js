@@ -1022,6 +1022,10 @@ function setupEventListeners() {
             setTimeout(() => document.getElementById('signinEmail')?.focus(), 100);
         }
     });
+    // The phone bottom bar drives the same three places as the header.
+    document.getElementById('tabLearn').addEventListener('click', () => { resetToHome(); window.scrollTo(0, 0); });
+    document.getElementById('tabTrophies').addEventListener('click', renderAchievementPanel);
+    document.getElementById('tabProfile').addEventListener('click', () => document.getElementById('profileBtn').click());
     document.getElementById('authCloseBtn').addEventListener('click', () => {
         document.getElementById('authShell').close();
     });
@@ -2098,7 +2102,7 @@ function renderQuestion(question) {
                 btn.className = 'match-btn';
                 btn.dataset.key = String(cell.key);
                 btn.dataset.side = cell.side;
-                btn.textContent = cell.text;
+                btn.textContent = mt(cell.text);
                 btn.addEventListener('click', () => selectMatch(btn, question, total));
                 col.appendChild(btn);
             });

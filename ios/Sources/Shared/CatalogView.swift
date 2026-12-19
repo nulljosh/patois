@@ -61,29 +61,18 @@ struct CatalogView: View {
             }
         }
         #else
-        NavigationStack {
-            catalogList
-                .navigationTitle("Patois")
-                .listStyle(.inset)
-                // ponytail: Mac had no Settings surface at all, so sign-in was unreachable
-                // there. One toolbar button reuses the same SettingsView as iOS.
-                .toolbar {
-                    Button {
-                        showingSettings = true
-                    } label: {
-                        Label("Settings", systemImage: "gearshape")
-                    }
-                    .accessibilityIdentifier("settingsButton")
-                }
-                .sheet(isPresented: $showingSettings) {
-                    NavigationStack {
-                        SettingsView(auth: auth, store: store)
-                            .toolbar {
-                                Button("Done") { showingSettings = false }
-                            }
-                    }
-                    .frame(minWidth: 420, minHeight: 480)
-                }
+        // Same two tabs as the iPhone, along the bottom of the window. The bar sits on the catalog's
+        // root list, so an open course or lesson has the whole window and switching tabs never loses it.
+        if showingSettings {
+            NavigationStack { SettingsView(auth: auth, store: store) }
+                .safeAreaInset(edge: .bottom, spacing: 0) { MacTabBar(showingSettings: $showingSettings) }
+        } else {
+            NavigationStack {
+                catalogList
+                    .navigationTitle("Patois")
+                    .listStyle(.inset)
+                    .safeAreaInset(edge: .bottom, spacing: 0) { MacTabBar(showingSettings: $showingSettings) }
+            }
         }
         #endif
     }
@@ -129,8 +118,42 @@ struct CatalogView: View {
     }
 }
 
-/// Bottom tab bar wrapping Catalog + Settings — iOS only (macOS keeps CatalogView's
-/// own window, no tab-bar idiom there).
+#if os(macOS)
+/// Learn and Settings along the bottom of the Mac window, in place of the old gear in the toolbar.
+private struct MacTabBar: View {
+    @Binding var showingSettings: Bool
+
+    var body: some View {
+        HStack(spacing: 8) {
+            tab("Learn", "book.fill", on: !showingSettings) { showingSettings = false }
+                .keyboardShortcut("1")
+            tab("Settings", "gearshape", on: showingSettings) { showingSettings = true }
+                .keyboardShortcut(",")
+                .accessibilityIdentifier("settingsButton")
+        }
+        .padding(.vertical, 6)
+        .frame(maxWidth: .infinity)
+        .background(.bar)
+        .overlay(alignment: .top) { Divider() }
+    }
+
+    private func tab(_ title: String, _ icon: String, on: Bool, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            VStack(spacing: 2) {
+                Image(systemName: icon).font(.system(size: 17))
+                Text(title).font(.caption)
+            }
+            .frame(width: 96, height: 44)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .foregroundStyle(on ? AnyShapeStyle(.tint) : AnyShapeStyle(.secondary))
+        .accessibilityAddTraits(on ? .isSelected : [])
+    }
+}
+#endif
+
+/// Bottom tab bar wrapping Catalog + Settings on iOS. The Mac draws its own (MacTabBar above).
 struct RootTabView: View {
     var store: ContentStore
     var auth: AuthStore

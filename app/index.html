@@ -9,7 +9,7 @@
     <title>Patois - Learn Anything</title>
     <link rel="manifest" href="/manifest.json">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="/css/lingo.css?v=20261218">
+    <link rel="stylesheet" href="/css/lingo.css?v=20261218b">
     <style>
       /* Boot splash: inline so it paints before lingo.css arrives. Removed on window load. */
       #boot { position: fixed; inset: 0; z-index: 9999; display: flex; flex-direction: column;
@@ -79,8 +79,7 @@
                     <i class="fa-solid fa-trophy" aria-hidden="true"></i>
                 </button>
                 <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
-                    <i class="fa-solid fa-moon" aria-hidden="true"></i>
-                    <i class="fa-solid fa-sun" aria-hidden="true"></i>
+                    <i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i>
                 </button>
                 <button class="profile-chip" id="profileBtn" aria-label="Open profile">
                     <span class="profile-chip-avatar" id="profileAvatar">L</span>
@@ -213,6 +212,12 @@
         </section>
     </div>
 
+    <nav class="tabbar" aria-label="Main">
+        <button type="button" id="tabLearn" aria-current="page"><i class="fa-solid fa-book-open" aria-hidden="true"></i>Learn</button>
+        <button type="button" id="tabTrophies"><i class="fa-solid fa-trophy" aria-hidden="true"></i>Trophies</button>
+        <button type="button" id="tabProfile"><i class="fa-solid fa-user" aria-hidden="true"></i>Profile</button>
+    </nav>
+
     <div class="achievement-panel" id="achievementPanel" role="dialog" aria-label="Trophies"></div>
     <div class="profile-panel" id="profilePanel" role="dialog" aria-label="User profile"></div>
 
@@ -232,8 +237,8 @@
     </svg>
 
     <script src="/js/spark-client.js?v=20261011"></script>
-    <script src="/content/math-equiv.js?v=20261111"></script>
-    <script src="/js/lingo-app.js?v=20261218"></script>
+    <script src="/content/math-equiv.js?v=20261218"></script>
+    <script src="/js/lingo-app.js?v=20261218b"></script>
     <script src="/js/games.js?v=20261004b"></script>
     <script src="/js/webmcp.js?v=20261004b" defer></script>
     <script>

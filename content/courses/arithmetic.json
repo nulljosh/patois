@@ -3,16 +3,16 @@
   "name": "Arithmetic",
   "category": "math",
   "icon": "fa-solid fa-plus",
-  "level": "Basic Math",
-  "version": 1,
+  "level": "Basics to Ratios",
+  "version": 2,
   "units": [
     {
       "id": "u1",
-      "title": "All",
+      "title": "The Basics",
       "lessons": [
         {
           "id": "u1l1",
-          "title": "Lesson 1",
+          "title": "Four operations",
           "exercises": [
             {
               "type": "math",
@@ -60,7 +60,7 @@
         },
         {
           "id": "u1l2",
-          "title": "Lesson 2",
+          "title": "Parts and factors",
           "exercises": [
             {
               "type": "math",
@@ -132,7 +132,7 @@
         },
         {
           "id": "u1l3",
-          "title": "Lesson 3",
+          "title": "Mixed practice",
           "exercises": [
             {
               "type": "mathChoice",
@@ -145,6 +145,617 @@
                 "PEDMAS"
               ],
               "id": "arithmetic_14"
+            },
+            {
+              "type": "math",
+              "question": "48 + 36",
+              "answer": "84",
+              "explain": "48 + 36 = 48 + 30 + 6 = 84.",
+              "id": "arithmetic_15"
+            },
+            {
+              "type": "math",
+              "question": "9 x 12",
+              "answer": "108",
+              "explain": "9 x 12 = 9 x 10 + 9 x 2 = 90 + 18 = 108.",
+              "id": "arithmetic_16"
+            },
+            {
+              "type": "mathChoice",
+              "question": "What is the remainder when 29 is divided by 4?",
+              "answer": "1",
+              "choices": [
+                "3",
+                "1",
+                "2",
+                "0"
+              ],
+              "explain": "4 x 7 = 28, and 29 - 28 leaves 1.",
+              "id": "arithmetic_17"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Round 4763 to the nearest hundred",
+              "answer": "4800",
+              "choices": [
+                "4800",
+                "4700",
+                "5000",
+                "4760"
+              ],
+              "explain": "The tens digit is 6, so the hundreds round up.",
+              "id": "arithmetic_18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Fractions",
+      "tip": "To add fractions, give them the same bottom number first: 1/2 + 1/3 = 3/6 + 2/6 = 5/6.",
+      "lessons": [
+        {
+          "id": "u2l1",
+          "title": "Same value, new look",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "Simplify 18/24",
+              "answer": "3/4",
+              "choices": [
+                "6/7",
+                "2/3",
+                "3/4",
+                "9/8"
+              ],
+              "explain": "Divide top and bottom by 6: 18/24 = 3/4.",
+              "id": "arithmetic_u2_l1_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which fraction is the largest?",
+              "answer": "3/4",
+              "choices": [
+                "1/2",
+                "5/8",
+                "2/3",
+                "3/4"
+              ],
+              "explain": "Over 24 they are 18/24, 16/24, 15/24 and 12/24, so 3/4 wins.",
+              "id": "arithmetic_u2_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "Write 2 1/3 as a single fraction",
+              "answer": "7/3",
+              "explain": "2 wholes are 6/3, and 6/3 + 1/3 = 7/3.",
+              "id": "arithmetic_u2_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "Fill in the top number: 3/5 = ?/20",
+              "answer": "12",
+              "explain": "5 became 20 by multiplying by 4, so 3 becomes 12.",
+              "id": "arithmetic_u2_l1_3"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "1/2",
+                  "0.5"
+                ],
+                [
+                  "1/4",
+                  "0.25"
+                ],
+                [
+                  "1/5",
+                  "0.2"
+                ],
+                [
+                  "1/8",
+                  "0.125"
+                ]
+              ],
+              "explain": "Divide the top by the bottom to turn a fraction into a decimal.",
+              "id": "arithmetic_u2_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u2l2",
+          "title": "Add, subtract, multiply, divide",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "1/2 + 1/3",
+              "answer": "5/6",
+              "explain": "3/6 + 2/6 = 5/6.",
+              "id": "arithmetic_u2_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "3/4 - 1/6",
+              "answer": "7/12",
+              "explain": "9/12 - 2/12 = 7/12.",
+              "id": "arithmetic_u2_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "2/3 x 3/5",
+              "answer": "2/5",
+              "explain": "Multiply across: 6/15, which simplifies to 2/5.",
+              "id": "arithmetic_u2_l2_2"
+            },
+            {
+              "type": "math",
+              "question": "Divide 3/4 by 1/2",
+              "answer": "3/2",
+              "explain": "Dividing by 1/2 is multiplying by 2: 3/4 x 2 = 6/4 = 3/2.",
+              "id": "arithmetic_u2_l2_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "A recipe needs 2/3 cup of milk. How much for half the recipe?",
+              "answer": "1/3 cup",
+              "choices": [
+                "1/2 cup",
+                "4/3 cup",
+                "1/3 cup",
+                "1/6 cup"
+              ],
+              "explain": "Half of 2/3 is 2/3 x 1/2 = 1/3.",
+              "id": "arithmetic_u2_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Decimals & Percents",
+      "tip": "Percent means out of 100. 35% of a number is 0.35 times that number.",
+      "lessons": [
+        {
+          "id": "u3l1",
+          "title": "Decimals",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "0.6 + 0.75",
+              "answer": "1.35",
+              "explain": "Line up the points: 0.60 + 0.75 = 1.35.",
+              "id": "arithmetic_u3_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "0.3 x 0.4",
+              "answer": "0.12",
+              "explain": "3 x 4 = 12, then move the point two places: 0.12.",
+              "id": "arithmetic_u3_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "4.5 / 0.5",
+              "answer": "9",
+              "explain": "Multiply both by 10: 45 / 5 = 9.",
+              "id": "arithmetic_u3_l1_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which number is the smallest?",
+              "answer": "0.09",
+              "choices": [
+                "0.19",
+                "0.09",
+                "0.9",
+                "0.1"
+              ],
+              "explain": "0.09 is 9 hundredths. 0.1 is 10 hundredths.",
+              "id": "arithmetic_u3_l1_3"
+            },
+            {
+              "type": "math",
+              "question": "Round 3.847 to one decimal place",
+              "answer": "3.8",
+              "explain": "The next digit is 4, so 3.8 stays as it is.",
+              "id": "arithmetic_u3_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u3l2",
+          "title": "Percents",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "What is 20% of 85?",
+              "answer": "17",
+              "explain": "10% of 85 is 8.5, and twice that is 17.",
+              "id": "arithmetic_u3_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "A $60 jacket is 25% off. What is the sale price in dollars?",
+              "answer": "45",
+              "explain": "25% of 60 is 15, and 60 - 15 = 45.",
+              "id": "arithmetic_u3_l2_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "18 is what percent of 72?",
+              "answer": "25%",
+              "choices": [
+                "25%",
+                "40%",
+                "20%",
+                "18%"
+              ],
+              "explain": "18/72 = 1/4, which is 25%.",
+              "id": "arithmetic_u3_l2_2"
+            },
+            {
+              "type": "math",
+              "question": "A price rises from $40 to $50. What is the percent increase?",
+              "answer": "25",
+              "explain": "The rise is 10, and 10/40 = 0.25, or 25%.",
+              "id": "arithmetic_u3_l2_3"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "10% of 90",
+                  "9"
+                ],
+                [
+                  "50% of 14",
+                  "7"
+                ],
+                [
+                  "25% of 48",
+                  "12"
+                ],
+                [
+                  "75% of 20",
+                  "15"
+                ]
+              ],
+              "explain": "10%, 25%, 50% and 75% are 1/10, 1/4, 1/2 and 3/4.",
+              "id": "arithmetic_u3_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Negatives & Order",
+      "tip": "Brackets first, then powers, then multiply and divide from left to right, then add and subtract from left to right.",
+      "lessons": [
+        {
+          "id": "u4l1",
+          "title": "Negative numbers",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "-7 + 12",
+              "answer": "5",
+              "explain": "Start at -7 and move 12 to the right: 5.",
+              "id": "arithmetic_u4_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "-4 - 9",
+              "answer": "-13",
+              "explain": "Start at -4 and move 9 to the left: -13.",
+              "id": "arithmetic_u4_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "5 - (-8)",
+              "answer": "13",
+              "explain": "Taking away a negative adds: 5 + 8 = 13.",
+              "id": "arithmetic_u4_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "-6 x -7",
+              "answer": "42",
+              "explain": "A negative times a negative is positive.",
+              "id": "arithmetic_u4_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "It was -3 degrees and dropped 5 more. What is it now?",
+              "answer": "-8 degrees",
+              "choices": [
+                "2 degrees",
+                "8 degrees",
+                "-2 degrees",
+                "-8 degrees"
+              ],
+              "explain": "-3 - 5 = -8.",
+              "id": "arithmetic_u4_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u4l2",
+          "title": "Order of operations",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "3 + 4 x 5",
+              "answer": "23",
+              "explain": "Multiply first: 4 x 5 = 20, then 3 + 20 = 23.",
+              "id": "arithmetic_u4_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "(3 + 4) x 5",
+              "answer": "35",
+              "explain": "Brackets first: 7 x 5 = 35.",
+              "id": "arithmetic_u4_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "20 - 12 / 4",
+              "answer": "17",
+              "explain": "Divide first: 12 / 4 = 3, then 20 - 3 = 17.",
+              "id": "arithmetic_u4_l2_2"
+            },
+            {
+              "type": "math",
+              "question": "24 / 4 x 2",
+              "answer": "12",
+              "explain": "Left to right: 24 / 4 = 6, then 6 x 2 = 12.",
+              "id": "arithmetic_u4_l2_3"
+            },
+            {
+              "type": "math",
+              "question": "2 x 3^2 + 1",
+              "answer": "19",
+              "explain": "Power first: 9. Then 2 x 9 + 1 = 19.",
+              "id": "arithmetic_u4_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Factors, Primes & Powers",
+      "tip": "A prime has exactly two factors, 1 and itself. 2 is the only even prime, and 1 is not prime.",
+      "lessons": [
+        {
+          "id": "u5l1",
+          "title": "Factors and primes",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "Which number is prime?",
+              "answer": "29",
+              "choices": [
+                "39",
+                "29",
+                "27",
+                "21"
+              ],
+              "explain": "21 = 3 x 7, 27 = 3 x 9 and 39 = 3 x 13.",
+              "id": "arithmetic_u5_l1_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "What is the prime factorization of 60?",
+              "answer": "2^2 x 3 x 5",
+              "choices": [
+                "2^2 x 3 x 5",
+                "2 x 3 x 10",
+                "4 x 15",
+                "2 x 3^2 x 5"
+              ],
+              "explain": "60 = 4 x 15 = 2 x 2 x 3 x 5.",
+              "id": "arithmetic_u5_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "How many factors does 12 have?",
+              "answer": "6",
+              "explain": "1, 2, 3, 4, 6 and 12.",
+              "id": "arithmetic_u5_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "Greatest common factor of 24 and 36",
+              "answer": "12",
+              "explain": "24 = 12 x 2 and 36 = 12 x 3.",
+              "id": "arithmetic_u5_l1_3"
+            },
+            {
+              "type": "math",
+              "question": "Least common multiple of 6 and 8",
+              "answer": "24",
+              "explain": "Multiples of 8 are 8, 16, 24. 24 is the first that 6 divides.",
+              "id": "arithmetic_u5_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u5l2",
+          "title": "Powers and roots",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "5^3",
+              "answer": "125",
+              "explain": "5 x 5 x 5 = 125.",
+              "id": "arithmetic_u5_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "sqrt(169)",
+              "answer": "13",
+              "explain": "13 x 13 = 169.",
+              "id": "arithmetic_u5_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "10^4",
+              "answer": "10000",
+              "explain": "A 1 followed by four zeros.",
+              "id": "arithmetic_u5_l2_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "sqrt(50) is between which two whole numbers?",
+              "answer": "7 and 8",
+              "choices": [
+                "5 and 6",
+                "8 and 9",
+                "7 and 8",
+                "6 and 7"
+              ],
+              "explain": "7^2 = 49 and 8^2 = 64, so sqrt(50) is just over 7.",
+              "id": "arithmetic_u5_l2_3"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "2^3",
+                  "8"
+                ],
+                [
+                  "3^2",
+                  "9"
+                ],
+                [
+                  "2^5",
+                  "32"
+                ],
+                [
+                  "4^3",
+                  "64"
+                ]
+              ],
+              "explain": "The small number says how many copies to multiply.",
+              "id": "arithmetic_u5_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Ratios & Rates",
+      "tip": "A rate compares two different things, like km per hour. Divide to find the amount for one.",
+      "lessons": [
+        {
+          "id": "u6l1",
+          "title": "Ratios",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "Simplify the ratio 12 : 18",
+              "answer": "2 : 3",
+              "choices": [
+                "6 : 12",
+                "4 : 9",
+                "3 : 2",
+                "2 : 3"
+              ],
+              "explain": "Divide both by 6.",
+              "id": "arithmetic_u6_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "Paint is mixed 2 parts blue to 3 parts white. How many litres of white go with 8 litres of blue?",
+              "answer": "12",
+              "explain": "8 is 4 times 2, so white is 4 x 3 = 12.",
+              "id": "arithmetic_u6_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "Share $40 in the ratio 3 : 5. How many dollars is the smaller share?",
+              "answer": "15",
+              "explain": "There are 8 parts of $5 each, and 3 x 5 = 15.",
+              "id": "arithmetic_u6_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "Solve for x: x/6 = 10/15",
+              "answer": "4",
+              "explain": "10/15 = 2/3, and 2/3 of 6 is 4.",
+              "id": "arithmetic_u6_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "A map uses 1 cm for 5 km. Two towns are 7 cm apart on it. How far is that really?",
+              "answer": "35 km",
+              "choices": [
+                "7 km",
+                "12 km",
+                "35 km",
+                "30 km"
+              ],
+              "explain": "7 x 5 = 35.",
+              "id": "arithmetic_u6_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u6l2",
+          "title": "Rates and everyday sums",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "A car goes 240 km in 3 hours. What is its average speed in km per hour?",
+              "answer": "80",
+              "explain": "240 / 3 = 80.",
+              "id": "arithmetic_u6_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "6 pens cost $9. How many dollars do 10 pens cost?",
+              "answer": "15",
+              "explain": "One pen is $1.50, so ten are $15.",
+              "id": "arithmetic_u6_l2_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which is the best price per 100 g?",
+              "answer": "500 g for $4",
+              "choices": [
+                "500 g for $4",
+                "200 g for $2",
+                "300 g for $3",
+                "100 g for $1.10"
+              ],
+              "explain": "$4 for 500 g is 80 cents per 100 g. The others are $1 or more.",
+              "id": "arithmetic_u6_l2_2"
+            },
+            {
+              "type": "math",
+              "question": "A film starts at 18:45 and runs 95 minutes. How many minutes past 20:00 does it end?",
+              "answer": "20",
+              "explain": "18:45 plus 95 minutes is 20:20.",
+              "id": "arithmetic_u6_l2_3"
+            },
+            {
+              "type": "math",
+              "question": "A $50 meal has 5% tax added. What is the total in dollars?",
+              "answer": "52.5",
+              "explain": "5% of 50 is 2.50, so the total is 52.50.",
+              "id": "arithmetic_u6_l2_4"
             }
           ]
         }

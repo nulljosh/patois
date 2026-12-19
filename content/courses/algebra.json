@@ -3,16 +3,16 @@
   "name": "Algebra",
   "category": "math",
   "icon": "fa-solid fa-superscript",
-  "level": "Equations & Variables",
-  "version": 1,
+  "level": "Equations to Quadratics",
+  "version": 2,
   "units": [
     {
       "id": "u1",
-      "title": "All",
+      "title": "The Basics",
       "lessons": [
         {
           "id": "u1l1",
-          "title": "Lesson 1",
+          "title": "First equations",
           "exercises": [
             {
               "type": "math",
@@ -60,7 +60,7 @@
         },
         {
           "id": "u1l2",
-          "title": "Lesson 2",
+          "title": "Functions and forms",
           "exercises": [
             {
               "type": "math",
@@ -132,7 +132,7 @@
         },
         {
           "id": "u1l3",
-          "title": "Lesson 3",
+          "title": "Mixed practice",
           "exercises": [
             {
               "type": "mathChoice",
@@ -145,6 +145,653 @@
                 "Slope"
               ],
               "id": "algebra_14"
+            },
+            {
+              "type": "math",
+              "question": "Solve for x: x + 9 = 4",
+              "answer": "-5",
+              "explain": "Take 9 from both sides: x = 4 - 9 = -5.",
+              "id": "algebra_15"
+            },
+            {
+              "type": "math",
+              "question": "Evaluate 4x - 1 when x = 6",
+              "answer": "23",
+              "explain": "4 x 6 = 24, and 24 - 1 = 23.",
+              "id": "algebra_16"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which is the same as 5x + 2x?",
+              "answer": "7x",
+              "choices": [
+                "10x",
+                "10x^2",
+                "7x",
+                "7x^2"
+              ],
+              "explain": "Like terms add: 5 of them and 2 more make 7.",
+              "id": "algebra_17"
+            },
+            {
+              "type": "mathChoice",
+              "question": "How do you write \"3 less than twice x\"?",
+              "answer": "2x - 3",
+              "choices": [
+                "2(x - 3)",
+                "3x - 2",
+                "3 - 2x",
+                "2x - 3"
+              ],
+              "explain": "Twice x is 2x, then take 3 away.",
+              "id": "algebra_18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Linear Equations",
+      "tip": "Do the same thing to both sides. Clear brackets first, then move every x to one side.",
+      "lessons": [
+        {
+          "id": "u2l1",
+          "title": "Both sides",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Solve for x: 4(x - 1) = 20",
+              "answer": "6",
+              "explain": "Divide by 4: x - 1 = 5, so x = 6.",
+              "id": "algebra_u2_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "Solve for x: 7x - 5 = 3x + 11",
+              "answer": "4",
+              "explain": "4x = 16, so x = 4.",
+              "id": "algebra_u2_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "Solve for x: x/3 + 2 = 6",
+              "answer": "12",
+              "explain": "x/3 = 4, so x = 12.",
+              "id": "algebra_u2_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "Solve for x: 9 - 2x = 15",
+              "answer": "-3",
+              "explain": "-2x = 6, so x = -3.",
+              "id": "algebra_u2_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "How many solutions does 2(x + 3) = 2x + 6 have?",
+              "answer": "Every number works",
+              "choices": [
+                "Every number works",
+                "Exactly one",
+                "Exactly two",
+                "None"
+              ],
+              "explain": "Both sides are 2x + 6, so any x makes it true.",
+              "id": "algebra_u2_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u2l2",
+          "title": "Word problems",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Three more than twice a number is 17. What is the number?",
+              "answer": "7",
+              "explain": "2n + 3 = 17, so 2n = 14 and n = 7.",
+              "id": "algebra_u2_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "A taxi costs $4 plus $2 per km. The fare is $18. How many km was the ride?",
+              "answer": "7",
+              "explain": "4 + 2k = 18, so 2k = 14 and k = 7.",
+              "id": "algebra_u2_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "Two numbers in a row add up to 41. What is the smaller one?",
+              "answer": "20",
+              "explain": "n + n + 1 = 41, so 2n = 40 and n = 20.",
+              "id": "algebra_u2_l2_2"
+            },
+            {
+              "type": "math",
+              "question": "A rectangle is 3 cm longer than it is wide. Its perimeter is 26 cm. What is its width in cm?",
+              "answer": "5",
+              "explain": "2w + 2(w + 3) = 26 gives 4w = 20, so w = 5.",
+              "id": "algebra_u2_l2_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Solve A = bh/2 for h",
+              "answer": "h = 2A/b",
+              "choices": [
+                "h = 2b/A",
+                "h = 2A/b",
+                "h = Ab/2",
+                "h = A/(2b)"
+              ],
+              "explain": "Multiply both sides by 2, then divide by b.",
+              "id": "algebra_u2_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Lines & Slope",
+      "tip": "Slope is rise over run. In y = mx + b, m is the slope and b is where the line crosses the y-axis.",
+      "lessons": [
+        {
+          "id": "u3l1",
+          "title": "Slope",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Slope of the line through (1, 2) and (4, 11)",
+              "answer": "3",
+              "explain": "Rise 9 over run 3 is 3.",
+              "id": "algebra_u3_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "Slope of the line through (0, 5) and (2, 1)",
+              "answer": "-2",
+              "explain": "It falls 4 while going 2 right: -4/2 = -2.",
+              "id": "algebra_u3_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "y-intercept of y = 3x - 7",
+              "answer": "-7",
+              "explain": "Put x = 0: y = -7.",
+              "id": "algebra_u3_l1_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "The slope of a horizontal line is",
+              "answer": "0",
+              "choices": [
+                "0",
+                "undefined",
+                "1",
+                "-1"
+              ],
+              "explain": "It never rises, and 0 over any run is 0.",
+              "id": "algebra_u3_l1_3"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "y = 2x + 1",
+                  "slope 2"
+                ],
+                [
+                  "y = -x + 4",
+                  "slope -1"
+                ],
+                [
+                  "y = 5",
+                  "slope 0"
+                ],
+                [
+                  "y = x/2",
+                  "slope 1/2"
+                ]
+              ],
+              "explain": "The slope is the number multiplying x.",
+              "id": "algebra_u3_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u3l2",
+          "title": "Equations of lines",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "Line with slope 2 through (0, -3)",
+              "answer": "y = 2x - 3",
+              "choices": [
+                "y = -2x - 3",
+                "y = 2x + 3",
+                "y = 2x - 3",
+                "y = -3x + 2"
+              ],
+              "explain": "b is -3 because the line crosses the y-axis there.",
+              "id": "algebra_u3_l2_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Line with slope 3 through (1, 5)",
+              "answer": "y = 3x + 2",
+              "choices": [
+                "y = 3x - 2",
+                "y = 3x + 5",
+                "y = 5x + 3",
+                "y = 3x + 2"
+              ],
+              "explain": "5 = 3(1) + b, so b = 2.",
+              "id": "algebra_u3_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "Which slope is parallel to y = 4x + 9?",
+              "answer": "4",
+              "explain": "Parallel lines have equal slopes.",
+              "id": "algebra_u3_l2_2"
+            },
+            {
+              "type": "math",
+              "question": "Which slope is perpendicular to y = 2x?",
+              "answer": "-1/2",
+              "explain": "Flip the slope and change its sign: 2 becomes -1/2.",
+              "id": "algebra_u3_l2_3"
+            },
+            {
+              "type": "math",
+              "question": "x-intercept of y = 2x - 8",
+              "answer": "4",
+              "explain": "Put y = 0: 2x = 8, so x = 4.",
+              "id": "algebra_u3_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Inequalities & Systems",
+      "tip": "Flip the sign of an inequality when you multiply or divide by a negative number.",
+      "lessons": [
+        {
+          "id": "u4l1",
+          "title": "Inequalities",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "Solve 2x + 1 > 7",
+              "answer": "x > 3",
+              "choices": [
+                "x > 8",
+                "x > 3",
+                "x < 3",
+                "x > 4"
+              ],
+              "explain": "2x > 6, so x > 3.",
+              "id": "algebra_u4_l1_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Solve -3x < 12",
+              "answer": "x > -4",
+              "choices": [
+                "x < 4",
+                "x > 4",
+                "x < -4",
+                "x > -4"
+              ],
+              "explain": "Dividing by -3 flips the sign.",
+              "id": "algebra_u4_l1_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Solve x/2 - 1 <= 3",
+              "answer": "x <= 8",
+              "choices": [
+                "x <= 4",
+                "x <= 8",
+                "x >= 8",
+                "x <= 2"
+              ],
+              "explain": "x/2 <= 4, so x <= 8.",
+              "id": "algebra_u4_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "What is the largest whole number that fits 3x < 20?",
+              "answer": "6",
+              "explain": "20/3 is about 6.67, and the largest whole number below it is 6.",
+              "id": "algebra_u4_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which number fits both x > 2 and x <= 5?",
+              "answer": "5",
+              "choices": [
+                "2",
+                "6",
+                "5",
+                "1"
+              ],
+              "explain": "5 is allowed because the second sign includes it. 2 is not more than 2.",
+              "id": "algebra_u4_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u4l2",
+          "title": "Two equations at once",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "x + y = 10 and x - y = 4. What is x?",
+              "answer": "7",
+              "explain": "Add them: 2x = 14, so x = 7.",
+              "id": "algebra_u4_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "y = 2x and x + y = 12. What is x?",
+              "answer": "4",
+              "explain": "x + 2x = 12, so x = 4.",
+              "id": "algebra_u4_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "2x + y = 11 and x = 3. What is y?",
+              "answer": "5",
+              "explain": "6 + y = 11, so y = 5.",
+              "id": "algebra_u4_l2_2"
+            },
+            {
+              "type": "math",
+              "question": "2 teas and 1 cake cost $11. 1 tea and 1 cake cost $8. How many dollars is a cake?",
+              "answer": "5",
+              "explain": "The difference is one tea, $3, so a cake is 8 - 3 = 5.",
+              "id": "algebra_u4_l2_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Two different lines with the same slope have how many points in common?",
+              "answer": "None",
+              "choices": [
+                "None",
+                "One",
+                "Infinitely many",
+                "Two"
+              ],
+              "explain": "They are parallel, so they never meet.",
+              "id": "algebra_u4_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Exponents & Polynomials",
+      "tip": "Multiply powers of the same base by adding exponents: x^2 * x^3 = x^5.",
+      "lessons": [
+        {
+          "id": "u5l1",
+          "title": "Exponent rules",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "Simplify x^3 * x^4",
+              "answer": "x^7",
+              "choices": [
+                "x^12",
+                "x^1",
+                "x^7",
+                "2x^7"
+              ],
+              "explain": "Add the exponents: 3 + 4 = 7.",
+              "id": "algebra_u5_l1_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Simplify (x^2)^5",
+              "answer": "x^10",
+              "choices": [
+                "x^10",
+                "x^7",
+                "x^25",
+                "5x^2"
+              ],
+              "explain": "A power of a power multiplies: 2 x 5 = 10.",
+              "id": "algebra_u5_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "2^-3 = ?",
+              "answer": "1/8",
+              "explain": "A negative exponent means one over: 1/2^3 = 1/8.",
+              "id": "algebra_u5_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "7^0",
+              "answer": "1",
+              "explain": "Any number except 0, raised to the power 0, is 1.",
+              "id": "algebra_u5_l1_3"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "x^6/x^2",
+                  "x^4"
+                ],
+                [
+                  "(2x)^2",
+                  "4x^2"
+                ],
+                [
+                  "x * x^2",
+                  "x^3"
+                ],
+                [
+                  "2x^2 + 3x^2",
+                  "5x^2"
+                ]
+              ],
+              "explain": "Dividing subtracts exponents, and adding like terms leaves the exponent alone.",
+              "id": "algebra_u5_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u5l2",
+          "title": "Expanding",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "Expand 3(2x - 5)",
+              "answer": "6x - 15",
+              "choices": [
+                "6x - 5",
+                "6x - 15",
+                "6x + 15",
+                "5x - 15"
+              ],
+              "explain": "3 multiplies both terms.",
+              "id": "algebra_u5_l2_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Expand (x + 2)(x + 5)",
+              "answer": "x^2 + 7x + 10",
+              "choices": [
+                "x^2 + 10x + 7",
+                "x^2 + 7x + 7",
+                "x^2 + 10",
+                "x^2 + 7x + 10"
+              ],
+              "explain": "The middle term is 5x + 2x = 7x and the last is 2 x 5 = 10.",
+              "id": "algebra_u5_l2_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Expand (x - 3)^2",
+              "answer": "x^2 - 6x + 9",
+              "choices": [
+                "x^2 - 6x + 9",
+                "x^2 - 9",
+                "x^2 + 9",
+                "x^2 - 3x + 9"
+              ],
+              "explain": "(x - 3)(x - 3) gives -3x twice.",
+              "id": "algebra_u5_l2_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Expand (x + 4)(x - 4)",
+              "answer": "x^2 - 16",
+              "choices": [
+                "x^2 - 8x + 16",
+                "x^2 + 16",
+                "x^2 - 16",
+                "x^2 - 8"
+              ],
+              "explain": "The middle terms cancel, leaving a difference of squares.",
+              "id": "algebra_u5_l2_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Simplify (3x^2 + x) - (x^2 - 4x)",
+              "answer": "2x^2 + 5x",
+              "choices": [
+                "2x^2 - 3x",
+                "2x^2 + 5x",
+                "4x^2 - 3x",
+                "2x^2 + 3x"
+              ],
+              "explain": "Minus a minus adds: x + 4x = 5x.",
+              "id": "algebra_u5_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Factoring & Quadratics",
+      "tip": "To factor x^2 + bx + c, find two numbers that multiply to c and add to b.",
+      "lessons": [
+        {
+          "id": "u6l1",
+          "title": "Factoring",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Factor x^2 + 5x + 6",
+              "answer": "(x + 2)(x + 3)",
+              "explain": "2 x 3 = 6 and 2 + 3 = 5.",
+              "id": "algebra_u6_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "Factor x^2 - 9",
+              "answer": "(x - 3)(x + 3)",
+              "explain": "A difference of squares: 9 = 3^2.",
+              "id": "algebra_u6_l1_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Factor x^2 - x - 12",
+              "answer": "(x - 4)(x + 3)",
+              "choices": [
+                "(x - 6)(x + 2)",
+                "(x - 12)(x + 1)",
+                "(x + 4)(x - 3)",
+                "(x - 4)(x + 3)"
+              ],
+              "explain": "-4 x 3 = -12 and -4 + 3 = -1.",
+              "id": "algebra_u6_l1_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Take out the greatest common factor: 6x^2 + 9x",
+              "answer": "3x(2x + 3)",
+              "choices": [
+                "3x(2x + 9)",
+                "3x(2x + 3)",
+                "3(2x + 3)",
+                "6x(x + 3)"
+              ],
+              "explain": "3x divides both terms.",
+              "id": "algebra_u6_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Factor 2x^2 + 7x + 3",
+              "answer": "(2x + 1)(x + 3)",
+              "choices": [
+                "(2x + 1)(x + 3)",
+                "(x + 1)(x + 3)",
+                "(2x + 7)(x + 3)",
+                "(2x + 3)(x + 1)"
+              ],
+              "explain": "Check the middle: 6x + x = 7x.",
+              "id": "algebra_u6_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u6l2",
+          "title": "Solving quadratics",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Solve x^2 - 5x + 6 = 0",
+              "answer": "x = 2 or x = 3",
+              "explain": "(x - 2)(x - 3) = 0, so either bracket can be zero.",
+              "id": "algebra_u6_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "Solve x^2 + 2x - 15 = 0",
+              "answer": "x = 3 or x = -5",
+              "explain": "(x - 3)(x + 5) = 0.",
+              "id": "algebra_u6_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "What is the positive solution of 2x^2 = 98?",
+              "answer": "7",
+              "explain": "x^2 = 49, so x = 7 or x = -7.",
+              "id": "algebra_u6_l2_2"
+            },
+            {
+              "type": "math",
+              "question": "What is the discriminant of x^2 + 4x + 1 = 0?",
+              "answer": "12",
+              "explain": "b^2 - 4ac = 16 - 4 = 12.",
+              "id": "algebra_u6_l2_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "How many real solutions does x^2 + 2x + 5 = 0 have?",
+              "answer": "None",
+              "choices": [
+                "Two",
+                "Three",
+                "None",
+                "One"
+              ],
+              "explain": "The discriminant is 4 - 20 = -16, which is negative.",
+              "id": "algebra_u6_l2_4"
             }
           ]
         }

@@ -3,16 +3,16 @@
   "name": "Logic",
   "category": "math",
   "icon": "fa-solid fa-puzzle-piece",
-  "level": "Puzzles & Reasoning",
-  "version": 1,
+  "level": "Connectives to Proof",
+  "version": 2,
   "units": [
     {
       "id": "u1",
-      "title": "All",
+      "title": "The Basics",
       "lessons": [
         {
           "id": "u1l1",
-          "title": "Lesson 1",
+          "title": "AND, OR, NOT",
           "exercises": [
             {
               "type": "math",
@@ -60,7 +60,7 @@
         },
         {
           "id": "u1l2",
-          "title": "Lesson 2",
+          "title": "Laws and arguments",
           "exercises": [
             {
               "type": "math",
@@ -132,7 +132,7 @@
         },
         {
           "id": "u1l3",
-          "title": "Lesson 3",
+          "title": "Mixed practice",
           "exercises": [
             {
               "type": "mathChoice",
@@ -145,6 +145,737 @@
                 "8"
               ],
               "id": "logic_14"
+            },
+            {
+              "type": "math",
+              "question": "FALSE XOR TRUE",
+              "answer": "TRUE",
+              "explain": "XOR is true when exactly one side is true.",
+              "id": "logic_15"
+            },
+            {
+              "type": "math",
+              "question": "NOT FALSE AND TRUE",
+              "answer": "TRUE",
+              "explain": "NOT goes first: TRUE AND TRUE.",
+              "id": "logic_16"
+            },
+            {
+              "type": "mathChoice",
+              "question": "What does OR mean in logic?",
+              "answer": "At least one is true",
+              "choices": [
+                "At least one is true",
+                "Both are true",
+                "Neither is true",
+                "Exactly one is true"
+              ],
+              "explain": "Logical OR includes the case where both are true.",
+              "id": "logic_17"
+            },
+            {
+              "type": "mathChoice",
+              "question": "The converse of \"If P then Q\" is",
+              "answer": "If Q then P",
+              "choices": [
+                "If NOT P then NOT Q",
+                "P and NOT Q",
+                "If NOT Q then NOT P",
+                "If Q then P"
+              ],
+              "explain": "Swap the two halves. The converse does not have to be true.",
+              "id": "logic_18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Truth Tables",
+      "tip": "With n variables a truth table has 2^n rows. NOT is done first, then AND, then OR.",
+      "lessons": [
+        {
+          "id": "u2l1",
+          "title": "Working out values",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "(TRUE AND FALSE) OR TRUE",
+              "answer": "TRUE",
+              "explain": "FALSE OR TRUE is TRUE.",
+              "id": "logic_u2_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "NOT (TRUE OR FALSE)",
+              "answer": "FALSE",
+              "explain": "TRUE OR FALSE is TRUE, and NOT flips it.",
+              "id": "logic_u2_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "(TRUE XOR FALSE) AND (FALSE OR FALSE)",
+              "answer": "FALSE",
+              "explain": "TRUE AND FALSE is FALSE.",
+              "id": "logic_u2_l1_2"
+            },
+            {
+              "type": "math",
+              "question": "How many rows does a truth table for 4 variables need?",
+              "answer": "16",
+              "explain": "2^4 = 16.",
+              "id": "logic_u2_l1_3"
+            },
+            {
+              "type": "math",
+              "question": "In how many of the 4 rows is P OR Q true?",
+              "answer": "3",
+              "explain": "It fails only when both are false.",
+              "id": "logic_u2_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u2l2",
+          "title": "Same meaning",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "NOT (P OR Q) means the same as",
+              "answer": "NOT P AND NOT Q",
+              "choices": [
+                "P AND Q",
+                "NOT P AND NOT Q",
+                "NOT P OR NOT Q",
+                "NOT P OR Q"
+              ],
+              "explain": "De Morgan: the NOT goes to both parts and OR becomes AND.",
+              "id": "logic_u2_l2_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which statement is always true?",
+              "answer": "P OR NOT P",
+              "choices": [
+                "P AND NOT P",
+                "P OR Q",
+                "P OR NOT P",
+                "P AND Q"
+              ],
+              "explain": "P is either true or false, so one half always holds.",
+              "id": "logic_u2_l2_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "P AND (Q OR R) means the same as",
+              "answer": "(P AND Q) OR (P AND R)",
+              "choices": [
+                "P OR (Q AND R)",
+                "(P AND Q) OR (P AND R)",
+                "(P OR Q) AND (P OR R)",
+                "(P AND Q) OR R"
+              ],
+              "explain": "AND spreads over OR, like multiplying over adding.",
+              "id": "logic_u2_l2_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "P XOR Q means the same as",
+              "answer": "(P OR Q) AND NOT (P AND Q)",
+              "choices": [
+                "(P OR Q) AND NOT (P AND Q)",
+                "NOT P AND NOT Q",
+                "P OR Q",
+                "P AND NOT Q"
+              ],
+              "explain": "One or the other, but not both.",
+              "id": "logic_u2_l2_3"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "P AND Q",
+                  "true in 1 of 4 rows"
+                ],
+                [
+                  "P XOR Q",
+                  "true in 2 of 4 rows"
+                ],
+                [
+                  "P OR Q",
+                  "true in 3 of 4 rows"
+                ],
+                [
+                  "P AND NOT P",
+                  "never true"
+                ]
+              ],
+              "explain": "Counting the true rows tells the connectives apart.",
+              "id": "logic_u2_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "If and Then",
+      "tip": "\"If P then Q\" is false in one case only: P is true and Q is false.",
+      "lessons": [
+        {
+          "id": "u3l1",
+          "title": "When is it true?",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "IF TRUE THEN FALSE",
+              "answer": "FALSE",
+              "explain": "The promise was broken: P happened and Q did not.",
+              "id": "logic_u3_l1_0"
+            },
+            {
+              "type": "math",
+              "question": "IF FALSE THEN TRUE",
+              "answer": "TRUE",
+              "explain": "P never happened, so the promise was not broken.",
+              "id": "logic_u3_l1_1"
+            },
+            {
+              "type": "math",
+              "question": "IF FALSE THEN FALSE",
+              "answer": "TRUE",
+              "explain": "P never happened, so the statement holds.",
+              "id": "logic_u3_l1_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "\"If P then Q\" means the same as",
+              "answer": "NOT P OR Q",
+              "choices": [
+                "P OR NOT Q",
+                "NOT P AND Q",
+                "NOT P OR Q",
+                "P AND Q"
+              ],
+              "explain": "Either P fails, or Q holds.",
+              "id": "logic_u3_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "The opposite (negation) of \"If P then Q\" is",
+              "answer": "P AND NOT Q",
+              "choices": [
+                "If P then NOT Q",
+                "If NOT P then NOT Q",
+                "NOT P AND Q",
+                "P AND NOT Q"
+              ],
+              "explain": "It is false exactly when P is true and Q is false.",
+              "id": "logic_u3_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u3l2",
+          "title": "Converse and contrapositive",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "Which is always equivalent to \"If it rains, the street is wet\"?",
+              "answer": "If the street is dry, it is not raining",
+              "choices": [
+                "If it is not raining, the street is dry",
+                "If the street is dry, it is not raining",
+                "If the street is wet, it is raining",
+                "It is raining and the street is wet"
+              ],
+              "explain": "The contrapositive swaps the halves and negates both.",
+              "id": "logic_u3_l2_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "\"P if and only if Q\" is true when",
+              "answer": "P and Q have the same value",
+              "choices": [
+                "P and Q have the same value",
+                "P and Q differ",
+                "P is true",
+                "At least one is true"
+              ],
+              "explain": "Both true or both false.",
+              "id": "logic_u3_l2_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "\"P only if Q\" means",
+              "answer": "If P then Q",
+              "choices": [
+                "If Q then P",
+                "If NOT P then Q",
+                "P and Q",
+                "If P then Q"
+              ],
+              "explain": "P cannot happen without Q, so P guarantees Q.",
+              "id": "logic_u3_l2_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Being a square is ___ for being a rectangle",
+              "answer": "Sufficient",
+              "choices": [
+                "Necessary",
+                "Neither",
+                "Sufficient",
+                "Necessary and sufficient"
+              ],
+              "explain": "Every square is a rectangle, but a rectangle need not be a square.",
+              "id": "logic_u3_l2_3"
+            },
+            {
+              "type": "match",
+              "question": "Tap the matching pairs",
+              "answer": "matched",
+              "pairs": [
+                [
+                  "Statement",
+                  "If P then Q"
+                ],
+                [
+                  "Converse",
+                  "If Q then P"
+                ],
+                [
+                  "Inverse",
+                  "If NOT P then NOT Q"
+                ],
+                [
+                  "Contrapositive",
+                  "If NOT Q then NOT P"
+                ]
+              ],
+              "explain": "Only the contrapositive always matches the original.",
+              "id": "logic_u3_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Arguments",
+      "tip": "An argument is valid when the conclusion must be true if the premises are. Valid does not mean the premises are true.",
+      "lessons": [
+        {
+          "id": "u4l1",
+          "title": "Valid forms",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "If P then Q. Q is false. What follows?",
+              "answer": "P is false",
+              "choices": [
+                "Nothing",
+                "Q is true",
+                "P is true",
+                "P is false"
+              ],
+              "explain": "This is modus tollens. If P were true, Q would be too.",
+              "id": "logic_u4_l1_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "P or Q. P is false. What follows?",
+              "answer": "Q is true",
+              "choices": [
+                "P is true",
+                "Q is true",
+                "Nothing",
+                "Q is false"
+              ],
+              "explain": "One of them must hold, and it is not P.",
+              "id": "logic_u4_l1_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "If P then Q. If Q then R. What follows?",
+              "answer": "If P then R",
+              "choices": [
+                "If Q then P",
+                "P and R",
+                "If P then R",
+                "If R then P"
+              ],
+              "explain": "Chain the two steps together.",
+              "id": "logic_u4_l1_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "All cats are mammals. Tom is a cat. So Tom is a mammal. This argument is",
+              "answer": "Valid",
+              "choices": [
+                "Valid",
+                "Invalid",
+                "Circular",
+                "A guess"
+              ],
+              "explain": "If both premises hold, the conclusion cannot fail.",
+              "id": "logic_u4_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "All fish can fly. Nemo is a fish. So Nemo can fly. This argument is",
+              "answer": "Valid, but a premise is false",
+              "choices": [
+                "Valid and sound",
+                "Invalid",
+                "Invalid, but the conclusion is true",
+                "Valid, but a premise is false"
+              ],
+              "explain": "The form is fine. It is not sound, because not all fish can fly.",
+              "id": "logic_u4_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u4l2",
+          "title": "Spot the mistake",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "If it rained, the grass is wet. The grass is wet. So it rained. What is wrong?",
+              "answer": "The grass could be wet for another reason",
+              "choices": [
+                "Nothing, it is valid",
+                "Rain does not wet grass",
+                "The grass could be wet for another reason",
+                "The grass is not wet"
+              ],
+              "explain": "This is affirming the consequent. A sprinkler would do it too.",
+              "id": "logic_u4_l2_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "\"You are wrong because you are always late.\" This is",
+              "answer": "Ad hominem",
+              "choices": [
+                "False dilemma",
+                "Ad hominem",
+                "Circular reasoning",
+                "Straw man"
+              ],
+              "explain": "It attacks the person and not the claim.",
+              "id": "logic_u4_l2_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "\"Either you agree with me or you hate this town.\" This is",
+              "answer": "False dilemma",
+              "choices": [
+                "False dilemma",
+                "Slippery slope",
+                "Appeal to authority",
+                "Ad hominem"
+              ],
+              "explain": "It pretends there are only two options.",
+              "id": "logic_u4_l2_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "\"This book is true because it says so.\" This is",
+              "answer": "Circular reasoning",
+              "choices": [
+                "Ad hominem",
+                "Circular reasoning",
+                "False dilemma",
+                "Straw man"
+              ],
+              "explain": "The conclusion is used as its own proof.",
+              "id": "logic_u4_l2_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "If P then Q. P is false. What follows about Q?",
+              "answer": "Nothing",
+              "choices": [
+                "Q is true",
+                "P is true",
+                "Nothing",
+                "Q is false"
+              ],
+              "explain": "Q could still be true for another reason.",
+              "id": "logic_u4_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "All and Some",
+      "tip": "To disprove \"all\", find one exception. The opposite of \"all are\" is \"at least one is not\".",
+      "lessons": [
+        {
+          "id": "u5l1",
+          "title": "Quantifiers",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "The negation of \"All birds can fly\" is",
+              "answer": "At least one bird cannot fly",
+              "choices": [
+                "All birds cannot fly",
+                "Most birds can fly",
+                "No birds can fly",
+                "At least one bird cannot fly"
+              ],
+              "explain": "One exception is enough to break \"all\".",
+              "id": "logic_u5_l1_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "The negation of \"Some student passed\" is",
+              "answer": "No student passed",
+              "choices": [
+                "No student passed",
+                "All students passed",
+                "Some student failed",
+                "Not all students passed"
+              ],
+              "explain": "If it is false that even one passed, none did.",
+              "id": "logic_u5_l1_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Which number disproves \"Every prime is odd\"?",
+              "answer": "2",
+              "choices": [
+                "1",
+                "2",
+                "9",
+                "3"
+              ],
+              "explain": "2 is prime and even.",
+              "id": "logic_u5_l1_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "\"For every whole number n, n^2 >= n\" is",
+              "answer": "True",
+              "choices": [
+                "True",
+                "False",
+                "True only for n > 1",
+                "Neither"
+              ],
+              "explain": "It holds for 0 and 1, and from there n x n is at least n.",
+              "id": "logic_u5_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "\"There is a real number whose square is negative\" is",
+              "answer": "False",
+              "choices": [
+                "True for negative numbers",
+                "True for fractions",
+                "False",
+                "True"
+              ],
+              "explain": "A real number times itself is never below 0.",
+              "id": "logic_u5_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u5l2",
+          "title": "Sets",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "{1, 2, 3} and {3, 4}: what is their intersection?",
+              "answer": "{3}",
+              "choices": [
+                "{4}",
+                "{1, 2, 3, 4}",
+                "{1, 2}",
+                "{3}"
+              ],
+              "explain": "The intersection holds what is in both.",
+              "id": "logic_u5_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "How many elements are in the union of {1, 2, 3} and {3, 4, 5}?",
+              "answer": "5",
+              "explain": "{1, 2, 3, 4, 5}. The 3 is counted once.",
+              "id": "logic_u5_l2_1"
+            },
+            {
+              "type": "math",
+              "question": "How many subsets does a set with 3 elements have?",
+              "answer": "8",
+              "explain": "Each element is in or out: 2^3 = 8.",
+              "id": "logic_u5_l2_2"
+            },
+            {
+              "type": "math",
+              "question": "20 people like tea, 15 like coffee and 5 like both. How many like at least one?",
+              "answer": "30",
+              "explain": "20 + 15 - 5 = 30, so nobody is counted twice.",
+              "id": "logic_u5_l2_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Some A are B. All B are C. What follows?",
+              "answer": "Some A are C",
+              "choices": [
+                "All A are C",
+                "Some A are C",
+                "No A are C",
+                "All C are A"
+              ],
+              "explain": "The As that are B are also C.",
+              "id": "logic_u5_l2_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Puzzles & Proof",
+      "tip": "To prove something by contradiction, assume it is false and show that this cannot work.",
+      "lessons": [
+        {
+          "id": "u6l1",
+          "title": "Knights and knaves",
+          "exercises": [
+            {
+              "type": "mathChoice",
+              "question": "Knights always tell the truth and knaves always lie. Ann says \"We are both knaves.\" What are Ann and Bob?",
+              "answer": "Ann is a knave, Bob is a knight",
+              "choices": [
+                "Both knaves",
+                "Ann is a knight, Bob is a knave",
+                "Ann is a knave, Bob is a knight",
+                "Both knights"
+              ],
+              "explain": "A knight could not say it, so Ann lies, and then they are not both knaves.",
+              "id": "logic_u6_l1_0"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Ann says \"Bob is a knave.\" Bob says \"We are the same kind.\" Who is the knight?",
+              "answer": "Ann",
+              "choices": [
+                "Ann",
+                "Both",
+                "Bob",
+                "Neither"
+              ],
+              "explain": "If Bob were a knight they would be the same kind, making Ann a knight who called him a knave.",
+              "id": "logic_u6_l1_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Someone on the island says \"I am a knave.\" This is",
+              "answer": "Impossible",
+              "choices": [
+                "Said by a knave",
+                "Said by a knight",
+                "Said by either",
+                "Impossible"
+              ],
+              "explain": "A knight would be lying and a knave would be telling the truth.",
+              "id": "logic_u6_l1_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "One of three boxes holds a prize. A: \"It is here.\" B: \"It is not here.\" C: \"It is not in A.\" Only one label is true. Where is the prize?",
+              "answer": "Box B",
+              "choices": [
+                "Box A",
+                "Box B",
+                "It cannot be known",
+                "Box C"
+              ],
+              "explain": "In B, only label C is true. In A, labels A and B are true. In C, labels B and C are true.",
+              "id": "logic_u6_l1_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Cy is taller than Di. Di is taller than Ed. Flo is shorter than Ed. Who is the second tallest?",
+              "answer": "Di",
+              "choices": [
+                "Flo",
+                "Ed",
+                "Cy",
+                "Di"
+              ],
+              "explain": "In order: Cy, Di, Ed, Flo.",
+              "id": "logic_u6_l1_4"
+            }
+          ]
+        },
+        {
+          "id": "u6l2",
+          "title": "Patterns and proof",
+          "exercises": [
+            {
+              "type": "math",
+              "question": "Next number: 2, 6, 12, 20, 30, ?",
+              "answer": "42",
+              "explain": "The steps grow by 2: 4, 6, 8, 10, so add 12.",
+              "id": "logic_u6_l2_0"
+            },
+            {
+              "type": "math",
+              "question": "Next number: 1, 1, 2, 3, 5, 8, ?",
+              "answer": "13",
+              "explain": "Each number is the sum of the two before it: 5 + 8.",
+              "id": "logic_u6_l2_1"
+            },
+            {
+              "type": "mathChoice",
+              "question": "The sum of two odd numbers is always",
+              "answer": "Even",
+              "choices": [
+                "Even",
+                "Odd",
+                "A multiple of 4",
+                "Prime"
+              ],
+              "explain": "(2a + 1) + (2b + 1) = 2(a + b + 1).",
+              "id": "logic_u6_l2_2"
+            },
+            {
+              "type": "mathChoice",
+              "question": "13 people are in a room. What must be true?",
+              "answer": "Two share a birth month",
+              "choices": [
+                "Every month has a birthday",
+                "One was born in January",
+                "Two share a birth month",
+                "Two share a birthday"
+              ],
+              "explain": "12 months cannot hold 13 people without a repeat. This is the pigeonhole principle.",
+              "id": "logic_u6_l2_3"
+            },
+            {
+              "type": "mathChoice",
+              "question": "Proof by induction needs a first case and",
+              "answer": "A step from n to n + 1",
+              "choices": [
+                "A step from n to n + 1",
+                "A contradiction",
+                "Ten examples",
+                "A picture"
+              ],
+              "explain": "The first domino falls, and each one knocks over the next.",
+              "id": "logic_u6_l2_4"
             }
           ]
         }
