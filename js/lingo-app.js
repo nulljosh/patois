@@ -1861,6 +1861,8 @@ function renderSkillTree(pack) {
 }
 
 function resetToHome() {
+    // A game is a full-screen panel of its own. Leaving it open keeps the tab bar hidden and its loop running.
+    if (activeGame) exitGame();
     document.getElementById('lessonContainer').classList.remove('active');
     document.getElementById('resultContainer').classList.remove('active');
     document.getElementById('skillTree').classList.remove('active');
