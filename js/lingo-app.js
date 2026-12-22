@@ -1434,10 +1434,7 @@ function renderSubjects(category) {
         card.setAttribute('aria-label', subject.name);
         const iconDiv = document.createElement('div');
         iconDiv.className = 'subject-icon';
-        const iconEl = document.createElement('i');
-        iconEl.className = subject.icon;
-        iconEl.setAttribute('aria-hidden', 'true');
-        iconDiv.appendChild(iconEl);
+        iconDiv.appendChild(subjectIcon(subject));
         const nameDiv = document.createElement('div');
         nameDiv.className = 'subject-name';
         nameDiv.textContent = subject.name;
@@ -1521,6 +1518,16 @@ function makeIcon(faClass) {
     icon.className = faClass;
     icon.setAttribute('aria-hidden', 'true');
     return icon;
+}
+
+// Languages show their code (ES, FR): most of them shared the same globe. Matches CatalogView.swift.
+function subjectIcon(subject) {
+    if (!subject.lang) return makeIcon(subject.icon || 'fa-solid fa-book');
+    const code = document.createElement('span');
+    code.className = 'lang-code';
+    code.setAttribute('aria-hidden', 'true');
+    code.textContent = subject.lang.split('-')[0].toUpperCase();
+    return code;
 }
 
 async function showSkillTree(subjectId) {
@@ -1719,7 +1726,7 @@ function renderSkillTree(pack) {
     const meta = findSubjectMeta(pack.id) || {};
     const treeIcon = document.getElementById('treeIcon');
     treeIcon.textContent = '';
-    treeIcon.appendChild(makeIcon(meta.icon || pack.icon || 'fa-solid fa-book'));
+    treeIcon.appendChild(subjectIcon({ icon: meta.icon || pack.icon, lang: meta.lang }));
     document.getElementById('treeTitle').textContent = pack.name;
     const order = getLessonOrder(pack);
     const done = order.filter((entry) => isLessonComplete(pack.id, entry.lesson.id)).length;

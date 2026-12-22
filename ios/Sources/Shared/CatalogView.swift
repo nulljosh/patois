@@ -204,12 +204,21 @@ private struct SubjectRow: View {
     }
 
     private var icon: some View {
-        Image(systemName: sfSymbol(for: subject.icon))
-            .font(.system(size: Self.iconSize * 0.5))
-            .foregroundStyle(.white)
-            .frame(width: Self.iconSize, height: Self.iconSize)
-            .background(Color(hex: "5B9BD5"))
-            .clipShape(RoundedRectangle(cornerRadius: Self.iconSize * 0.25, style: .continuous))
+        Group {
+            // Languages show their code (ES, FR): most of them shared the same globe. Web parity: subjectIcon.
+            if let code = subject.lang?.split(separator: "-").first {
+                Text(code.uppercased())
+                    .font(.system(size: Self.iconSize * 0.4, weight: .bold))
+                    .accessibilityHidden(true)
+            } else {
+                Image(systemName: sfSymbol(for: subject.icon))
+                    .font(.system(size: Self.iconSize * 0.5))
+            }
+        }
+        .foregroundStyle(.white)
+        .frame(width: Self.iconSize, height: Self.iconSize)
+        .background(Color(hex: "5B9BD5"))
+        .clipShape(RoundedRectangle(cornerRadius: Self.iconSize * 0.25, style: .continuous))
     }
 
     private func sfSymbol(for faIcon: String) -> String {

@@ -256,6 +256,11 @@ body {
     font-size: 0.875rem;
 }
 
+.lang-code {
+    font-size: 0.85em;
+    font-weight: 700;
+}
+
 .subject-name {
     font-weight: 500;
     font-size: 0.9375rem;
