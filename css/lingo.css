@@ -235,6 +235,10 @@ body {
     border-color: var(--text-muted);
 }
 
+.subject-card:active {
+    transform: translateY(1px);
+}
+
 .subject-card.selected {
     border-color: var(--text-primary);
 }
