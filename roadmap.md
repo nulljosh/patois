@@ -611,7 +611,7 @@ The earlier gaps have been addressed:
 ## Ingested 2026-10-21
 
 ## Ingested 2026-10-25
-- [ ] App Store screenshots are horrible. Redo them. (11-01: two new 6.9" shots in screenshots/appstore/6.9, the home without a title bar and the Spanish course, dark, from `-suppressWhatsNew YES -shotSubject spanish`. plus 03-lesson (Spanish Greetings, `-shotLesson YES`). Upload these three with the next version; 1.1.6 is in review)
+- [ ] App Store screenshots are horrible. Redo them. (11-01: two new 6.9" shots in screenshots/appstore/6.9, the home without a title bar and the Spanish course, dark, from `-suppressWhatsNew YES -shotSubject spanish`. plus 03-lesson (Spanish Greetings, `-shotLesson YES`). Upload these three with the next version; 1.1.6 is in review. 12-22: language tiles now show their code instead of a shared globe. Left: retake all three on 1.1.7, the lesson with `-shotSubject spanish -shotLesson YES -shotExercise match` so the screen is full)
 
 ## Ingested 2026-10-30
 

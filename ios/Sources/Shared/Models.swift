@@ -16,6 +16,8 @@ struct Subject: Decodable, Identifiable, Hashable {
     let level: String
     let packPath: String?
     let notesPath: String?
+    /// BCP-47 tag, only on languages. Its first part is the letters on the catalog tile.
+    let lang: String?
 }
 
 struct Notes: Decodable {
