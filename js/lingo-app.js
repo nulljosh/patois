@@ -1012,6 +1012,7 @@ function setupEventListeners() {
     document.getElementById('continueBtn').addEventListener('click', continueLearning);
     document.getElementById('achievementBtn').addEventListener('click', renderAchievementPanel);
     document.getElementById('themeToggle').addEventListener('click', toggleTheme);
+    document.getElementById('subjectFilter').addEventListener('input', filterSubjectCards);
     document.getElementById('profileBtn').addEventListener('click', () => {
         if (localProfile) {
             renderProfilePanel();
@@ -1355,6 +1356,7 @@ function setupTouchGestures() {
 // load and signing in is impossible.
 function renderAuthGate() {
     document.getElementById('categoryTitle').textContent = sb ? 'Sign in to continue' : 'Sign-in unavailable';
+    document.getElementById('subjectFilter').hidden = true;
     const grid = document.getElementById('subjectGrid');
     grid.textContent = '';
 
@@ -1380,10 +1382,24 @@ function renderAuthGate() {
     grid.appendChild(panel);
 }
 
+// Hides course cards whose name does not contain the filter text. Cards are rebuilt on each
+// render, so the filter only ever has to look at the cards on screen.
+function filterSubjectCards() {
+    const query = document.getElementById('subjectFilter').value.trim().toLowerCase();
+    document.querySelectorAll('#subjectGrid .subject-card').forEach((card) => {
+        const name = (card.getAttribute('aria-label') || '').toLowerCase();
+        card.hidden = query !== '' && !name.includes(query);
+    });
+}
+
 function renderSubjects(category) {
     // Course content requires a real account, not just a local profile. Gating here rather
     // than at each call site means every path into the catalog is covered by one check.
     if (!isAuthed()) { renderAuthGate(); return; }
+    // A long course list is filtered by name; each new category starts with the filter cleared.
+    const filter = document.getElementById('subjectFilter');
+    filter.value = '';
+    filter.hidden = false;
     if (isGameCategory(category)) {
         document.getElementById('categoryTitle').textContent = 'Choose a game';
         const grid = document.getElementById('subjectGrid');
