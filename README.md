@@ -13,7 +13,7 @@ Learn a language, or anything else, five minutes at a time. Web, iPhone, Mac and
 
 ## Features
 
-- 128 courses: languages, code, math, science, chess and more
+- 149 courses: languages, code, math, science, chess and more
 - Short lessons with a tip first and an explanation on every answer
 - Streaks, XP and spaced review, synced across devices
 
