@@ -1730,7 +1730,9 @@ function renderSkillTree(pack) {
     document.getElementById('treeTitle').textContent = pack.name;
     const order = getLessonOrder(pack);
     const done = order.filter((entry) => isLessonComplete(pack.id, entry.lesson.id)).length;
-    document.getElementById('treeSub').textContent = `${done} / ${order.length} lessons complete`;
+    const subText = `${done} / ${order.length} lessons complete`;
+    let subHintTimer = null;
+    document.getElementById('treeSub').textContent = subText;
 
     const host = document.getElementById('treeUnits');
     host.textContent = '';
@@ -1849,7 +1851,8 @@ function renderSkillTree(pack) {
             const unlocked = isLessonUnlocked(pack.id, order, index);
             const node = document.createElement('button');
             node.className = 'tree-node' + (complete ? ' complete' : '') + (unlocked ? '' : ' locked');
-            node.disabled = !unlocked;
+            // aria-disabled, not disabled: a disabled button swallows taps, so a locked lesson could not explain itself.
+            node.setAttribute('aria-disabled', String(!unlocked));
             node.setAttribute('aria-label', `${lesson.title}${complete ? ', complete' : unlocked ? '' : ', locked'}`);
             const dot = document.createElement('span');
             dot.className = 'tree-node-dot';
@@ -1859,7 +1862,14 @@ function renderSkillTree(pack) {
             label.textContent = lesson.title;
             node.appendChild(dot);
             node.appendChild(label);
-            if (unlocked) node.addEventListener('click', () => startLesson(lesson.id));
+            node.addEventListener('click', () => {
+                if (unlocked) { startLesson(lesson.id); return; }
+                // Show why it is locked in the subtitle line for a moment, then restore the progress count.
+                const sub = document.getElementById('treeSub');
+                sub.textContent = 'Finish the lesson before this one to unlock it.';
+                clearTimeout(subHintTimer);
+                subHintTimer = setTimeout(() => { sub.textContent = subText; }, 2000);
+            });
             body.appendChild(node);
         });
         unitEl.appendChild(body);
