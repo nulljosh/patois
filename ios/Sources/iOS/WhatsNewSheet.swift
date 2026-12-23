@@ -1,10 +1,10 @@
 import SwiftUI
 
-private let whatsNewVersion = "1.1.6"
+private let whatsNewVersion = "1.1.7"
 private let whatsNewBullets = [
-    "Pre-Calc 12: a full course, from functions to trigonometry",
-    "Course map with a Continue button that picks up where you left off",
-    "A math keypad for typing answers",
+    "Pre-Calc 11 and 12, rebuilt",
+    "Typed math answers count in any order, like (x-3)(x-2) for (x-2)(x-3)",
+    "Real math notation, like x² and √2",
 ]
 
 struct WhatsNewSheet: View {

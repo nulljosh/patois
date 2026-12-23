@@ -8,6 +8,8 @@ Real reason for the rejections: "the app does not sign in when we use Sign in wi
 
 - [ ] /mobbin pass and the A+ loop. (12-22: sign-in sheet done, the email submit button now sits under its fields instead of below the Apple button. Other screens still to go.)
 - [ ] Ship the iOS math changes (equivalence grading, real notation, Pre-Calc 11 and 12 rebuild) in the next version. They are held out of the 1.1.6 sign-in review so that review is not reset.
+- [ ] /mobbin pass and the A+ loop, held until weekly usage resets Saturday.
+- [ ] Ship the iOS math changes (equivalence grading, real notation, Pre-Calc 11 and 12 rebuild) in the next version. They are held out of the 1.1.6 sign-in review so that review is not reset. The source is stamped 1.1.7 with its What's New text; once 1.1.6 clears, archive with a new build number and submit.
 - [ ] Xcode Cloud for Patois. GitHub is linked and Talli and Epiphany already use it. Joshua needs to do a one-time Product > Xcode Cloud > Create Workflow in Xcode; after that, workflows can be driven with `asc xcode-cloud`.
 - [ ] Two empty iOS review submission drafts are left over (edffd094..., b0c3b4a5...). Cancelling them was blocked by permissions. Do not try to cancel them again; Joshua clears them in App Store Connect.
 
