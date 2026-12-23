@@ -197,6 +197,26 @@ body {
     gap: 0.75rem;
 }
 
+.subject-filter {
+    width: 100%;
+    margin-bottom: 1.25rem;
+    padding: 0.875rem 1rem;
+    font-size: 1rem;
+    font-family: var(--font);
+    background: var(--input-bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    color: var(--text-primary);
+}
+
+.subject-filter::placeholder {
+    color: var(--text-muted);
+}
+
+.subject-card[hidden] {
+    display: none;
+}
+
 .subject-card {
     background: var(--card-bg);
     border: 1px solid var(--border);
