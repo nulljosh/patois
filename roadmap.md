@@ -631,6 +631,7 @@ The earlier gaps have been addressed:
 ## Ingested 2026-11-23
 
 - [ ] **Patois**: App is coming along nicely
+  - Status 12-22 (App Store Connect): version 1.1.6 is live on iPhone and live on Mac.
   - Main bug is we can click into a subject and deeper into it, then clicking back goes all the way back to the main menu. Then it makes the list inactive so we can’t click anything without killing the app.
   - Settings has user (sign in and register).
   - Daily reminder (I guess, sure. Duolingo does it and it’s annoying but passive aggressiveness works.)
