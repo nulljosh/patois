@@ -86,6 +86,22 @@ struct AuthView: View {
                     .multilineTextAlignment(.center)
             }
 
+            // Web parity: submit sits right under its own fields, above the "or" and the Apple button.
+            Button(action: submit) {
+                if busy {
+                    HStack(spacing: 8) {
+                        ProgressView()
+                        Text(mode == .signIn ? "Signing In…" : "Creating Account…")
+                    }
+                    .frame(maxWidth: .infinity)
+                } else {
+                    Text(mode == .signIn ? "Sign In" : "Create Account").frame(maxWidth: .infinity)
+                }
+            }
+            .buttonStyle(.borderedProminent)
+            .disabled(busy)
+            .accessibilityIdentifier("authSubmit")
+
             HStack {
 
                 Rectangle().frame(height: 1).foregroundStyle(.quaternary)
@@ -124,22 +140,6 @@ struct AuthView: View {
             .signInWithAppleButtonStyle(.black)
 
             .frame(height: 44)
-
-
-            Button(action: submit) {
-                if busy {
-                    HStack(spacing: 8) {
-                        ProgressView()
-                        Text(mode == .signIn ? "Signing In…" : "Creating Account…")
-                    }
-                    .frame(maxWidth: .infinity)
-                } else {
-                    Text(mode == .signIn ? "Sign In" : "Create Account").frame(maxWidth: .infinity)
-                }
-            }
-            .buttonStyle(.borderedProminent)
-            .disabled(busy)
-            .accessibilityIdentifier("authSubmit")
         }
         .padding(32)
     }
