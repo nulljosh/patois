@@ -45,19 +45,23 @@ struct CatalogView: View {
                     selectedSubject = store.catalog?.categories.values.flatMap(\.subjects).first { $0.id == id }
                 }
         } detail: {
-            if let selectedSubject {
-                if selectedSubject.notesPath != nil {
-                    NotesView(store: store, subject: selectedSubject)
-                } else if UserDefaults.standard.bool(forKey: "shotLesson"), let course = store.loadCourse(selectedSubject),
-                          let first = Self.shotLesson(in: course) {
-                    // Store screenshots: `-shotLesson YES` with `-shotSubject` opens that course's first lesson,
-                    // or with `-shotExercise match` the first lesson that has one, at that exercise.
-                    LessonView(store: store, subjectId: selectedSubject.id, lesson: first, lang: course.lang)
+            // The detail column needs its own stack. Without it, the course and lesson links push onto the
+            // same stack as the sidebar selection, so Back jumped to the main list and left it unselectable.
+            NavigationStack {
+                if let selectedSubject {
+                    if selectedSubject.notesPath != nil {
+                        NotesView(store: store, subject: selectedSubject)
+                    } else if UserDefaults.standard.bool(forKey: "shotLesson"), let course = store.loadCourse(selectedSubject),
+                              let first = Self.shotLesson(in: course) {
+                        // Store screenshots: `-shotLesson YES` with `-shotSubject` opens that course's first lesson,
+                        // or with `-shotExercise match` the first lesson that has one, at that exercise.
+                        LessonView(store: store, subjectId: selectedSubject.id, lesson: first, lang: course.lang)
+                    } else {
+                        UnitsView(store: store, subject: selectedSubject)
+                    }
                 } else {
-                    UnitsView(store: store, subject: selectedSubject)
+                    ContentUnavailableView("Select a Subject", systemImage: "book.closed")
                 }
-            } else {
-                ContentUnavailableView("Select a Subject", systemImage: "book.closed")
             }
         }
         #else
