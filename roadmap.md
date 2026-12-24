@@ -621,6 +621,7 @@ The earlier gaps have been addressed:
 
 ## Ingested 2026-11-14
 - [ ] (Note "Patois") App hasn't been updated in months. Store shows 1.1.3 from 3 months ago ("A clearer, more legible app icon and refreshed screenshots"); store preview still says Lexly. Answer as of 2026-11-08 queue: Patois iOS is waiting on Apple review. Once it clears, refresh the listing screenshots off the Lexly name. Screenshot: ~/Documents/Code/notes/attachments/2026-11-14/patois-1.png
+  - 12-22: App Store Connect shows 1.1.6 live on iPhone and Mac, so the review wait is over. Still open: upload refreshed listing screenshots (`screenshots/appstore/6.9`, none of which show the Lexly name) with `asc`. Not run from this checkout.
 
 ## Ingested 2026-11-16
 - [ ] (Patois) The macOS version shows "patios-macos" as its title.
