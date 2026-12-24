@@ -6,7 +6,7 @@
     --success: #5c6f1f;
     --error: #c44040;
     --card-shadow: rgba(0, 0, 0, 0.04);
-    --correct-bg: #f5f5e6;
+    --correct-bg: #f4f4f5;
     --correct-border: #cdd59f;
     --correct-text: #5c6f1f;
     --incorrect-bg: #faf0f0;
@@ -1761,8 +1761,8 @@ dialog.auth-shell::backdrop {
 .chess-cell.light { background: #b7c0a8; }
 .chess-cell.dark { background: #6b8f4e; }
 
-[data-theme="light"] .chess-cell.light { background: #ecd8b0; }
-[data-theme="light"] .chess-cell.dark { background: #b58863; }
+[data-theme="light"] .chess-cell.light { background: #eef2f7; }
+[data-theme="light"] .chess-cell.dark { background: #9fb6cd; }
 
 .chess-cell.selected { background: #d4a843 !important; }
 .chess-cell.valid-move::after {
@@ -1817,8 +1817,8 @@ dialog.auth-shell::backdrop {
     font-variant-numeric: tabular-nums;
 }
 
-.tile-2048[data-value="2"] { background: #eee4da; color: #776e65; }
-.tile-2048[data-value="4"] { background: #ede0c8; color: #776e65; }
+.tile-2048[data-value="2"] { background: #eef2f7; color: #18181b; }
+.tile-2048[data-value="4"] { background: #d4dee9; color: #18181b; }
 .tile-2048[data-value="8"] { background: #f2b179; color: #f9f6f2; }
 .tile-2048[data-value="16"] { background: #f59563; color: #f9f6f2; }
 .tile-2048[data-value="32"] { background: #f67c5f; color: #f9f6f2; }

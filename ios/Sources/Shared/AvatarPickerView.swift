@@ -75,7 +75,7 @@ struct AvatarPickerView: View {
                 .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
         }
         .buttonStyle(.plain)
-        .accessibilityLabel("Avatar — tap to generate a new one")
+        .accessibilityLabel("Avatar, tap to generate a new one")
         .onAppear {
             if !PixelArtAvatar.isDataAvatar(avatarId) {
                 avatarId = PixelArtAvatar.generate()
