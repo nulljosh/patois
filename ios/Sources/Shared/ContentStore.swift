@@ -32,7 +32,10 @@ final class ContentStore {
     func loadCourse(_ subject: Subject) -> CoursePack? {
         guard let packPath = subject.packPath else { return nil }
         let name = (packPath as NSString).lastPathComponent.replacingOccurrences(of: ".json", with: "")
-        return ContentStore.loadJSON(name, subdir: "courses", as: CoursePack.self)?.prettified()
+        let pack = ContentStore.loadJSON(name, subdir: "courses", as: CoursePack.self)?.prettified()
+        // No written lessons for this course: the lookup falls back to the course file, which is not an overlay, so nil.
+        guard let overlay = ContentStore.loadJSON(name, subdir: "teach", as: TeachOverlay.self) else { return pack }
+        return pack?.taught(by: overlay)
     }
 
     func loadNotes(_ subject: Subject) -> Notes? {

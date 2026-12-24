@@ -48,7 +48,7 @@ struct LessonView: View {
         ZStack(alignment: .bottom) {
             VStack(alignment: .leading, spacing: 16) {
                 if learning {
-                    LearnCard(rows: learnRows, lang: lang) { withAnimation { learning = false } }
+                    LearnCard(rows: learnRows, teach: lesson.teach, lang: lang) { withAnimation { learning = false } }
                 } else if index < queue.count {
                     let exercise = queue[index]
                     VStack(alignment: .leading, spacing: 16) {
@@ -151,7 +151,8 @@ struct LessonView: View {
                     LessonSummary(
                         passed: store.lessonPassed(correct: correctCount, total: lesson.exercises.count),
                         correct: correctCount,
-                        total: lesson.exercises.count
+                        total: lesson.exercises.count,
+                        recap: lesson.teach?.recap
                     ) {
                         if store.lessonPassed(correct: correctCount, total: lesson.exercises.count) {
                             store.completeLesson(subjectId, lesson.id)
@@ -481,6 +482,7 @@ private struct LessonSummary: View {
     let passed: Bool
     let correct: Int
     let total: Int
+    let recap: String?
     let done: () -> Void
     @State private var shown = false
 
@@ -498,6 +500,7 @@ private struct LessonSummary: View {
                 if passed {
                     Label("+\(correct * 10) XP", systemImage: "bolt.fill")
                         .font(.headline).foregroundStyle(Color(hex: "5B9BD5"))
+                    if let recap { Text(recap).multilineTextAlignment(.center) }
                 }
                 Button("Done", action: done).buttonStyle(.borderedProminent)
             }
@@ -602,29 +605,28 @@ struct LearnRow: Identifiable {
     var id: String { term }
 }
 
-/// "Learn this first": the lesson's answers before its quiz.
+/// The written lesson when there is one, else "Learn this first": the lesson's answers before its quiz.
 private struct LearnCard: View {
     let rows: [LearnRow]
+    let teach: Teach?
     let lang: String?
     let start: () -> Void
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
-                Text("LEARN THIS FIRST").font(.caption).foregroundStyle(.secondary)
-                ForEach(rows) { row in
-                    HStack(alignment: .top, spacing: 10) {
-                        if lang != nil, row.sayable {
-                            Button { Speech.speak(row.term, lang: lang) } label: {
-                                Image(systemName: "speaker.wave.2.fill")
-                            }
-                            .buttonStyle(.bordered)
-                            .accessibilityLabel("Hear \(row.term)")
-                        }
-                        VStack(alignment: .leading, spacing: 2) {
-                            Text(row.term).font(.title3.weight(.semibold))
-                            if !row.meaning.isEmpty {
-                                Text(row.meaning).font(.body).foregroundStyle(.secondary)
+                Text(teach == nil ? "LEARN THIS FIRST" : "LESSON").font(.caption).foregroundStyle(.secondary)
+                if let teach {
+                    written(teach)
+                } else {
+                    ForEach(rows) { row in
+                        HStack(alignment: .top, spacing: 10) {
+                            if lang != nil, row.sayable { hear(row.term) }
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(row.term).font(.title3.weight(.semibold))
+                                if !row.meaning.isEmpty {
+                                    Text(row.meaning).font(.body).foregroundStyle(.secondary)
+                                }
                             }
                         }
                     }
@@ -634,6 +636,43 @@ private struct LearnCard: View {
             }
             .frame(maxWidth: .infinity, alignment: .leading)
         }
+    }
+
+    /// Web parity: `renderTeach` in js/lingo-app.js. Each new thing with an example, then a tip.
+    @ViewBuilder
+    private func written(_ teach: Teach) -> some View {
+        if let intro = teach.intro { Text(intro) }
+        ForEach(Array((teach.points ?? []).enumerated()), id: \.offset) { _, point in
+            VStack(alignment: .leading, spacing: 6) {
+                HStack(alignment: .top, spacing: 10) {
+                    if lang != nil, point.say != false { hear(point.term) }
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(point.term).font(.title3.weight(.semibold))
+                        Text(point.meaning).foregroundStyle(.secondary)
+                    }
+                }
+                if let example = point.example {
+                    HStack(alignment: .top, spacing: 10) {
+                        if lang != nil { hear(example) }
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(example)
+                            if let english = point.example_en { Text(english).foregroundStyle(.secondary) }
+                        }
+                    }
+                }
+                if let note = point.note { Text(note).font(.subheadline).foregroundStyle(.secondary) }
+            }
+            .padding(.vertical, 4)
+        }
+        if let tip = teach.tip { Text(tip).font(.subheadline) }
+    }
+
+    private func hear(_ text: String) -> some View {
+        Button { Speech.speak(text, lang: lang) } label: {
+            Image(systemName: "speaker.wave.2.fill")
+        }
+        .buttonStyle(.bordered)
+        .accessibilityLabel("Hear \(text)")
     }
 }
 

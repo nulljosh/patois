@@ -136,6 +136,8 @@
 		4F49103CB511C5FEE8B6672A /* arithmetic.json in Resources */ = {isa = PBXBuildFile; fileRef = 31395F36291D691B8F443E99 /* arithmetic.json */; };
 		507947FC12F7D8E3B1947100 /* esperanto.json in Resources */ = {isa = PBXBuildFile; fileRef = 6BD12438DDA8FBA5B9ABE633 /* esperanto.json */; };
 		50A073AFAEE88E9E2EAC1BEB /* spanish.json in Resources */ = {isa = PBXBuildFile; fileRef = 721FEFF6757512300B8F10FB /* spanish.json */; };
+		50B1160A7EAC4F0116C0DE01 /* teach in Resources */ = {isa = PBXBuildFile; fileRef = 72B1160A7EAC4F0116C0DE03 /* teach */; };
+		50B1160A7EAC4F0116C0DE02 /* teach in Resources */ = {isa = PBXBuildFile; fileRef = 72B1160A7EAC4F0116C0DE03 /* teach */; };
 		50DAC9ABE249CEF3C4CF2CAD /* electromagnetism.json in Resources */ = {isa = PBXBuildFile; fileRef = C9E8CE6B73271792D6355AAD /* electromagnetism.json */; };
 		5192CC5839B909678ED894E4 /* navajo.json in Resources */ = {isa = PBXBuildFile; fileRef = 62CD004077B14A0F8874C47B /* navajo.json */; };
 		5228ED56641373D9692328C8 /* WhatsNewSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBC3AF06A855689B1A2B0129 /* WhatsNewSheet.swift */; };
@@ -525,6 +527,7 @@
 		6EC3FCAE1113684B4C73B302 /* personal_finance.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = personal_finance.json; sourceTree = "<group>"; };
 		6F61B1297D4B4683A6A42DB9 /* Lingo.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Lingo.entitlements; sourceTree = "<group>"; };
 		721FEFF6757512300B8F10FB /* spanish.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = spanish.json; sourceTree = "<group>"; };
+		72B1160A7EAC4F0116C0DE03 /* teach */ = {isa = PBXFileReference; lastKnownFileType = folder; name = teach; path = ../content/teach; sourceTree = SOURCE_ROOT; };
 		72FCEEF6AC9EB8AA785F6719 /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
 		738804B26679E303E7AE98CE /* ios_internals.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ios_internals.json; sourceTree = "<group>"; };
 		74CA373CF5C088667533EA43 /* computer_networks.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = computer_networks.json; sourceTree = "<group>"; };
@@ -701,6 +704,7 @@
 				17C87B2087B12CD3A432A5C2 /* Tests */,
 				07217102113A1C40797C8548 /* UITests */,
 				62943116EC56750778B4BA50 /* Widget */,
+				72B1160A7EAC4F0116C0DE03 /* teach */,
 				A2D4544F9B6639D36758D224 /* Frameworks */,
 				D8622F3E3F551CE7430FDA09 /* Products */,
 			);
@@ -1284,6 +1288,7 @@
 				078DB3DCAFFBA0F491E7E71B /* slovenian.json in Resources */,
 				7CC2ECDCD08CF3FADB3474FE /* software_engineering.json in Resources */,
 				BA988804704D37E0EB7A31BA /* spanish.json in Resources */,
+				50B1160A7EAC4F0116C0DE01 /* teach in Resources */,
 				367E4A3280CF18A826449055 /* sql.json in Resources */,
 				13BE5B84EB37A9EDBBE94227 /* statistics.json in Resources */,
 				45F5B2896963EC38EDA0E55E /* storage_devices.json in Resources */,
@@ -1462,6 +1467,7 @@
 				7788700159D7E13798E18887 /* slovenian.json in Resources */,
 				6442582836B79D66A8D3E7F7 /* software_engineering.json in Resources */,
 				50A073AFAEE88E9E2EAC1BEB /* spanish.json in Resources */,
+				50B1160A7EAC4F0116C0DE02 /* teach in Resources */,
 				53A1D6C9199FB8804F8758E6 /* sql.json in Resources */,
 				366722AFB2EE4D334077114B /* statistics.json in Resources */,
 				CFFC914FD37C38C633F071B9 /* storage_devices.json in Resources */,
