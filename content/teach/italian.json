@@ -1,0 +1,245 @@
+{
+ "lessons": {
+  "u1l1": {
+   "intro": "Start with hello, thank you and goodbye, then add a few everyday things: water, a cat and a house.",
+   "points": [
+    {
+     "term": "Ciao",
+     "meaning": "hello, bye",
+     "example": "Ciao, Anna!",
+     "example_en": "Hello, Anna!",
+     "note": "Say CHOW. Use it with friends, both coming and going."
+    },
+    {
+     "term": "Buongiorno",
+     "meaning": "good morning",
+     "example": "Buongiorno, signora.",
+     "example_en": "Good morning, ma'am.",
+     "note": "It also works as a polite hello during the day."
+    },
+    {
+     "term": "Arrivederci",
+     "meaning": "goodbye",
+     "example": "Grazie, arrivederci.",
+     "example_en": "Thank you, goodbye.",
+     "note": "More polite than ciao."
+    },
+    {
+     "term": "Grazie",
+     "meaning": "thank you",
+     "example": "Grazie, Marco.",
+     "example_en": "Thank you, Marco.",
+     "note": "Say both parts at the end: GRAH-tsee-eh."
+    },
+    {
+     "term": "Acqua",
+     "meaning": "water",
+     "example": "Acqua, per favore.",
+     "example_en": "Water, please.",
+     "note": "Say AH-kwah."
+    },
+    {
+     "term": "Gatto",
+     "meaning": "cat",
+     "example": "Il gatto è nero.",
+     "example_en": "The cat is black.",
+     "note": "Il means the, for a masculine word."
+    },
+    {
+     "term": "Casa",
+     "meaning": "house, home",
+     "example": "La casa è grande.",
+     "example_en": "The house is big.",
+     "note": "La means the, for a feminine word."
+    }
+   ],
+   "tip": "Most Italian nouns that end in -o are masculine and take il. Most that end in -a are feminine and take la.",
+   "recap": "You can say hello and goodbye, thank someone, and name water, a cat and a house."
+  },
+  "u1l2": {
+   "intro": "Now build short sentences: say please, describe things, and say what someone does.",
+   "points": [
+    {
+     "term": "Per favore",
+     "meaning": "please",
+     "example": "Un caffè, per favore.",
+     "example_en": "A coffee, please."
+    },
+    {
+     "term": "È",
+     "meaning": "is",
+     "example": "Il gatto è piccolo.",
+     "example_en": "The cat is small.",
+     "note": "The accent matters: e without it means and."
+    },
+    {
+     "term": "Il libro",
+     "meaning": "the book",
+     "example": "Il libro è buono.",
+     "example_en": "The book is good."
+    },
+    {
+     "term": "Io mangio",
+     "meaning": "I eat",
+     "example": "Io mangio la pizza.",
+     "example_en": "I eat pizza.",
+     "note": "Italian often drops io, because mangio already says it is me."
+    },
+    {
+     "term": "Lei parla",
+     "meaning": "she speaks",
+     "example": "Lei parla italiano.",
+     "example_en": "She speaks Italian."
+    },
+    {
+     "term": "Come stai",
+     "meaning": "how are you",
+     "example": "Ciao, come stai?",
+     "example_en": "Hi, how are you?",
+     "note": "For friends. To a stranger, say come sta."
+    }
+   ],
+   "recap": "You can say please, describe a cat or a book, and ask a friend how they are."
+  },
+  "u1l3": {
+   "intro": "Say your name.",
+   "points": [
+    {
+     "term": "Mi chiamo",
+     "meaning": "my name is",
+     "example": "Mi chiamo Marco.",
+     "example_en": "My name is Marco.",
+     "note": "Word for word it means I call myself. Say mee KYAH-moh."
+    }
+   ],
+   "recap": "You can tell someone your name."
+  },
+  "t1l1": {
+   "intro": "Thank people properly and answer when they ask how you are.",
+   "points": [
+    {
+     "term": "È tutto",
+     "meaning": "that's all",
+     "example": "Grazie, è tutto.",
+     "example_en": "Thanks, that's all."
+    },
+    {
+     "term": "Bene",
+     "meaning": "fine, well",
+     "example": "Bene, grazie. E lei?",
+     "example_en": "Fine, thank you. And you?",
+     "note": "Lei is the polite you. It also means she."
+    },
+    {
+     "term": "Grazie per",
+     "meaning": "thank you for",
+     "example": "Grazie per tutto.",
+     "example_en": "Thank you for everything."
+    },
+    {
+     "term": "Grazie a",
+     "meaning": "thanks to (someone)",
+     "example": "Grazie a tutti.",
+     "example_en": "Thanks, everyone."
+    }
+   ],
+   "recap": "You can say that's all, answer politely, and say who or what you are thankful for."
+  },
+  "t1l2": {
+   "intro": "Say thank you back, thank a group, and give thanks again.",
+   "points": [
+    {
+     "term": "Grazie a te",
+     "meaning": "thanks to you",
+     "example": "Grazie a te, Luca.",
+     "example_en": "Thank you, Luca.",
+     "note": "A warm way to return someone's thanks."
+    },
+    {
+     "term": "Ancora",
+     "meaning": "again",
+     "example": "Grazie ancora.",
+     "example_en": "Thanks again."
+    },
+    {
+     "term": "Per essere",
+     "meaning": "for being",
+     "example": "Grazie per essere qui.",
+     "example_en": "Thanks for being here."
+    },
+    {
+     "term": "Sto molto bene",
+     "meaning": "I am very well",
+     "example": "Sto molto bene, grazie.",
+     "example_en": "I am very well, thank you.",
+     "note": "Use stare, not essere, to say how you are: sto (I am), sta (she is, he is)."
+    }
+   ],
+   "recap": "You can return a thank you, thank a group for being there, and say you are very well."
+  },
+  "t1l3": {
+   "intro": "Put it together: thank people for being with you and say how you are.",
+   "points": [
+    {
+     "term": "Con noi",
+     "meaning": "with us",
+     "example": "Grazie di essere qui con noi.",
+     "example_en": "Thanks for being here with us.",
+     "note": "Grazie di and grazie per both mean thank you for."
+    },
+    {
+     "term": "Come sempre",
+     "meaning": "as always",
+     "example": "Grazie, come sempre.",
+     "example_en": "Thanks, as always."
+    },
+    {
+     "term": "Sto bene",
+     "meaning": "I'm fine",
+     "example": "Sto bene, grazie. E tu?",
+     "example_en": "I'm fine, thanks. And you?",
+     "note": "Tu is the you for friends."
+    },
+    {
+     "term": "Anche io",
+     "meaning": "me too",
+     "example": "Anche io sto bene.",
+     "example_en": "I'm fine too."
+    }
+   ],
+   "recap": "You can thank someone for being with you, say you are fine and ask a friend the same."
+  }
+ },
+ "explain": {
+  "italian_0": "Ciao is the friendly hello. Grazie is thank you and Prego is you're welcome.",
+  "italian_1": "Grazie means thank you.",
+  "italian_2": "Arrivederci is goodbye. Buongiorno is good morning.",
+  "italian_3": "Acqua means water.",
+  "italian_4": "Buongiorno is good morning. Buonanotte is good night.",
+  "italian_5": "Gatto is cat. Cane is dog.",
+  "italian_6": "Casa means house or home.",
+  "italian_7": "Per favore means please.",
+  "italian_8": "Il gatto è piccolo: the cat (il gatto) is (è) small (piccolo).",
+  "italian_9": "Io mangio la pizza: I (io) eat (mangio) pizza (la pizza). Italian keeps the word la here.",
+  "italian_10": "Il libro è buono: the book (il libro) is (è) good (buono). Libro is masculine, so it takes il.",
+  "italian_11": "Lei parla italiano: she (lei) speaks (parla) Italian (italiano).",
+  "italian_12": "Buongiorno means good morning.",
+  "italian_13": "Come stai means how are you, said to a friend.",
+  "italian_14": "Mi chiamo Marco means my name is Marco.",
+  "italian_t1_1_0": "È tutto means that's all.",
+  "italian_t1_1_1": "Bene, grazie means fine, thank you. E lei? asks the same politely.",
+  "italian_t1_1_2": "È tutto, grazie: that's all, thanks.",
+  "italian_t1_1_3": "Grazie per essere stato con lei means thank you for having been with her.",
+  "italian_t1_1_4": "Grazie per thanks someone for a thing. Grazie a thanks a person.",
+  "italian_t1_2_0": "A tutti means to everyone, and per essere qui means for being here.",
+  "italian_t1_2_1": "Grazie per questo means thank you for this.",
+  "italian_t1_2_2": "Grazie a te means thanks to you.",
+  "italian_t1_2_3": "Grazie di tutto means thank you for everything.",
+  "italian_t1_2_4": "Con lui means with him. Ancora means again.",
+  "italian_t1_3_0": "Grazie di essere qui con noi: thanks for being here with us.",
+  "italian_t1_3_1": "Come sempre means as always.",
+  "italian_t1_3_2": "Sto bene means I'm fine.",
+  "italian_t1_3_3": "E tu? means and you? when talking to a friend.",
+  "italian_t1_3_4": "Sto bene means I'm fine. Molto means very and anche means too."
+ }
+}
