@@ -14,7 +14,7 @@ Self-paced loop building Patois alongside Surf (ex-Cruise). Each round: 1) Surf 
 ## Next, in order
 
 1. Patois roadmap open items, top first. Live blockers before features.
-2. Teach-first lessons for the other courses (Spanish units are the only ones that teach before quizzing today).
+2. Teach-first lessons for the other courses (only Spanish and the first two Italian units have written lessons today).
 3. Sign in with Apple checked on a real phone.
 4. Redo the App Store screenshots and drop the Lexly name from the listing once 1.1.6 clears.
 5. Joshua: one-time Xcode Cloud workflow setup in Xcode, then the old empty review drafts get cleared in App Store Connect.
