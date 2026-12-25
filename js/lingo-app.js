@@ -1175,7 +1175,7 @@ function renderAvatarPicker(containerId, selectedId, onSelect) {
     onSelect(current);
     const img = document.createElement('img');
     img.src = current;
-    img.alt = 'Avatar — tap to generate a new one';
+    img.alt = 'Avatar, tap to generate a new one';
     img.title = 'Tap to generate a new avatar';
     img.style.cssText = 'width:56px;height:56px;border-radius:12px;cursor:pointer;display:block;';
     img.addEventListener('click', () => {

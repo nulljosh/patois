@@ -666,7 +666,7 @@ private struct FeedbackBanner: View {
         .foregroundStyle(state.isCorrect ? Color(hex: "5c6f1f") : Color(hex: "c44040"))
         .padding()
         .background(RoundedRectangle(cornerRadius: 16, style: .continuous)
-            .fill(state.isCorrect ? Color(hex: "f5f5e6") : Color(hex: "faf0f0")))
+            .fill(state.isCorrect ? Color(hex: "f4f4f5") : Color(hex: "faf0f0")))
         .padding()
     }
 
