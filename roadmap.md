@@ -648,6 +648,7 @@ The earlier gaps have been addressed:
   - Check readme for lesson screenshot
   - You can see it’s just too nested lol
   - 12-24: the written Spanish lessons (`content/teach`) now show on iPhone and Mac too, not just the web. The readme icon and lesson screenshot are current. Left: written lessons for the other courses, and a livelier, less nested home screen.
+  - 12-24: the home screen now lists courses you have started under "Jump back in" (web, iPhone, Mac). Left: written lessons for the other courses, and a livelier home screen.
 - [ ] **Patois**: Enormous list.
   - Should be more interactive.
 - [ ] **Patois**: Patois

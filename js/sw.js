@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'patois-v10';
+const CACHE_VERSION = 'patois-v11';
 
 const APP_SHELL = [
     './',
