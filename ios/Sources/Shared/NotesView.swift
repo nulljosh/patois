@@ -82,7 +82,7 @@ private struct NotesBlockView: View {
                 if let title = block.title, !title.isEmpty {
                     Text(title.uppercased())
                         .font(.caption.weight(.bold))
-                        .foregroundStyle(.yellow)
+                        .foregroundStyle(Color(hex: "5B9BD5"))
                 }
                 ForEach(Array((block.steps ?? []).enumerated()), id: \.offset) { _, step in
                     Text(LocalizedStringKey(step)).font(.callout)

@@ -502,7 +502,8 @@ private struct LessonSummary: View {
                         .font(.headline).foregroundStyle(Color(hex: "5B9BD5"))
                     if let recap { Text(recap).multilineTextAlignment(.center) }
                 }
-                Button("Done", action: done).buttonStyle(.borderedProminent)
+                Button(action: done) { Text("Done").frame(maxWidth: .infinity) }
+                    .buttonStyle(.borderedProminent).controlSize(.extraLarge).padding(.top, 8)
             }
             .frame(maxWidth: .infinity)
         }
