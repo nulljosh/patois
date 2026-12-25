@@ -44,22 +44,6 @@
       "duration_ms": 2500
     },
     {
-      "action": "tap",
-      "label": "Start the quiz"
-    },
-    {
-      "action": "wait",
-      "duration_ms": 1500
-    },
-    {
-      "action": "tap",
-      "label": "Gracias"
-    },
-    {
-      "action": "wait",
-      "duration_ms": 1000
-    },
-    {
       "action": "screenshot",
       "name": "03_lesson"
     }
