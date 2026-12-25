@@ -29,6 +29,13 @@ struct CatalogView: View {
         return known + rest
     }
 
+    /// Courses with a finished lesson, listed first. Web parity: `renderJumpBack` in js/lingo-app.js.
+    private func startedSubjects(_ catalog: Catalog) -> [Subject] {
+        let started = Set(store.progress.completedLessonIds.compactMap { $0.split(separator: ":").first.map(String.init) })
+        return orderedCategoryKeys(catalog).flatMap { catalog.categories[$0]!.subjects }
+            .filter { started.contains($0.id) }
+    }
+
     var body: some View {
         #if os(iOS)
         // NavigationSplitView collapses to a plain stack on iPhone's compact width, so
@@ -86,6 +93,15 @@ struct CatalogView: View {
         if let catalog = store.catalog {
             #if os(iOS)
             List(selection: $selectedSubject) {
+                let started = startedSubjects(catalog)
+                if !started.isEmpty {
+                    Section("Jump back in") {
+                        ForEach(started) { subject in
+                            SubjectRow(subject: subject)
+                                .tag(subject)
+                        }
+                    }
+                }
                 ForEach(orderedCategoryKeys(catalog), id: \.self) { key in
                     let category = catalog.categories[key]!
                     Section(category.title) {
@@ -98,20 +114,16 @@ struct CatalogView: View {
             }
             #else
             List {
+                let started = startedSubjects(catalog)
+                if !started.isEmpty {
+                    Section("Jump back in") {
+                        ForEach(started) { subjectLink($0) }
+                    }
+                }
                 ForEach(orderedCategoryKeys(catalog), id: \.self) { key in
                     let category = catalog.categories[key]!
                     Section(category.title) {
-                        ForEach(category.subjects) { subject in
-                            NavigationLink {
-                                if subject.notesPath != nil {
-                                    NotesView(store: store, subject: subject)
-                                } else {
-                                    UnitsView(store: store, subject: subject)
-                                }
-                            } label: {
-                                SubjectRow(subject: subject)
-                            }
-                        }
+                        ForEach(category.subjects) { subjectLink($0) }
                     }
                 }
             }
@@ -120,6 +132,20 @@ struct CatalogView: View {
             Text("Couldn't load catalog.")
         }
     }
+
+    #if os(macOS)
+    private func subjectLink(_ subject: Subject) -> some View {
+        NavigationLink {
+            if subject.notesPath != nil {
+                NotesView(store: store, subject: subject)
+            } else {
+                UnitsView(store: store, subject: subject)
+            }
+        } label: {
+            SubjectRow(subject: subject)
+        }
+    }
+    #endif
 }
 
 #if os(macOS)
