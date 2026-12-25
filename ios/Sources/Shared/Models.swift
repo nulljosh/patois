@@ -67,7 +67,54 @@ struct CoursePack: Decodable {
     let level: String
     /// BCP-47 tag the web app uses to pick a TTS voice. Optional: non-language packs omit it.
     let lang: String?
-    let units: [Unit]
+    var units: [Unit]
+
+    /// Web parity: `applyTeach` in js/lingo-app.js. Adds the written lessons to their course.
+    func taught(by overlay: TeachOverlay) -> CoursePack {
+        var pack = self
+        for u in pack.units.indices {
+            if let tip = overlay.units?[pack.units[u].id]?.tip { pack.units[u].tip = tip }
+            for l in pack.units[u].lessons.indices {
+                pack.units[u].lessons[l].teach = overlay.lessons[pack.units[u].lessons[l].id]
+                for e in pack.units[u].lessons[l].exercises.indices {
+                    let exercise = pack.units[u].lessons[l].exercises[e]
+                    if exercise.explain == nil {
+                        pack.units[u].lessons[l].exercises[e].explain = overlay.explain?[exercise.id]
+                    }
+                }
+            }
+        }
+        return pack
+    }
+}
+
+/// content/teach/<course>.json: what each lesson teaches before its quiz.
+struct TeachOverlay: Decodable {
+    let units: [String: UnitTeach]?
+    let lessons: [String: Teach]
+    /// The "why" per exercise id.
+    let explain: [String: String]?
+}
+
+struct UnitTeach: Decodable {
+    let tip: String?
+}
+
+struct Teach: Decodable {
+    let intro: String?
+    let points: [TeachPoint]?
+    let tip: String?
+    let recap: String?
+}
+
+struct TeachPoint: Decodable {
+    let term: String
+    let meaning: String
+    let example: String?
+    let example_en: String?
+    let note: String?
+    /// False when the term should not be read aloud.
+    let say: Bool?
 }
 
 struct Unit: Decodable, Identifiable {
@@ -75,16 +122,18 @@ struct Unit: Decodable, Identifiable {
     let title: String
     /// Grammar note for this unit. Only written for languages where it can be stated
     /// accurately, so most units have none and simply show the phrases.
-    let tip: String?
+    var tip: String?
     /// Three `[english, target]` phrases drawn from this unit, shown before its lessons.
     let preview: [[String]]?
-    let lessons: [Lesson]
+    var lessons: [Lesson]
 }
 
 struct Lesson: Decodable, Identifiable {
     let id: String
     let title: String
-    let exercises: [Exercise]
+    var exercises: [Exercise]
+    /// The written lesson, from content/teach. Most courses have none yet.
+    var teach: Teach? = nil
 }
 
 struct Exercise: Decodable, Identifiable {
@@ -101,7 +150,7 @@ struct Exercise: Decodable, Identifiable {
     /// Position for a `chess` exercise, drawn above its choices.
     let fen: String?
     /// The "why" behind the answer, shown either way. Optional: most exercises have none.
-    let explain: String?
+    var explain: String?
     let id: String
 }
 

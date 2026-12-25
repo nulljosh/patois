@@ -45,6 +45,21 @@ final class ContentStoreTests: XCTestCase {
         XCTAssertEqual(pack.lang, "es-ES", "pack language is needed to pick a TTS voice")
     }
 
+    // Loads from the app bundle, so it also fails if content/teach stops being bundled.
+    func testSpanishTeachesBeforeItsQuiz() throws {
+        let store = ContentStore()
+        let subjects = try XCTUnwrap(store.catalog).categories.values.flatMap(\.subjects)
+        let spanish = try XCTUnwrap(store.loadCourse(try XCTUnwrap(subjects.first { $0.id == "spanish" })))
+        let greetings = try XCTUnwrap(spanish.units.first?.lessons.first)
+        XCTAssertEqual(greetings.teach?.points?.first?.term, "Hola")
+        XCTAssertNotNil(greetings.teach?.recap)
+        XCTAssertNotNil(greetings.exercises.first?.explain)
+
+        // A course with no written lessons still loads.
+        let french = try XCTUnwrap(store.loadCourse(try XCTUnwrap(subjects.first { $0.id == "french" })))
+        XCTAssertNil(french.units.first?.lessons.first?.teach)
+    }
+
     func testMasterclassNotesDecode() throws {
         let url = resourcesDir.appendingPathComponent("notes/precalc12_masterclass.json")
         let data = try Data(contentsOf: url)

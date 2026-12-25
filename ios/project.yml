@@ -38,7 +38,10 @@ targets:
       - path: Sources/iOS
       - path: Sources/Resources
         excludes:
-          - "content/teach/**"  # web-only lessons; their file names clash with content/courses
+          - "content/teach/**"  # added below as a folder; the file names clash with content/courses
+      - path: ../content/teach
+        type: folder
+        buildPhase: resources
     dependencies:
       - target: LingoWidgetExtension
     entitlements:
@@ -67,7 +70,10 @@ targets:
       - path: Sources/macOS
       - path: Sources/Resources
         excludes:
-          - "content/teach/**"  # web-only lessons; their file names clash with content/courses
+          - "content/teach/**"  # added below as a folder; the file names clash with content/courses
+      - path: ../content/teach
+        type: folder
+        buildPhase: resources
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.nulljosh.lingo
