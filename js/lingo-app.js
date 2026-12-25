@@ -1357,6 +1357,7 @@ function setupTouchGestures() {
 function renderAuthGate() {
     document.getElementById('categoryTitle').textContent = sb ? 'Sign in to continue' : 'Sign-in unavailable';
     document.getElementById('subjectFilter').hidden = true;
+    document.getElementById('subjectEmpty').hidden = true;
     const grid = document.getElementById('subjectGrid');
     grid.textContent = '';
 
@@ -1386,10 +1387,14 @@ function renderAuthGate() {
 // render, so the filter only ever has to look at the cards on screen.
 function filterSubjectCards() {
     const query = document.getElementById('subjectFilter').value.trim().toLowerCase();
+    let shown = 0;
     document.querySelectorAll('#subjectGrid .subject-card').forEach((card) => {
         const name = (card.getAttribute('aria-label') || '').toLowerCase();
         card.hidden = query !== '' && !name.includes(query);
+        if (!card.hidden) shown += 1;
     });
+    // Say so when nothing matches, so an empty grid does not look broken.
+    document.getElementById('subjectEmpty').hidden = query === '' || shown > 0;
 }
 
 function renderSubjects(category) {
@@ -1400,6 +1405,7 @@ function renderSubjects(category) {
     const filter = document.getElementById('subjectFilter');
     filter.value = '';
     filter.hidden = false;
+    document.getElementById('subjectEmpty').hidden = true;
     if (isGameCategory(category)) {
         document.getElementById('categoryTitle').textContent = 'Choose a game';
         const grid = document.getElementById('subjectGrid');

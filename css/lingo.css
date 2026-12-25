@@ -213,6 +213,11 @@ body {
     color: var(--text-muted);
 }
 
+.subject-empty {
+    margin: 1rem 0 0;
+    color: var(--text-muted);
+}
+
 .subject-card[hidden] {
     display: none;
 }
