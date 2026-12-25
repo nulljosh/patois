@@ -651,6 +651,7 @@ The earlier gaps have been addressed:
   - 12-24: the home screen now lists courses you have started under "Jump back in" (web, iPhone, Mac). Left: written lessons for the other courses, and a livelier home screen.
 - [ ] **Patois**: Enormous list.
   - Should be more interactive.
+  - 12-25: iPhone and Mac Home now show category tabs and one category's courses at a time, as the web already did.
 - [ ] **Patois**: Patois
   - Inspo
   - Screenshots (not yet read): `notes/attachments/2026-11-23/22928-1.png`
