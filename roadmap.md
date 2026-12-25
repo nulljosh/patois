@@ -6,7 +6,7 @@
 
 Real reason for the rejections: "the app does not sign in when we use Sign in with Apple." The sign-in sheet closed after email and Face ID sign-in but stayed open after Apple sign-in, so it looked like nothing happened. Fixed in `AuthView.swift` (commit 877aab9). Built and uploaded iOS 1.1.6 build 202611101543 (commit 505c5ce), attached it and resubmitted. Submission c1900e43 was WAITING_FOR_REVIEW on 2026-11-10. On 2026-12-22, App Store Connect showed iOS 1.1.6 live on iPhone and macOS 1.1.6 live on Mac. If Apple rejects again, read Resolution Center before touching anything.
 
-- [ ] /mobbin pass and the A+ loop. (12-22: sign-in sheet done, the email submit button now sits under its fields instead of below the Apple button. Other screens still to go.)
+- [ ] /mobbin pass and the A+ loop. (12-22: sign-in sheet done, the email submit button now sits under its fields instead of below the Apple button. 12-25: the lesson summary's Done button is now full width like the other lesson buttons, and the example titles in notes are blue instead of hard to read yellow. A full screen by screen Mobbin comparison is still to go.)
 - [ ] Ship the iOS math changes (equivalence grading, real notation, Pre-Calc 11 and 12 rebuild) in the next version. They are held out of the 1.1.6 sign-in review so that review is not reset.
 - [ ] /mobbin pass and the A+ loop, held until weekly usage resets Saturday.
 - [ ] Ship the iOS math changes (equivalence grading, real notation, Pre-Calc 11 and 12 rebuild) in the next version. They are held out of the 1.1.6 sign-in review so that review is not reset. The source is stamped 1.1.7 with its What's New text; once 1.1.6 clears, archive with a new build number and submit.
