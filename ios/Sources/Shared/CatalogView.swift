@@ -9,6 +9,8 @@ struct CatalogView: View {
 
     var store: ContentStore
     var auth: AuthStore
+    /// The one category listed below the tabs. Web parity: `selectedCategory` in js/lingo-app.js.
+    @State private var selectedCategory = "languages"
     #if os(macOS)
     @State private var showingSettings = false
     #endif
@@ -21,6 +23,13 @@ struct CatalogView: View {
     /// app opened as a list of book summaries -- which is also what a reviewer saw.
     private static let categoryOrder = [
         "languages", "school", "math", "science", "programming", "computer_science", "engineering", "skills", "computers", "books",
+    ]
+
+    /// Short tab names, matching app/index.html. The catalog titles are headings such as "Choose a language".
+    private static let tabNames = [
+        "languages": "Languages", "school": "School", "math": "Math", "science": "Science",
+        "programming": "Programming", "computer_science": "Computer Science",
+        "engineering": "Engineering", "skills": "Skills",
     ]
 
     private func orderedCategoryKeys(_ catalog: Catalog) -> [String] {
@@ -102,8 +111,11 @@ struct CatalogView: View {
                         }
                     }
                 }
-                ForEach(orderedCategoryKeys(catalog), id: \.self) { key in
-                    let category = catalog.categories[key]!
+                Section {
+                    categoryTabs(catalog)
+                        .selectionDisabled()
+                }
+                if let category = catalog.categories[selectedCategory] {
                     Section(category.title) {
                         ForEach(category.subjects) { subject in
                             SubjectRow(subject: subject)
@@ -120,8 +132,10 @@ struct CatalogView: View {
                         ForEach(started) { subjectLink($0) }
                     }
                 }
-                ForEach(orderedCategoryKeys(catalog), id: \.self) { key in
-                    let category = catalog.categories[key]!
+                Section {
+                    categoryTabs(catalog)
+                }
+                if let category = catalog.categories[selectedCategory] {
                     Section(category.title) {
                         ForEach(category.subjects) { subjectLink($0) }
                     }
@@ -131,6 +145,35 @@ struct CatalogView: View {
         } else {
             Text("Couldn't load catalog.")
         }
+    }
+
+    /// A row of category buttons, so Home shows one short list instead of every course at once.
+    private func categoryTabs(_ catalog: Catalog) -> some View {
+        ScrollView(.horizontal) {
+            HStack(spacing: 8) {
+                ForEach(orderedCategoryKeys(catalog), id: \.self) { key in
+                    let on = key == selectedCategory
+                    Button(Self.tabNames[key] ?? catalog.categories[key]!.title) { selectedCategory = key }
+                        .buttonStyle(.plain)
+                        .font(.subheadline.weight(.medium))
+                        .padding(.horizontal, 12)
+                        .padding(.vertical, 8)
+                        .foregroundStyle(on ? Color.white : Color.primary)
+                        .background(on ? Color(hex: "2E6FC2") : Color.secondary.opacity(0.12), in: Capsule())
+                        .accessibilityAddTraits(on ? .isSelected : [])
+                }
+            }
+        }
+        // A mouse with no sideways scroll needs the bar to reach the last tabs.
+        #if os(macOS)
+        .scrollIndicators(.visible)
+        .padding(.bottom, 4)
+        #else
+        .scrollIndicators(.hidden)
+        #endif
+        .listRowInsets(EdgeInsets(top: 4, leading: 8, bottom: 4, trailing: 8))
+        .listRowBackground(Color.clear)
+        .listRowSeparator(.hidden)
     }
 
     #if os(macOS)
