@@ -332,6 +332,138 @@
     }
    ],
    "recap": "You can tell a friend what they are, ask them a question and say what you have in your life."
+  },
+  "t3l1": {
+   "intro": "Talk about water: say you have enough, have none or that someone needs it.",
+   "points": [
+    {
+     "term": "Abbiamo",
+     "meaning": "we have",
+     "example": "Abbiamo abbastanza acqua.",
+     "example_en": "We have enough water.",
+     "note": "It comes from the same verb as ho, I have."
+    },
+    {
+     "term": "Abbastanza",
+     "meaning": "enough",
+     "example": "Non ci sarà abbastanza acqua per tutti.",
+     "example_en": "There won't be enough water for everyone.",
+     "note": "Non ci sarà means there will not be."
+    },
+    {
+     "term": "Ha bisogno di",
+     "meaning": "needs",
+     "example": "Lui ha bisogno di acqua.",
+     "example_en": "He needs water.",
+     "note": "Word for word it means has need of. Say bee-ZOH-nyoh."
+    },
+    {
+     "term": "Questa è",
+     "meaning": "this is",
+     "example": "Questa è solo acqua.",
+     "example_en": "This is only water.",
+     "note": "Acqua is feminine, so it is questa and not questo."
+    },
+    {
+     "term": "Niente",
+     "meaning": "nothing, no",
+     "example": "Niente acqua, niente vita.",
+     "example_en": "No water, no life."
+    },
+    {
+     "term": "Il sangue",
+     "meaning": "blood",
+     "example": "Il sangue non è acqua.",
+     "example_en": "Blood is thicker than water.",
+     "note": "An Italian saying. Word for word: blood is not water."
+    }
+   ],
+   "recap": "You can say you have enough water or none, and that someone needs it."
+  },
+  "t3l2": {
+   "intro": "Ask for more water and say what is or is not water.",
+   "points": [
+    {
+     "term": "Voi avete",
+     "meaning": "you have (more than one person)",
+     "example": "Voi avete bisogno di acqua.",
+     "example_en": "You need water.",
+     "note": "Voi is you when you speak to a group."
+    },
+    {
+     "term": "Più",
+     "meaning": "more",
+     "example": "Voglio più acqua.",
+     "example_en": "I want more water.",
+     "note": "Say PYOO."
+    },
+    {
+     "term": "Mi serve",
+     "meaning": "I need",
+     "example": "Mi serve più acqua.",
+     "example_en": "I need more water."
+    },
+    {
+     "term": "Ci serve",
+     "meaning": "we need",
+     "example": "Ci serve più acqua.",
+     "example_en": "We need more water.",
+     "note": "Say CHEE SEHR-veh."
+    },
+    {
+     "term": "Era",
+     "meaning": "it was",
+     "example": "Era solo acqua.",
+     "example_en": "It was just water."
+    },
+    {
+     "term": "Non è",
+     "meaning": "is not",
+     "example": "Questa non è acqua.",
+     "example_en": "This isn't water."
+    }
+   ],
+   "recap": "You can say you or we need more water, and say what was or was not water."
+  },
+  "t3l3": {
+   "intro": "Ask if there is more water and say why we cannot do without it.",
+   "points": [
+    {
+     "term": "Hanno",
+     "meaning": "they have",
+     "example": "Non hanno acqua.",
+     "example_en": "They have no water.",
+     "note": "The h is silent."
+    },
+    {
+     "term": "Altra acqua",
+     "meaning": "more water",
+     "example": "Hai altra acqua?",
+     "example_en": "Do you have more water?",
+     "note": "Word for word it means other water."
+    },
+    {
+     "term": "Portato",
+     "meaning": "brought",
+     "example": "Hai portato abbastanza acqua?",
+     "example_en": "Did you bring enough water?"
+    },
+    {
+     "term": "Senza",
+     "meaning": "without",
+     "example": "Non si può vivere senza acqua.",
+     "example_en": "You cannot live without water.",
+     "note": "Non si può means one cannot."
+    },
+    {
+     "term": "Vivere",
+     "meaning": "to live",
+     "example": "Senza acqua non è possibile vivere.",
+     "example_en": "One can't live without water.",
+     "note": "Say VEE-veh-reh."
+    }
+   ],
+   "recap": "You can ask for more water and say that nobody can live without it."
   }
  },
  "explain": {
@@ -379,6 +511,21 @@
   "italian_t2_3_1": "Vero means real or true.",
   "italian_t2_3_2": "Lui è means he is. Un vero uomo means a real man.",
   "italian_t2_3_3": "Sei un uomo means you are a man, said to a friend.",
-  "italian_t2_3_4": "Sei means you are and ho means I have."
+  "italian_t2_3_4": "Sei means you are and ho means I have.",
+  "italian_t3_1_0": "Abbiamo means we have and abbastanza means enough.",
+  "italian_t3_1_1": "Niente acqua, niente vita: no water, no life.",
+  "italian_t3_1_2": "An Italian saying. Word for word it means blood is not water.",
+  "italian_t3_1_3": "Questa è solo acqua means this is only water.",
+  "italian_t3_1_4": "Ha bisogno di means needs. Add lui to make clear you mean he.",
+  "italian_t3_2_0": "Voi avete bisogno di means you need, said to more than one person.",
+  "italian_t3_2_1": "Più means more.",
+  "italian_t3_2_2": "Era means it was and solo means just.",
+  "italian_t3_2_3": "È solo acqua means it's only water.",
+  "italian_t3_2_4": "Mi serve means I need and ci serve means we need.",
+  "italian_t3_3_0": "Abbiamo solo bisogno di means we only need.",
+  "italian_t3_3_1": "Non hanno means they do not have.",
+  "italian_t3_3_2": "Altra acqua means more water.",
+  "italian_t3_3_3": "Hai bisogno di means do you need, said to a friend.",
+  "italian_t3_3_4": "Senza means without and vivere means to live."
  }
 }
