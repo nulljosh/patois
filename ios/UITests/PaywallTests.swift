@@ -47,6 +47,16 @@ final class PaywallTests: XCTestCase {
         picture("expired")
     }
 
+    /// Not about paying: Home lists one category at a time, and tapping anywhere on a tab's pill switches it.
+    func testHomeTabsSwitchTheList() {
+        open("UITEST_HOME")
+        XCTAssertFalse(waitFor("Spanish").contains("Arithmetic"), "Home should open on languages alone")
+        picture("home-languages")
+        app.buttons["Math"].firstMatch.coordinate(withNormalizedOffset: CGVector(dx: 0.08, dy: 0.5)).tap()
+        XCTAssertFalse(waitFor("Arithmetic").contains("Spanish"), "Math should replace the languages")
+        picture("home-math")
+    }
+
     private func open(_ argument: String) {
         app.terminate()
         app.launchArguments = [argument, "-suppressWhatsNew", "YES"]

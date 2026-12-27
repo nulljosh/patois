@@ -153,13 +153,18 @@ struct CatalogView: View {
             HStack(spacing: 8) {
                 ForEach(orderedCategoryKeys(catalog), id: \.self) { key in
                     let on = key == selectedCategory
-                    Button(Self.tabNames[key] ?? catalog.categories[key]!.title) { selectedCategory = key }
+                    // The pill is the button's own label: padding put on from outside would not take a tap.
+                    Button { selectedCategory = key } label: {
+                        Text(Self.tabNames[key] ?? catalog.categories[key]!.title)
+                            .font(.subheadline.weight(.medium))
+                            .foregroundStyle(on ? Color.white : Color.primary)
+                            .padding(.horizontal, 12)
+                            .padding(.vertical, 8)
+                            .background(on ? Color(hex: "2E6FC2") : Color.secondary.opacity(0.12), in: Capsule())
+                            .frame(minHeight: 44)
+                            .contentShape(Rectangle())
+                    }
                         .buttonStyle(.plain)
-                        .font(.subheadline.weight(.medium))
-                        .padding(.horizontal, 12)
-                        .padding(.vertical, 8)
-                        .foregroundStyle(on ? Color.white : Color.primary)
-                        .background(on ? Color(hex: "2E6FC2") : Color.secondary.opacity(0.12), in: Capsule())
                         .accessibilityAddTraits(on ? .isSelected : [])
                 }
             }
