@@ -57,9 +57,24 @@ final class PaywallTests: XCTestCase {
         picture("home-math")
     }
 
-    private func open(_ argument: String) {
+    /// Not about paying: takes the three App Store screenshots, in light mode. CI's iPhone 17 Pro Max is the
+    /// 6.9-inch size, and the pictures land in the run's "shots" download.
+    func testStoreScreenshots() {
+        XCUIDevice.shared.appearance = .light
+        open("UITEST_HOME")
+        waitFor("Spanish")
+        picture("store-01-home")
+        open("UITEST_HOME", "-shotSubject", "spanish")
+        waitFor("Courtesy")
+        picture("store-02-course")
+        open("UITEST_HOME", "-shotSubject", "spanish", "-shotLesson", "YES", "-shotExercise", "match")
+        waitFor("Tap the matching pairs")
+        picture("store-03-lesson")
+    }
+
+    private func open(_ arguments: String...) {
         app.terminate()
-        app.launchArguments = [argument, "-suppressWhatsNew", "YES"]
+        app.launchArguments = arguments + ["-suppressWhatsNew", "YES"]
         app.launch()
     }
 
