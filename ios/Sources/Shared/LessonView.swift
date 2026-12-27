@@ -45,7 +45,8 @@ struct LessonView: View {
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
-        ZStack(alignment: .bottom) {
+        // The feedback banner sits under the lesson, not over it, so a long explanation never hides Continue.
+        VStack(spacing: 0) {
             VStack(alignment: .leading, spacing: 16) {
                 if learning {
                     LearnCard(rows: learnRows, teach: lesson.teach, lang: lang) { withAnimation { learning = false } }
@@ -135,7 +136,6 @@ struct LessonView: View {
                         .disabled(feedback == nil && given(for: exercise).isEmpty)
                     }
                     .frame(maxHeight: .infinity)
-                    .padding(.bottom, feedback == nil ? 0 : 110)
                     .modifier(Shake(travel: shakes))
                     .id(exerciseKey)
                     .transition(.asymmetric(
@@ -169,6 +169,7 @@ struct LessonView: View {
 
             if let fb = feedback {
                 FeedbackBanner(state: fb)
+                    .fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: 880)
                     .padding(.horizontal)
                     .transition(.move(edge: .bottom).combined(with: .opacity))
