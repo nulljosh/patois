@@ -51,7 +51,7 @@ private struct NotesBlockView: View {
             // Text(someString) uses the verbatim init and shows **bold** literally.
             Text(LocalizedStringKey(block.text ?? ""))
                 .font(.subheadline.weight(.semibold))
-                .foregroundStyle(Color.orange)
+                .foregroundStyle(Color(hex: "2E6FC2"))
                 .padding(.top, 6)
         case "p":
             Text(LocalizedStringKey(block.text ?? ""))
@@ -190,6 +190,8 @@ private struct FlashcardView: View {
             if revealed {
                 Divider()
                 Text(LocalizedStringKey(card.a)).font(.callout).foregroundStyle(.green)
+            } else {
+                Text("Tap to show the answer").font(.caption).foregroundStyle(.secondary)
             }
         }
         .padding(12)
@@ -198,6 +200,8 @@ private struct FlashcardView: View {
         .clipShape(RoundedRectangle(cornerRadius: 10))
         .contentShape(Rectangle())
         .onTapGesture { withAnimation { revealed.toggle() } }
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(.isButton)
     }
 }
 
