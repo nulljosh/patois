@@ -57,6 +57,21 @@ final class PaywallTests: XCTestCase {
         picture("home-math")
     }
 
+    /// Not about paying: after an answer, the right or wrong banner sits under Continue and never over it.
+    /// A wrong chess move is the tallest case: a board, four moves, then the answer and why.
+    func testAnswerBannerStaysClearOfContinue() {
+        open("UITEST_HOME", "-shotSubject", "chess", "-shotLesson", "YES", "-shotExercise", "chess")
+        waitFor("Find the best move")
+        app.buttons["Qxd4"].firstMatch.tap()
+        app.buttons["Check"].firstMatch.tap()
+        waitFor("Incorrect")
+        picture("lesson-answer")
+        let button = app.buttons["Continue"].firstMatch, banner = app.staticTexts["Incorrect"].firstMatch
+        XCTAssertTrue(button.isHittable, "Continue cannot be tapped")
+        XCTAssertLessThanOrEqual(button.frame.maxY, banner.frame.minY, "the banner covers Continue")
+        XCTAssertLessThanOrEqual(banner.frame.maxY, app.frame.maxY, "the banner runs off the screen")
+    }
+
     /// Not about paying: takes the three App Store screenshots, in light mode. CI's iPhone 17 Pro Max is the
     /// 6.9-inch size, and the pictures land in the run's "shots" download.
     func testStoreScreenshots() {
