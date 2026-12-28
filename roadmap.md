@@ -652,6 +652,7 @@ The earlier gaps have been addressed:
   - 12-24: Italian now has written lessons for its first two units (`content/teach/italian.json`). Not fact-checked by a second model yet. Left: the rest of Italian, written lessons for the other courses, and a livelier home screen.
   - 12-27: Italian written lessons now cover People & Family too (the third unit). Not fact-checked by a second model yet. Left: the rest of Italian, written lessons for the other courses, and a livelier home screen.
   - 12-27: Italian written lessons now cover Food & Drink too (the fourth unit). Not fact-checked by a second model yet. Left: the rest of Italian, written lessons for the other courses, and a livelier home screen.
+  - 12-28: Italian written lessons now cover Around the House too (the fifth unit). Not fact-checked by a second model yet. Its quiz line "He is from home" is now "He is not at home". Left: the rest of Italian, written lessons for the other courses, and a livelier home screen.
 - [ ] **Patois**: Enormous list.
   - Should be more interactive.
   - 12-25: iPhone and Mac Home now show category tabs and one category's courses at a time, as the web already did.

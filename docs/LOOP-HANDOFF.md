@@ -8,7 +8,7 @@ Self-paced loop building Patois alongside Surf (ex-Cruise). Each round: 1) Surf 
 
 - The app icon is the real parrot now, replacing the old speech bubble on the README and the web favicon. The README has fresh screenshots of the live landing page and the current iPhone lesson, and its text is cut to a few lines. Deployed to patois.jaybulb.com (2026-11-23).
 - iOS 1.1.6 carries the Sign in with Apple fix for the 2.1(a) rejection. It was resubmitted on 2026-11-10 and was waiting for App Review on the last check. Check App Store Connect before acting on it. The store name flips from Lexly to Patois when Apple approves it.
-- The math changes (equivalence grading, real notation, Pre-Calc 11 and 12 rebuild) are held for the next iOS version so the 1.1.6 review is not reset.
+- 1.1.6 is live on iPhone and Mac. The math changes (equivalence grading, real notation, Pre-Calc 11 and 12 rebuild) are prepared as 1.1.7 and not submitted.
 - Apple's App Store Connect API can return an error that a required agreement is missing or expired. If that happens, Joshua accepts the agreement at developer.apple.com first.
 
 ## Next, in order

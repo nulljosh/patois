@@ -1366,7 +1366,7 @@
           "exercises": [
             {
               "type": "translation",
-              "question": "He is from home.",
+              "question": "He is not at home.",
               "answer": "Él no está.",
               "choices": [
                 "Estoy en la casa.",
@@ -1589,7 +1589,7 @@
       ],
       "preview": [
         [
-          "He is from home.",
+          "He is not at home.",
           "Él no está."
         ],
         [
