@@ -619,29 +619,33 @@ private struct LearnCard: View {
     let start: () -> Void
 
     var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 14) {
-                Text(teach == nil ? "LEARN THIS FIRST" : "LESSON").font(.caption).foregroundStyle(.secondary)
-                if let teach {
-                    written(teach)
-                } else {
-                    ForEach(rows) { row in
-                        HStack(alignment: .top, spacing: 10) {
-                            if lang != nil, row.sayable { hear(row.term) }
-                            VStack(alignment: .leading, spacing: 2) {
-                                Text(row.term).font(.title3.weight(.semibold))
-                                if !row.meaning.isEmpty {
-                                    Text(row.meaning).font(.body).foregroundStyle(.secondary)
+        // Same layout as an exercise: the text scrolls and the button stays at the bottom.
+        VStack(spacing: 16) {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 14) {
+                    Text(teach == nil ? "LEARN THIS FIRST" : "LESSON").font(.caption).foregroundStyle(.secondary)
+                    if let teach {
+                        written(teach)
+                    } else {
+                        ForEach(rows) { row in
+                            HStack(alignment: .top, spacing: 10) {
+                                if lang != nil, row.sayable { hear(row.term) }
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text(row.term).font(.title3.weight(.semibold))
+                                    if !row.meaning.isEmpty {
+                                        Text(row.meaning).font(.body).foregroundStyle(.secondary)
+                                    }
                                 }
                             }
                         }
                     }
                 }
-                Button(action: start) { Text("Start the quiz").frame(maxWidth: .infinity) }
-                    .buttonStyle(.borderedProminent).controlSize(.extraLarge).padding(.top, 8)
+                .frame(maxWidth: .infinity, alignment: .leading)
             }
-            .frame(maxWidth: .infinity, alignment: .leading)
+            Button(action: start) { Text("Start the quiz").frame(maxWidth: .infinity) }
+                .buttonStyle(.borderedProminent).controlSize(.extraLarge)
         }
+        .frame(maxHeight: .infinity)
     }
 
     /// Web parity: `renderTeach` in js/lingo-app.js. Each new thing with an example, then a tip.
