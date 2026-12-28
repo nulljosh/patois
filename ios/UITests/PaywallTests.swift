@@ -104,7 +104,7 @@ final class PaywallTests: XCTestCase {
     @discardableResult
     private func waitFor(_ text: String, file: StaticString = #filePath, line: UInt = #line) -> String {
         var screen = ""
-        for _ in 0..<15 {
+        for _ in 0..<40 {  // the store can show Loading for over a minute on GitHub's Intel Macs
             sleep(3)
             if let now = try? app.snapshot() { screen = labels(in: now).joined(separator: " | ") }
             if screen.contains(text) { return screen }
