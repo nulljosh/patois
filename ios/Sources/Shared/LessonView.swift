@@ -58,73 +58,77 @@ struct LessonView: View {
                             if combo >= 2 { ComboBadge(count: combo) }
                             HeartsRow(hearts: store.progress.hearts, unlimited: store.isPro)
                         }
-                        Text(prompt(for: exercise)).font(.largeTitle.bold()).padding(.vertical, 8)
-                        if let fen = exercise.fen { ChessBoard(fen: fen) }
+                        // A board and four moves are taller than a phone: this part scrolls, and Check stays above the tab bar.
+                        ScrollView {
+                            VStack(alignment: .leading, spacing: 16) {
+                                Text(prompt(for: exercise)).font(.largeTitle.bold()).padding(.vertical, 8)
+                                if let fen = exercise.fen { ChessBoard(fen: fen) }
 
-                        switch exercise.type {
-                        case "sentence":
-                            WordBank(
-                                words: exercise.words ?? [],
-                                picked: $picked,
-                                locked: feedback != nil
-                            )
-                        case "match":
-                            MatchGrid(
-                                pairs: exercise.pairs ?? [],
-                                matchedCount: $matchedCount,
-                                missed: $matchMissed
-                            )
-                        case "listening":
-                            HStack(spacing: 10) {
-                                Button {
-                                    Speech.speak(exercise.audio ?? exercise.answer, lang: lang)
-                                } label: {
-                                    Label("Play", systemImage: "speaker.wave.2.fill")
-                                }
-                                Button {
-                                    Speech.speak(exercise.audio ?? exercise.answer, lang: lang, slow: true)
-                                } label: {
-                                    Label("Slow", systemImage: "tortoise.fill")
-                                }
-                            }
-                            .buttonStyle(.bordered)
-                            TextField("Type what you hear", text: $input)
-                                .textFieldStyle(.roundedBorder)
-                                .disabled(feedback != nil)
-                        default:
-                            if let choices = exercise.choices {
-                                ForEach(choices, id: \.self) { choice in
-                                    ChoiceButton(
-                                        choice: choice,
-                                        isSelected: selected == choice,
-                                        isPressed: pressedChoice == choice
-                                    ) {
-                                        guard feedback == nil else { return }
-                                        pressedChoice = choice
-                                        withAnimation(.spring(response: 0.25, dampingFraction: 0.6)) {
-                                            selected = choice
+                                switch exercise.type {
+                                case "sentence":
+                                    WordBank(
+                                        words: exercise.words ?? [],
+                                        picked: $picked,
+                                        locked: feedback != nil
+                                    )
+                                case "match":
+                                    MatchGrid(
+                                        pairs: exercise.pairs ?? [],
+                                        matchedCount: $matchedCount,
+                                        missed: $matchMissed
+                                    )
+                                case "listening":
+                                    HStack(spacing: 10) {
+                                        Button {
+                                            Speech.speak(exercise.audio ?? exercise.answer, lang: lang)
+                                        } label: {
+                                            Label("Play", systemImage: "speaker.wave.2.fill")
                                         }
-                                        DispatchQueue.main.asyncAfter(deadline: .now() + 0.1) { pressedChoice = nil }
+                                        Button {
+                                            Speech.speak(exercise.audio ?? exercise.answer, lang: lang, slow: true)
+                                        } label: {
+                                            Label("Slow", systemImage: "tortoise.fill")
+                                        }
                                     }
-                                }
-                            } else {
-                                TextField("Your answer", text: $input)
-                                    .textFieldStyle(.roundedBorder)
-                                    .disabled(feedback != nil)
-                                // Web parity: the keypad in js/lingo-app.js. Each key types the exact
-                                // ASCII the answer key uses, so a tap never produces a wrong answer.
-                                LazyVGrid(columns: Array(repeating: GridItem(.flexible()), count: 4), spacing: 8) {
-                                    ForEach(["sqrt(", "pi", "^", "/", "(", ")", "-", ","], id: \.self) { key in
-                                        Button(key) { input += key }
-                                            .buttonStyle(.bordered)
-                                            .accessibilityLabel("Insert \(key)")
+                                    .buttonStyle(.bordered)
+                                    TextField("Type what you hear", text: $input)
+                                        .textFieldStyle(.roundedBorder)
+                                        .disabled(feedback != nil)
+                                default:
+                                    if let choices = exercise.choices {
+                                        ForEach(choices, id: \.self) { choice in
+                                            ChoiceButton(
+                                                choice: choice,
+                                                isSelected: selected == choice,
+                                                isPressed: pressedChoice == choice
+                                            ) {
+                                                guard feedback == nil else { return }
+                                                pressedChoice = choice
+                                                withAnimation(.spring(response: 0.25, dampingFraction: 0.6)) {
+                                                    selected = choice
+                                                }
+                                                DispatchQueue.main.asyncAfter(deadline: .now() + 0.1) { pressedChoice = nil }
+                                            }
+                                        }
+                                    } else {
+                                        TextField("Your answer", text: $input)
+                                            .textFieldStyle(.roundedBorder)
                                             .disabled(feedback != nil)
+                                        // Web parity: the keypad in js/lingo-app.js. Each key types the exact
+                                        // ASCII the answer key uses, so a tap never produces a wrong answer.
+                                        LazyVGrid(columns: Array(repeating: GridItem(.flexible()), count: 4), spacing: 8) {
+                                            ForEach(["sqrt(", "pi", "^", "/", "(", ")", "-", ","], id: \.self) { key in
+                                                Button(key) { input += key }
+                                                    .buttonStyle(.bordered)
+                                                    .accessibilityLabel("Insert \(key)")
+                                                    .disabled(feedback != nil)
+                                            }
+                                        }
                                     }
                                 }
                             }
+                            .frame(maxWidth: .infinity, alignment: .leading)
                         }
-
-                        Spacer(minLength: 24)
                         Button {
                             feedback == nil ? check(exercise) : advance()
                         } label: {
