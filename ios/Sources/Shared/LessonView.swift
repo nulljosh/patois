@@ -175,7 +175,6 @@ struct LessonView: View {
                 FeedbackBanner(state: fb)
                     .fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: 880)
-                    .padding(.horizontal)
                     .transition(.move(edge: .bottom).combined(with: .opacity))
             }
         }
