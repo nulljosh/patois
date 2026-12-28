@@ -119,11 +119,11 @@
             {
               "type": "sentence",
               "question": "The cat is small",
-              "answer": "Il gatto e piccolo",
+              "answer": "Il gatto è piccolo",
               "words": [
                 "Il",
                 "gatto",
-                "e",
+                "è",
                 "piccolo",
                 "grande",
                 "cane"
@@ -147,11 +147,11 @@
             {
               "type": "sentence",
               "question": "The book is good",
-              "answer": "Il libro e buono",
+              "answer": "Il libro è buono",
               "words": [
                 "Il",
                 "libro",
-                "e",
+                "è",
                 "buono",
                 "cattivo",
                 "La"

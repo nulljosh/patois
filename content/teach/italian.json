@@ -1,0 +1,531 @@
+{
+ "lessons": {
+  "u1l1": {
+   "intro": "Start with hello, thank you and goodbye, then add a few everyday things: water, a cat and a house.",
+   "points": [
+    {
+     "term": "Ciao",
+     "meaning": "hello, bye",
+     "example": "Ciao, Anna!",
+     "example_en": "Hello, Anna!",
+     "note": "Say CHOW. Use it with friends, both coming and going."
+    },
+    {
+     "term": "Buongiorno",
+     "meaning": "good morning",
+     "example": "Buongiorno, signora.",
+     "example_en": "Good morning, ma'am.",
+     "note": "It also works as a polite hello during the day."
+    },
+    {
+     "term": "Arrivederci",
+     "meaning": "goodbye",
+     "example": "Grazie, arrivederci.",
+     "example_en": "Thank you, goodbye.",
+     "note": "More polite than ciao."
+    },
+    {
+     "term": "Grazie",
+     "meaning": "thank you",
+     "example": "Grazie, Marco.",
+     "example_en": "Thank you, Marco.",
+     "note": "Say both parts at the end: GRAH-tsee-eh."
+    },
+    {
+     "term": "Acqua",
+     "meaning": "water",
+     "example": "Acqua, per favore.",
+     "example_en": "Water, please.",
+     "note": "Say AH-kwah."
+    },
+    {
+     "term": "Gatto",
+     "meaning": "cat",
+     "example": "Il gatto è nero.",
+     "example_en": "The cat is black.",
+     "note": "Il means the, for a masculine word."
+    },
+    {
+     "term": "Casa",
+     "meaning": "house, home",
+     "example": "La casa è grande.",
+     "example_en": "The house is big.",
+     "note": "La means the, for a feminine word."
+    }
+   ],
+   "tip": "Most Italian nouns that end in -o are masculine and take il. Most that end in -a are feminine and take la.",
+   "recap": "You can say hello and goodbye, thank someone, and name water, a cat and a house."
+  },
+  "u1l2": {
+   "intro": "Now build short sentences: say please, describe things, and say what someone does.",
+   "points": [
+    {
+     "term": "Per favore",
+     "meaning": "please",
+     "example": "Un caffè, per favore.",
+     "example_en": "A coffee, please."
+    },
+    {
+     "term": "È",
+     "meaning": "is",
+     "example": "Il gatto è piccolo.",
+     "example_en": "The cat is small.",
+     "note": "The accent matters: e without it means and."
+    },
+    {
+     "term": "Il libro",
+     "meaning": "the book",
+     "example": "Il libro è buono.",
+     "example_en": "The book is good."
+    },
+    {
+     "term": "Io mangio",
+     "meaning": "I eat",
+     "example": "Io mangio la pizza.",
+     "example_en": "I eat pizza.",
+     "note": "Italian often drops io, because mangio already says it is me."
+    },
+    {
+     "term": "Lei parla",
+     "meaning": "she speaks",
+     "example": "Lei parla italiano.",
+     "example_en": "She speaks Italian."
+    },
+    {
+     "term": "Come stai",
+     "meaning": "how are you",
+     "example": "Ciao, come stai?",
+     "example_en": "Hi, how are you?",
+     "note": "For friends. To a stranger, say come sta."
+    }
+   ],
+   "recap": "You can say please, describe a cat or a book, and ask a friend how they are."
+  },
+  "u1l3": {
+   "intro": "Say your name.",
+   "points": [
+    {
+     "term": "Mi chiamo",
+     "meaning": "my name is",
+     "example": "Mi chiamo Marco.",
+     "example_en": "My name is Marco.",
+     "note": "Word for word it means I call myself. Say mee KYAH-moh."
+    }
+   ],
+   "recap": "You can tell someone your name."
+  },
+  "t1l1": {
+   "intro": "Thank people properly and answer when they ask how you are.",
+   "points": [
+    {
+     "term": "È tutto",
+     "meaning": "that's all",
+     "example": "Grazie, è tutto.",
+     "example_en": "Thanks, that's all."
+    },
+    {
+     "term": "Bene",
+     "meaning": "fine, well",
+     "example": "Bene, grazie. E lei?",
+     "example_en": "Fine, thank you. And you?",
+     "note": "Lei is the polite you. It also means she."
+    },
+    {
+     "term": "Grazie per",
+     "meaning": "thank you for",
+     "example": "Grazie per tutto.",
+     "example_en": "Thank you for everything."
+    },
+    {
+     "term": "Grazie a",
+     "meaning": "thanks to (someone)",
+     "example": "Grazie a tutti.",
+     "example_en": "Thanks, everyone."
+    }
+   ],
+   "recap": "You can say that's all, answer politely, and say who or what you are thankful for."
+  },
+  "t1l2": {
+   "intro": "Say thank you back, thank a group, and give thanks again.",
+   "points": [
+    {
+     "term": "Grazie a te",
+     "meaning": "thanks to you",
+     "example": "Grazie a te, Luca.",
+     "example_en": "Thank you, Luca.",
+     "note": "A warm way to return someone's thanks."
+    },
+    {
+     "term": "Ancora",
+     "meaning": "again",
+     "example": "Grazie ancora.",
+     "example_en": "Thanks again."
+    },
+    {
+     "term": "Per essere",
+     "meaning": "for being",
+     "example": "Grazie per essere qui.",
+     "example_en": "Thanks for being here."
+    },
+    {
+     "term": "Sto molto bene",
+     "meaning": "I am very well",
+     "example": "Sto molto bene, grazie.",
+     "example_en": "I am very well, thank you.",
+     "note": "Use stare, not essere, to say how you are: sto (I am), sta (she is, he is)."
+    }
+   ],
+   "recap": "You can return a thank you, thank a group for being there, and say you are very well."
+  },
+  "t1l3": {
+   "intro": "Put it together: thank people for being with you and say how you are.",
+   "points": [
+    {
+     "term": "Con noi",
+     "meaning": "with us",
+     "example": "Grazie di essere qui con noi.",
+     "example_en": "Thanks for being here with us.",
+     "note": "Grazie di and grazie per both mean thank you for."
+    },
+    {
+     "term": "Come sempre",
+     "meaning": "as always",
+     "example": "Grazie, come sempre.",
+     "example_en": "Thanks, as always."
+    },
+    {
+     "term": "Sto bene",
+     "meaning": "I'm fine",
+     "example": "Sto bene, grazie. E tu?",
+     "example_en": "I'm fine, thanks. And you?",
+     "note": "Tu is the you for friends."
+    },
+    {
+     "term": "Anche io",
+     "meaning": "me too",
+     "example": "Anche io sto bene.",
+     "example_en": "I'm fine too."
+    }
+   ],
+   "recap": "You can thank someone for being with you, say you are fine and ask a friend the same."
+  },
+  "t2l1": {
+   "intro": "Talk about a man: say who you are, say you are not, and ask if someone has seen him.",
+   "points": [
+    {
+     "term": "Un uomo",
+     "meaning": "a man",
+     "example": "È un uomo.",
+     "example_en": "He is a man.",
+     "note": "Say WOH-moh. The h is silent."
+    },
+    {
+     "term": "Sono",
+     "meaning": "I am",
+     "example": "Sono un uomo.",
+     "example_en": "I am a man.",
+     "note": "You can say io sono, but io is often dropped."
+    },
+    {
+     "term": "Non",
+     "meaning": "not",
+     "example": "Non sono un uomo!",
+     "example_en": "I'm not a man!",
+     "note": "Put non right before the verb."
+    },
+    {
+     "term": "Vero",
+     "meaning": "real, true",
+     "example": "È un vero uomo.",
+     "example_en": "He is a real man."
+    },
+    {
+     "term": "Questo",
+     "meaning": "this",
+     "example": "Hai visto questo uomo?",
+     "example_en": "Have you seen this man?",
+     "note": "Hai visto means have you seen, said to a friend."
+    },
+    {
+     "term": "Solo",
+     "meaning": "only, just",
+     "example": "Io sono solo un uomo.",
+     "example_en": "I'm only a man."
+    },
+    {
+     "term": "Un altro",
+     "meaning": "another",
+     "example": "Ha un altro uomo nella sua vita.",
+     "example_en": "She has another man in her life.",
+     "note": "Ha means she has or he has. Nella sua vita means in her life or in his life."
+    }
+   ],
+   "recap": "You can say you are or are not a man, and ask a friend about this man."
+  },
+  "t2l2": {
+   "intro": "Say who someone is, what has changed and whose man he is.",
+   "points": [
+    {
+     "term": "È",
+     "meaning": "he is, she is",
+     "example": "È un uomo.",
+     "example_en": "He is a man.",
+     "note": "Lui means he. You can add it to make clear who you mean."
+    },
+    {
+     "term": "Ora",
+     "meaning": "now",
+     "example": "Lui è un uomo ora.",
+     "example_en": "He's a man now."
+    },
+    {
+     "term": "Solo un altro",
+     "meaning": "just another",
+     "example": "Sono solo un altro uomo.",
+     "example_en": "I'm just another man."
+    },
+    {
+     "term": "Il mio",
+     "meaning": "my",
+     "example": "Sei il mio uomo.",
+     "example_en": "You're my man.",
+     "note": "Italian usually puts il before mio."
+    },
+    {
+     "term": "Questo è",
+     "meaning": "this is",
+     "example": "Questo è un uomo.",
+     "example_en": "This is a man."
+    }
+   ],
+   "recap": "You can say he is a man now, this is a man, and you're my man."
+  },
+  "t2l3": {
+   "intro": "Speak to a friend: say what they are, ask them, and say who is in your life.",
+   "points": [
+    {
+     "term": "Sei",
+     "meaning": "you are",
+     "example": "Sei un vero uomo.",
+     "example_en": "You're a real man.",
+     "note": "Use sei with friends. It sounds like the English word say."
+    },
+    {
+     "term": "Non sei",
+     "meaning": "you are not",
+     "example": "Non sei un uomo?",
+     "example_en": "Are you not a man?",
+     "note": "A question keeps the same word order. Your voice goes up at the end."
+    },
+    {
+     "term": "Ho",
+     "meaning": "I have",
+     "example": "Ho un altro uomo nella mia vita.",
+     "example_en": "I have another man in my life.",
+     "note": "The h is silent."
+    },
+    {
+     "term": "Nella mia vita",
+     "meaning": "in my life",
+     "example": "Sei nella mia vita.",
+     "example_en": "You are in my life."
+    }
+   ],
+   "recap": "You can tell a friend what they are, ask them a question and say what you have in your life."
+  },
+  "t3l1": {
+   "intro": "Talk about water: say you have enough, have none or that someone needs it.",
+   "points": [
+    {
+     "term": "Abbiamo",
+     "meaning": "we have",
+     "example": "Abbiamo abbastanza acqua.",
+     "example_en": "We have enough water.",
+     "note": "It comes from the same verb as ho, I have."
+    },
+    {
+     "term": "Abbastanza",
+     "meaning": "enough",
+     "example": "Non ci sarà abbastanza acqua per tutti.",
+     "example_en": "There won't be enough water for everyone.",
+     "note": "Non ci sarà means there will not be."
+    },
+    {
+     "term": "Ha bisogno di",
+     "meaning": "needs",
+     "example": "Lui ha bisogno di acqua.",
+     "example_en": "He needs water.",
+     "note": "Word for word it means has need of. Say bee-ZOH-nyoh."
+    },
+    {
+     "term": "Questa è",
+     "meaning": "this is",
+     "example": "Questa è solo acqua.",
+     "example_en": "This is only water.",
+     "note": "Acqua is feminine, so it is questa and not questo."
+    },
+    {
+     "term": "Niente",
+     "meaning": "nothing, no",
+     "example": "Niente acqua, niente vita.",
+     "example_en": "No water, no life."
+    },
+    {
+     "term": "Il sangue",
+     "meaning": "blood",
+     "example": "Il sangue non è acqua.",
+     "example_en": "Blood is thicker than water.",
+     "note": "An Italian saying. Word for word: blood is not water."
+    }
+   ],
+   "recap": "You can say you have enough water or none, and that someone needs it."
+  },
+  "t3l2": {
+   "intro": "Ask for more water and say what is or is not water.",
+   "points": [
+    {
+     "term": "Voi avete",
+     "meaning": "you have (more than one person)",
+     "example": "Voi avete bisogno di acqua.",
+     "example_en": "You need water.",
+     "note": "Voi is you when you speak to a group."
+    },
+    {
+     "term": "Più",
+     "meaning": "more",
+     "example": "Voglio più acqua.",
+     "example_en": "I want more water.",
+     "note": "Say PYOO."
+    },
+    {
+     "term": "Mi serve",
+     "meaning": "I need",
+     "example": "Mi serve più acqua.",
+     "example_en": "I need more water."
+    },
+    {
+     "term": "Ci serve",
+     "meaning": "we need",
+     "example": "Ci serve più acqua.",
+     "example_en": "We need more water.",
+     "note": "Say CHEE SEHR-veh."
+    },
+    {
+     "term": "Era",
+     "meaning": "it was",
+     "example": "Era solo acqua.",
+     "example_en": "It was just water."
+    },
+    {
+     "term": "Non è",
+     "meaning": "is not",
+     "example": "Questa non è acqua.",
+     "example_en": "This isn't water."
+    }
+   ],
+   "recap": "You can say you or we need more water, and say what was or was not water."
+  },
+  "t3l3": {
+   "intro": "Ask if there is more water and say why we cannot do without it.",
+   "points": [
+    {
+     "term": "Hanno",
+     "meaning": "they have",
+     "example": "Non hanno acqua.",
+     "example_en": "They have no water.",
+     "note": "The h is silent."
+    },
+    {
+     "term": "Altra acqua",
+     "meaning": "more water",
+     "example": "Hai altra acqua?",
+     "example_en": "Do you have more water?",
+     "note": "Word for word it means other water."
+    },
+    {
+     "term": "Portato",
+     "meaning": "brought",
+     "example": "Hai portato abbastanza acqua?",
+     "example_en": "Did you bring enough water?"
+    },
+    {
+     "term": "Senza",
+     "meaning": "without",
+     "example": "Non si può vivere senza acqua.",
+     "example_en": "You cannot live without water.",
+     "note": "Non si può means one cannot."
+    },
+    {
+     "term": "Vivere",
+     "meaning": "to live",
+     "example": "Senza acqua non è possibile vivere.",
+     "example_en": "One can't live without water.",
+     "note": "Say VEE-veh-reh."
+    }
+   ],
+   "recap": "You can ask for more water and say that nobody can live without it."
+  }
+ },
+ "explain": {
+  "italian_0": "Ciao is the friendly hello. Grazie is thank you and Prego is you're welcome.",
+  "italian_1": "Grazie means thank you.",
+  "italian_2": "Arrivederci is goodbye. Buongiorno is good morning.",
+  "italian_3": "Acqua means water.",
+  "italian_4": "Buongiorno is good morning. Buonanotte is good night.",
+  "italian_5": "Gatto is cat. Cane is dog.",
+  "italian_6": "Casa means house or home.",
+  "italian_7": "Per favore means please.",
+  "italian_8": "Il gatto è piccolo: the cat (il gatto) is (è) small (piccolo).",
+  "italian_9": "Io mangio la pizza: I (io) eat (mangio) pizza (la pizza). Italian keeps the word la here.",
+  "italian_10": "Il libro è buono: the book (il libro) is (è) good (buono). Libro is masculine, so it takes il.",
+  "italian_11": "Lei parla italiano: she (lei) speaks (parla) Italian (italiano).",
+  "italian_12": "Buongiorno means good morning.",
+  "italian_13": "Come stai means how are you, said to a friend.",
+  "italian_14": "Mi chiamo Marco means my name is Marco.",
+  "italian_t1_1_0": "È tutto means that's all.",
+  "italian_t1_1_1": "Bene, grazie means fine, thank you. E lei? asks the same politely.",
+  "italian_t1_1_2": "È tutto, grazie: that's all, thanks.",
+  "italian_t1_1_3": "Grazie per essere stato con lei means thank you for having been with her.",
+  "italian_t1_1_4": "Grazie per thanks someone for a thing. Grazie a thanks a person.",
+  "italian_t1_2_0": "A tutti means to everyone, and per essere qui means for being here.",
+  "italian_t1_2_1": "Grazie per questo means thank you for this.",
+  "italian_t1_2_2": "Grazie a te means thanks to you.",
+  "italian_t1_2_3": "Grazie di tutto means thank you for everything.",
+  "italian_t1_2_4": "Con lui means with him. Ancora means again.",
+  "italian_t1_3_0": "Grazie di essere qui con noi: thanks for being here with us.",
+  "italian_t1_3_1": "Come sempre means as always.",
+  "italian_t1_3_2": "Sto bene means I'm fine.",
+  "italian_t1_3_3": "E tu? means and you? when talking to a friend.",
+  "italian_t1_3_4": "Sto bene means I'm fine. Molto means very and anche means too.",
+  "italian_t2_1_0": "Sono un uomo means I am a man. Io can go in front, but it is often left out.",
+  "italian_t2_1_1": "Un vero uomo means a real man. Vero goes before uomo here.",
+  "italian_t2_1_2": "Hai visto means have you seen. Questo uomo means this man.",
+  "italian_t2_1_3": "Io sono un uomo means I am a man.",
+  "italian_t2_1_4": "Non means not, solo means only and un altro means another.",
+  "italian_t2_2_0": "Solo un altro uomo means just another man.",
+  "italian_t2_2_1": "Un means a. It goes before uomo.",
+  "italian_t2_2_2": "È can mean he is or she is. Ora means now.",
+  "italian_t2_2_3": "Lui è un uomo ora means he is a man now.",
+  "italian_t2_2_4": "Il mio means my, questo è means this is and lui means he.",
+  "italian_t2_3_0": "Sono means I am and ora means now.",
+  "italian_t2_3_1": "Vero means real or true.",
+  "italian_t2_3_2": "Lui è means he is. Un vero uomo means a real man.",
+  "italian_t2_3_3": "Sei un uomo means you are a man, said to a friend.",
+  "italian_t2_3_4": "Sei means you are and ho means I have.",
+  "italian_t3_1_0": "Abbiamo means we have and abbastanza means enough.",
+  "italian_t3_1_1": "Niente acqua, niente vita: no water, no life.",
+  "italian_t3_1_2": "An Italian saying. Word for word it means blood is not water.",
+  "italian_t3_1_3": "Questa è solo acqua means this is only water.",
+  "italian_t3_1_4": "Ha bisogno di means needs. Add lui to make clear you mean he.",
+  "italian_t3_2_0": "Voi avete bisogno di means you need, said to more than one person.",
+  "italian_t3_2_1": "Più means more.",
+  "italian_t3_2_2": "Era means it was and solo means just.",
+  "italian_t3_2_3": "È solo acqua means it's only water.",
+  "italian_t3_2_4": "Mi serve means I need and ci serve means we need.",
+  "italian_t3_3_0": "Abbiamo solo bisogno di means we only need.",
+  "italian_t3_3_1": "Non hanno means they do not have.",
+  "italian_t3_3_2": "Altra acqua means more water.",
+  "italian_t3_3_3": "Hai bisogno di means do you need, said to a friend.",
+  "italian_t3_3_4": "Senza means without and vivere means to live."
+ }
+}

@@ -182,6 +182,9 @@ body {
     border-bottom-color: var(--link, var(--accent));
 }
 
+/* Courses you have started: a gap before the category tabs. */
+#jumpBack { margin-bottom: 2rem; }
+
 .section-title {
     font-size: 0.75rem;
     font-weight: 500;

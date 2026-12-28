@@ -9,6 +9,8 @@ struct CatalogView: View {
 
     var store: ContentStore
     var auth: AuthStore
+    /// The one category listed below the tabs. Web parity: `selectedCategory` in js/lingo-app.js.
+    @State private var selectedCategory = "languages"
     #if os(macOS)
     @State private var showingSettings = false
     #endif
@@ -23,10 +25,24 @@ struct CatalogView: View {
         "languages", "school", "math", "science", "programming", "computer_science", "engineering", "skills", "computers", "books",
     ]
 
+    /// Short tab names, matching app/index.html. The catalog titles are headings such as "Choose a language".
+    private static let tabNames = [
+        "languages": "Languages", "school": "School", "math": "Math", "science": "Science",
+        "programming": "Programming", "computer_science": "Computer Science",
+        "engineering": "Engineering", "skills": "Skills",
+    ]
+
     private func orderedCategoryKeys(_ catalog: Catalog) -> [String] {
         let known = CatalogView.categoryOrder.filter { catalog.categories[$0] != nil }
         let rest = catalog.categories.keys.filter { !CatalogView.categoryOrder.contains($0) }.sorted()
         return known + rest
+    }
+
+    /// Courses with a finished lesson, listed first. Web parity: `renderJumpBack` in js/lingo-app.js.
+    private func startedSubjects(_ catalog: Catalog) -> [Subject] {
+        let started = Set(store.progress.completedLessonIds.compactMap { $0.split(separator: ":").first.map(String.init) })
+        return orderedCategoryKeys(catalog).flatMap { catalog.categories[$0]!.subjects }
+            .filter { started.contains($0.id) }
     }
 
     var body: some View {
@@ -86,8 +102,20 @@ struct CatalogView: View {
         if let catalog = store.catalog {
             #if os(iOS)
             List(selection: $selectedSubject) {
-                ForEach(orderedCategoryKeys(catalog), id: \.self) { key in
-                    let category = catalog.categories[key]!
+                let started = startedSubjects(catalog)
+                if !started.isEmpty {
+                    Section("Jump back in") {
+                        ForEach(started) { subject in
+                            SubjectRow(subject: subject)
+                                .tag(subject)
+                        }
+                    }
+                }
+                Section {
+                    categoryTabs(catalog)
+                        .selectionDisabled()
+                }
+                if let category = catalog.categories[selectedCategory] {
                     Section(category.title) {
                         ForEach(category.subjects) { subject in
                             SubjectRow(subject: subject)
@@ -98,20 +126,18 @@ struct CatalogView: View {
             }
             #else
             List {
-                ForEach(orderedCategoryKeys(catalog), id: \.self) { key in
-                    let category = catalog.categories[key]!
+                let started = startedSubjects(catalog)
+                if !started.isEmpty {
+                    Section("Jump back in") {
+                        ForEach(started) { subjectLink($0) }
+                    }
+                }
+                Section {
+                    categoryTabs(catalog)
+                }
+                if let category = catalog.categories[selectedCategory] {
                     Section(category.title) {
-                        ForEach(category.subjects) { subject in
-                            NavigationLink {
-                                if subject.notesPath != nil {
-                                    NotesView(store: store, subject: subject)
-                                } else {
-                                    UnitsView(store: store, subject: subject)
-                                }
-                            } label: {
-                                SubjectRow(subject: subject)
-                            }
-                        }
+                        ForEach(category.subjects) { subjectLink($0) }
                     }
                 }
             }
@@ -120,6 +146,54 @@ struct CatalogView: View {
             Text("Couldn't load catalog.")
         }
     }
+
+    /// A row of category buttons, so Home shows one short list instead of every course at once.
+    private func categoryTabs(_ catalog: Catalog) -> some View {
+        ScrollView(.horizontal) {
+            HStack(spacing: 8) {
+                ForEach(orderedCategoryKeys(catalog), id: \.self) { key in
+                    let on = key == selectedCategory
+                    // The pill is the button's own label: padding put on from outside would not take a tap.
+                    Button { selectedCategory = key } label: {
+                        Text(Self.tabNames[key] ?? catalog.categories[key]!.title)
+                            .font(.subheadline.weight(.medium))
+                            .foregroundStyle(on ? Color.white : Color.primary)
+                            .padding(.horizontal, 12)
+                            .padding(.vertical, 8)
+                            .background(on ? Color(hex: "2E6FC2") : Color.secondary.opacity(0.12), in: Capsule())
+                            .frame(minHeight: 44)
+                            .contentShape(Rectangle())
+                    }
+                        .buttonStyle(.plain)
+                        .accessibilityAddTraits(on ? .isSelected : [])
+                }
+            }
+        }
+        // A mouse with no sideways scroll needs the bar to reach the last tabs.
+        #if os(macOS)
+        .scrollIndicators(.visible)
+        .padding(.bottom, 4)
+        #else
+        .scrollIndicators(.hidden)
+        #endif
+        .listRowInsets(EdgeInsets(top: 4, leading: 8, bottom: 4, trailing: 8))
+        .listRowBackground(Color.clear)
+        .listRowSeparator(.hidden)
+    }
+
+    #if os(macOS)
+    private func subjectLink(_ subject: Subject) -> some View {
+        NavigationLink {
+            if subject.notesPath != nil {
+                NotesView(store: store, subject: subject)
+            } else {
+                UnitsView(store: store, subject: subject)
+            }
+        } label: {
+            SubjectRow(subject: subject)
+        }
+    }
+    #endif
 }
 
 #if os(macOS)

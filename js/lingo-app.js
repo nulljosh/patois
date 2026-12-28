@@ -1358,6 +1358,7 @@ function renderAuthGate() {
     document.getElementById('categoryTitle').textContent = sb ? 'Sign in to continue' : 'Sign-in unavailable';
     document.getElementById('subjectFilter').hidden = true;
     document.getElementById('subjectEmpty').hidden = true;
+    document.getElementById('jumpBack').hidden = true;
     const grid = document.getElementById('subjectGrid');
     grid.textContent = '';
 
@@ -1406,6 +1407,7 @@ function renderSubjects(category) {
     filter.value = '';
     filter.hidden = false;
     document.getElementById('subjectEmpty').hidden = true;
+    renderJumpBack();
     if (isGameCategory(category)) {
         document.getElementById('categoryTitle').textContent = 'Choose a game';
         const grid = document.getElementById('subjectGrid');
@@ -1446,60 +1448,73 @@ function renderSubjects(category) {
     document.getElementById('categoryTitle').textContent = categoryData.title;
     const grid = document.getElementById('subjectGrid');
     grid.textContent = '';
-    categoryData.subjects.forEach((subject) => {
-        const dueCount = getDueCount(subject.id);
-        const card = document.createElement('div');
-        card.className = 'subject-card';
-        card.dataset.subject = subject.id;
-        card.setAttribute('role', 'button');
-        card.setAttribute('tabindex', '0');
-        card.setAttribute('aria-label', subject.name);
-        const iconDiv = document.createElement('div');
-        iconDiv.className = 'subject-icon';
-        iconDiv.appendChild(subjectIcon(subject));
-        const nameDiv = document.createElement('div');
-        nameDiv.className = 'subject-name';
-        nameDiv.textContent = subject.name;
-        const levelDiv = document.createElement('div');
-        levelDiv.className = 'subject-level';
-        levelDiv.textContent = subject.level;
-        card.appendChild(iconDiv);
-        card.appendChild(nameDiv);
-        card.appendChild(levelDiv);
-        if (dueCount > 0) {
-            const badge = document.createElement('div');
-            badge.className = 'review-badge';
-            badge.textContent = dueCount + ' due';
-            card.appendChild(badge);
-        }
-        const progress = getCourseProgress(subject.id);
-        if (progress.done > 0) {
-            const grade = document.createElement('div');
-            grade.className = 'subject-grade';
-            grade.textContent = progress.total
-                ? Math.round((progress.done / progress.total) * 100) + '% complete'
-                : progress.done + (progress.done === 1 ? ' lesson done' : ' lessons done');
-            card.appendChild(grade);
-        }
-        if (subject.url) {
-            card.addEventListener('click', () => { window.location.href = subject.url; });
-            card.addEventListener('keydown', (event) => {
-                if (event.key === 'Enter' || event.key === ' ') {
-                    event.preventDefault();
-                    window.location.href = subject.url;
-                }
-            });
-        } else {
-            card.addEventListener('click', () => selectSubject(card));
-            card.addEventListener('keydown', (event) => {
-                if (event.key === 'Enter' || event.key === ' ') {
-                    event.preventDefault();
-                    selectSubject(card);
-                }
-            });
-        }
-        grid.appendChild(card);
-    });
+    categoryData.subjects.forEach((subject) => grid.appendChild(buildSubjectCard(subject)));
+}
+
+// Courses you have started, above the category tabs, so getting back to one takes no hunting.
+function renderJumpBack() {
+    const done = loadProgress().lessons_completed;
+    const started = Object.values(categories).flatMap((c) => c.subjects)
+        .filter((subject) => Object.keys(done[subject.id] || {}).length);
+    const grid = document.getElementById('jumpBackGrid');
+    grid.textContent = '';
+    started.forEach((subject) => grid.appendChild(buildSubjectCard(subject)));
+    document.getElementById('jumpBack').hidden = !started.length;
+}
+
+function buildSubjectCard(subject) {
+    const dueCount = getDueCount(subject.id);
+    const card = document.createElement('div');
+    card.className = 'subject-card';
+    card.dataset.subject = subject.id;
+    card.setAttribute('role', 'button');
+    card.setAttribute('tabindex', '0');
+    card.setAttribute('aria-label', subject.name);
+    const iconDiv = document.createElement('div');
+    iconDiv.className = 'subject-icon';
+    iconDiv.appendChild(subjectIcon(subject));
+    const nameDiv = document.createElement('div');
+    nameDiv.className = 'subject-name';
+    nameDiv.textContent = subject.name;
+    const levelDiv = document.createElement('div');
+    levelDiv.className = 'subject-level';
+    levelDiv.textContent = subject.level;
+    card.appendChild(iconDiv);
+    card.appendChild(nameDiv);
+    card.appendChild(levelDiv);
+    if (dueCount > 0) {
+        const badge = document.createElement('div');
+        badge.className = 'review-badge';
+        badge.textContent = dueCount + ' due';
+        card.appendChild(badge);
+    }
+    const progress = getCourseProgress(subject.id);
+    if (progress.done > 0) {
+        const grade = document.createElement('div');
+        grade.className = 'subject-grade';
+        grade.textContent = progress.total
+            ? Math.round((progress.done / progress.total) * 100) + '% complete'
+            : progress.done + (progress.done === 1 ? ' lesson done' : ' lessons done');
+        card.appendChild(grade);
+    }
+    if (subject.url) {
+        card.addEventListener('click', () => { window.location.href = subject.url; });
+        card.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                window.location.href = subject.url;
+            }
+        });
+    } else {
+        card.addEventListener('click', () => selectSubject(card));
+        card.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                selectSubject(card);
+            }
+        });
+    }
+    return card;
 }
 
 function selectSubject(card) {
