@@ -12,7 +12,7 @@ concurrency:
 jobs:
   test:
     runs-on: macos-26-intel   # Intel: jobs waited 90 minutes for an Apple silicon Mac and were cancelled. macos-15 has no iPhone simulator for its Xcode
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - run: brew install xcodegen
