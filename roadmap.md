@@ -637,7 +637,6 @@ The earlier gaps have been addressed:
   - Daily reminder (I guess, sure. Duolingo does it and it’s annoying but passive aggressiveness works.)
   - What else can we cram in settings?
   - Make sentence credits a footer note, not a main button.
-- [ ] **Patois**: What’s the deal here
   - It’s just a list of shit to learn
   - We need to spruce up the hi
   - Like Duolingo etc
