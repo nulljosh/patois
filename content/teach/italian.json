@@ -595,6 +595,144 @@
     }
    ],
    "recap": "You can say you have a home, ask why or whether someone is there, and say nothing is like it."
+  },
+  "t5l1": {
+   "intro": "Talk about cars: say you have one, whose it is and that something is wrong with it.",
+   "points": [
+    {
+     "term": "Una macchina",
+     "meaning": "a car",
+     "example": "Ho una macchina.",
+     "example_en": "I have a car.",
+     "note": "Say MAHK-kee-nah. It also means a machine."
+    },
+    {
+     "term": "Quella",
+     "meaning": "that",
+     "example": "Quella macchina è mia.",
+     "example_en": "That car is mine.",
+     "note": "Quella goes with feminine words like macchina."
+    },
+    {
+     "term": "La sua",
+     "meaning": "his, her",
+     "example": "Quella è la sua macchina.",
+     "example_en": "That is his car.",
+     "note": "It matches the car, not the owner, so it can also mean her car."
+    },
+    {
+     "term": "Ha",
+     "meaning": "he has, she has",
+     "example": "Ha una macchina.",
+     "example_en": "She has a car.",
+     "note": "The h is silent."
+    },
+    {
+     "term": "Con",
+     "meaning": "with",
+     "example": "Ho un problema con la mia macchina.",
+     "example_en": "I have a problem with my car."
+    },
+    {
+     "term": "È successo",
+     "meaning": "has happened",
+     "example": "È successo qualcosa alla mia macchina.",
+     "example_en": "Something has happened to my car.",
+     "note": "Qualcosa means something."
+    }
+   ],
+   "recap": "You can say you have a car, say whose car it is and report a problem with it."
+  },
+  "t5l2": {
+   "intro": "Point out your car, compare it with another and say how someone gets to work.",
+   "points": [
+    {
+     "term": "Questa macchina",
+     "meaning": "this car",
+     "example": "Questa macchina è mia.",
+     "example_en": "This car is mine."
+    },
+    {
+     "term": "Vuoi",
+     "meaning": "do you want",
+     "example": "Vuoi una macchina?",
+     "example_en": "Do you want a car?",
+     "note": "Said to a friend. It also means you want."
+    },
+    {
+     "term": "In macchina",
+     "meaning": "by car",
+     "example": "Va al lavoro in macchina.",
+     "example_en": "He goes to work by car.",
+     "note": "Va means he goes or she goes."
+    },
+    {
+     "term": "Più grande di",
+     "meaning": "bigger than",
+     "example": "Questa macchina è più grande di quella.",
+     "example_en": "This car is bigger than that one."
+    },
+    {
+     "term": "Grande come",
+     "meaning": "as big as",
+     "example": "Questa macchina è grande come quella macchina.",
+     "example_en": "This car is as big as that car."
+    },
+    {
+     "term": "Ha due anni",
+     "meaning": "is two years old",
+     "example": "La sua macchina ha due anni.",
+     "example_en": "His car is two years old.",
+     "note": "Italian uses have for age. Word for word: has two years."
+    }
+   ],
+   "recap": "You can say this car is yours, compare two cars and say someone goes by car."
+  },
+  "t5l3": {
+   "intro": "Say what is not yours, where you are and that the car will not start.",
+   "points": [
+    {
+     "term": "Non è",
+     "meaning": "is not",
+     "example": "Questa non è la mia macchina.",
+     "example_en": "This is not my car."
+    },
+    {
+     "term": "La tua",
+     "meaning": "your",
+     "example": "Questa è la tua macchina?",
+     "example_en": "Is this your car?",
+     "note": "Use it with friends."
+    },
+    {
+     "term": "Mi serve",
+     "meaning": "I need",
+     "example": "Mi serve una macchina.",
+     "example_en": "I need a car."
+    },
+    {
+     "term": "Ero",
+     "meaning": "I was",
+     "example": "Ero in macchina.",
+     "example_en": "I was in the car.",
+     "note": "In macchina means in the car as well as by car."
+    },
+    {
+     "term": "Non parte",
+     "meaning": "does not start",
+     "example": "La macchina non parte.",
+     "example_en": "The car doesn't start.",
+     "note": "Partire also means to leave."
+    },
+    {
+     "term": "Non più",
+     "meaning": "no longer",
+     "example": "Non ho più una macchina.",
+     "example_en": "I don't have a car anymore.",
+     "note": "The verb goes in the middle: non ho più."
+    }
+   ],
+   "recap": "You can say a car is not yours, that you were in it and that it will not start."
   }
  },
  "explain": {
@@ -672,6 +810,21 @@
   "italian_t4_3_1": "Ho una casa means I have a home.",
   "italian_t4_3_2": "Io ho una casa: I (io) have (ho) a home (una casa).",
   "italian_t4_3_3": "Lei è a casa? means is she at home? It can also be a polite are you at home?",
-  "italian_t4_3_4": "Perché means why. Ancora means still here."
+  "italian_t4_3_4": "Perché means why. Ancora means still here.",
+  "italian_t5_1_0": "Quella macchina means that car. È sua means it is hers.",
+  "italian_t5_1_1": "La mia means my. Italian keeps la before mia here.",
+  "italian_t5_1_2": "Ho una macchina means I have a car.",
+  "italian_t5_1_3": "Ha una macchina means he has or she has a car.",
+  "italian_t5_1_4": "La sua means his or her, mia means mine and è successo means has happened.",
+  "italian_t5_2_0": "Questa macchina means this car. È mia means it is mine.",
+  "italian_t5_2_1": "Non ho la macchina means I don't have the car.",
+  "italian_t5_2_2": "Vuoi una macchina? asks a friend: do you want a car?",
+  "italian_t5_2_3": "Lo hai trovato sulla tua macchina? means did you find it on your car?",
+  "italian_t5_2_4": "Più grande di means bigger than and grande come means as big as.",
+  "italian_t5_3_0": "Non goes before è to say is not.",
+  "italian_t5_3_1": "Mi serve una macchina means I need a car.",
+  "italian_t5_3_2": "Ero means I was. In macchina means in the car.",
+  "italian_t5_3_3": "Ha una bella macchina means he or she has a nice car.",
+  "italian_t5_3_4": "Non parte means does not start and non più means no longer."
  }
 }
