@@ -25,7 +25,7 @@ jobs:
           xcrun simctl list devices available | tail -40   # wakes the simulators, or the first lookup can find none
           run() { xcodebuild test -project ios/lingo.xcodeproj -scheme 'Lingo-iOS' -destination 'platform=iOS Simulator,name='"$SIM" -resultBundlePath pro.xcresult CODE_SIGN_IDENTITY=- > build.log 2>&1; }
           # Intel simulators sometimes never wake up ("Timed out waiting for AX loaded notification"): try that once more
-          run || { grep -qE "AX loaded notification|Unable to find a device" build.log && rm -rf pro.xcresult && run; } || { grep -E "error:|Test Case.*failed" build.log | sort -u | head -30; tail -20 build.log; exit 1; }
+          run || { grep -qE "AX loaded notification|while loading Accessibility|Unable to find a device" build.log && rm -rf pro.xcresult && run; } || { grep -E "error:|Test Case.*failed" build.log | sort -u | head -30; tail -20 build.log; exit 1; }
           grep -E "Test Case.*(passed|failed)|Executed" build.log | tail -30
       - name: Mac build
         run: xcodebuild build -quiet -project ios/lingo.xcodeproj -scheme 'Lingo-macOS' -destination 'generic/platform=macOS' CODE_SIGNING_ALLOWED=NO
