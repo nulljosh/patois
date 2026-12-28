@@ -464,6 +464,137 @@
     }
    ],
    "recap": "You can ask for more water and say that nobody can live without it."
+  },
+  "t4l1": {
+   "intro": "Talk about home: say you are there, someone was there, or the house is yours.",
+   "points": [
+    {
+     "term": "A casa",
+     "meaning": "at home",
+     "example": "Sono a casa.",
+     "example_en": "I am at home.",
+     "note": "No word for the here: just a casa."
+    },
+    {
+     "term": "Era",
+     "meaning": "he was, she was",
+     "example": "Era a casa.",
+     "example_en": "He was at home."
+    },
+    {
+     "term": "Casa mia",
+     "meaning": "my home",
+     "example": "Questa è casa mia.",
+     "example_en": "This is my home.",
+     "note": "You can also say la mia casa, my house."
+    },
+    {
+     "term": "È mia",
+     "meaning": "is mine",
+     "example": "Questa casa è mia.",
+     "example_en": "This house is mine."
+    },
+    {
+     "term": "Sua",
+     "meaning": "his, her",
+     "example": "Questa è casa sua.",
+     "example_en": "This is his house.",
+     "note": "It can also mean her house, or your house when you are being polite."
+    },
+    {
+     "term": "Ha detto tutto",
+     "meaning": "he told everything",
+     "example": "Ha detto tutto.",
+     "example_en": "He came clean.",
+     "note": "Word for word: he has said everything."
+    }
+   ],
+   "recap": "You can say you are at home, someone was at home, and whose house it is."
+  },
+  "t4l2": {
+   "intro": "Ask if someone is home, and say whose house this is.",
+   "points": [
+    {
+     "term": "La sua casa",
+     "meaning": "your house (polite)",
+     "example": "Questa è la sua casa.",
+     "example_en": "This is your house.",
+     "note": "It can also mean his house or her house."
+    },
+    {
+     "term": "Non tua",
+     "meaning": "not yours",
+     "example": "La casa è mia, non tua.",
+     "example_en": "The house is mine, not yours."
+    },
+    {
+     "term": "Anche te",
+     "meaning": "you too",
+     "example": "Sei a casa anche te?",
+     "example_en": "Are you at home too?",
+     "note": "Anche tu is also common."
+    },
+    {
+     "term": "Stai",
+     "meaning": "you stay, you are",
+     "example": "Stai mai a casa?",
+     "example_en": "Are you ever at home?",
+     "note": "Mai means ever in a question."
+    },
+    {
+     "term": "Qui",
+     "meaning": "here",
+     "example": "La mia casa è qui.",
+     "example_en": "My house is here."
+    },
+    {
+     "term": "In casa",
+     "meaning": "in, at home",
+     "example": "Non è in casa.",
+     "example_en": "He is not in."
+    }
+   ],
+   "recap": "You can say whose house it is and ask a friend if they are at home."
+  },
+  "t4l3": {
+   "intro": "Say you have a home, ask why someone is there and praise your own place.",
+   "points": [
+    {
+     "term": "Ho una casa",
+     "meaning": "I have a home",
+     "example": "Io ho una casa.",
+     "example_en": "I have a home.",
+     "note": "Una means a, for a feminine word."
+    },
+    {
+     "term": "Perché",
+     "meaning": "why",
+     "example": "Perché sei a casa?",
+     "example_en": "Why are you home?",
+     "note": "It also means because."
+    },
+    {
+     "term": "Ancora",
+     "meaning": "still",
+     "example": "Sei ancora a casa?",
+     "example_en": "Are you still at home?",
+     "note": "Ancora can also mean again."
+    },
+    {
+     "term": "Lei è",
+     "meaning": "she is, you are (polite)",
+     "example": "Lei è a casa?",
+     "example_en": "Is she at home?"
+    },
+    {
+     "term": "Niente è come",
+     "meaning": "nothing is like",
+     "example": "Niente è come casa tua.",
+     "example_en": "There's no place like home.",
+     "note": "Word for word: nothing is like your home."
+    }
+   ],
+   "recap": "You can say you have a home, ask why or whether someone is there, and say nothing is like it."
   }
  },
  "explain": {
@@ -526,6 +657,21 @@
   "italian_t3_3_1": "Non hanno means they do not have.",
   "italian_t3_3_2": "Altra acqua means more water.",
   "italian_t3_3_3": "Hai bisogno di means do you need, said to a friend.",
-  "italian_t3_3_4": "Senza means without and vivere means to live."
+  "italian_t3_3_4": "Senza means without and vivere means to live.",
+  "italian_t4_1_0": "Ha detto tutto means he told everything, so he came clean.",
+  "italian_t4_1_1": "Sono a casa means I am at home.",
+  "italian_t4_1_2": "Era means he was or she was. A casa means at home.",
+  "italian_t4_1_3": "Questa casa è mia means this house is mine.",
+  "italian_t4_1_4": "Casa mia and la mia casa both mean my house. Casa sua means his house.",
+  "italian_t4_2_0": "La sua casa can mean your house when you are being polite.",
+  "italian_t4_2_1": "Sei a casa anche te? asks a friend: are you at home too?",
+  "italian_t4_2_2": "Mia means mine and tua means yours.",
+  "italian_t4_2_3": "Stai mai a casa? means are you ever at home?",
+  "italian_t4_2_4": "Lui è a casa means he is at home. Non è in casa means he is not in.",
+  "italian_t4_3_0": "Niente è come casa tua: nothing is like your home.",
+  "italian_t4_3_1": "Ho una casa means I have a home.",
+  "italian_t4_3_2": "Io ho una casa: I (io) have (ho) a home (una casa).",
+  "italian_t4_3_3": "Lei è a casa? means is she at home? It can also be a polite are you at home?",
+  "italian_t4_3_4": "Perché means why. Ancora means still here."
  }
 }
