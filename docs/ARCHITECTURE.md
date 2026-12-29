@@ -186,7 +186,7 @@ A gamified language and skills learning app featuring 12 languages plus math, sc
 
 **Service worker cache evicts by version**: `CACHE_VERSION` in `sw.js` controls cache eviction. Bump it to force a cache clear.
 
-**No book content**: a previous `books` category in catalog.json was removed 2026-08-30 because Apple rejected the app for having book summaries (now Bookrank's product). Categories are now explicit in `CatalogView.categoryOrder` rather than sorted alphabetically.
+**No book content**: a previous `books` category in catalog.json was removed 2026-08-30 because Apple rejected the app for having book summaries (now Kernel's product). Categories are now explicit in `CatalogView.categoryOrder` rather than sorted alphabetically.
 
 **Daily reminder is local only**: UserNotifications, no push backend. Permission is asked after the first completed lesson. Reschedules to tomorrow after every lesson (so a day with a lesson never gets nagged).
 
