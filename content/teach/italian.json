@@ -733,6 +733,125 @@
     }
    ],
    "recap": "You can say a car is not yours, that you were in it and that it will not start."
+  },
+  "t6l1": {
+   "intro": "Ask what time it is and say the hour.",
+   "points": [
+    {
+     "term": "Che ora è?",
+     "meaning": "what time is it?",
+     "example": "Scusa, che ora è?",
+     "example_en": "Excuse me, what time is it?",
+     "note": "Ora means hour or time. It also means now."
+    },
+    {
+     "term": "Sono le",
+     "meaning": "it is (for the hour)",
+     "example": "Sono le sei.",
+     "example_en": "It's six o'clock.",
+     "note": "Use it for every hour except one o'clock, which is è l'una."
+    },
+    {
+     "term": "A che ora",
+     "meaning": "at what time",
+     "example": "A che ora va?",
+     "example_en": "At what time is she going?"
+    },
+    {
+     "term": "Non so",
+     "meaning": "I don't know",
+     "example": "Non so che ora è.",
+     "example_en": "I don't know what time it is."
+    },
+    {
+     "term": "Ti va bene",
+     "meaning": "is good for you",
+     "example": "Che ora ti va bene?",
+     "example_en": "What time is good for you?",
+     "note": "Said to a friend."
+    }
+   ],
+   "recap": "You can ask the time, say the hour and ask what time suits a friend."
+  },
+  "t6l2": {
+   "intro": "Say that it is time to do something.",
+   "points": [
+    {
+     "term": "È ora di",
+     "meaning": "it is time to",
+     "example": "È ora di andare.",
+     "example_en": "It is time to go.",
+     "note": "After di, use the plain form of the verb, such as andare, to go."
+    },
+    {
+     "term": "Fare",
+     "meaning": "to do, to make",
+     "example": "È ora di fare qualcosa.",
+     "example_en": "It's time to do something."
+    },
+    {
+     "term": "Dire",
+     "meaning": "to say",
+     "example": "È ora di dire OK.",
+     "example_en": "It's time to say OK."
+    },
+    {
+     "term": "Proprio",
+     "meaning": "really",
+     "example": "È proprio ora di andare!",
+     "example_en": "It's high time to get going!"
+    },
+    {
+     "term": "La tua ora",
+     "meaning": "your time",
+     "example": "Questa è la tua ora!",
+     "example_en": "This is your time!"
+    },
+    {
+     "term": "Sono le due",
+     "meaning": "it's two o'clock",
+     "example": "Sì, sono le due.",
+     "example_en": "Yes, it's two o'clock."
+    }
+   ],
+   "recap": "You can say it is time to go, do or say something, and tell someone it is two o'clock."
+  },
+  "t6l3": {
+   "intro": "Say whether you have time.",
+   "points": [
+    {
+     "term": "Tempo",
+     "meaning": "time",
+     "example": "Ho tempo.",
+     "example_en": "I have time.",
+     "note": "Tempo is time you can spend. Ora is the time on the clock. Tempo also means weather."
+    },
+    {
+     "term": "Non ho",
+     "meaning": "I don't have",
+     "example": "Non ho tempo per te.",
+     "example_en": "I don't have time for you."
+    },
+    {
+     "term": "Molto tempo",
+     "meaning": "a lot of time",
+     "example": "Abbiamo molto tempo.",
+     "example_en": "We've got plenty of time."
+    },
+    {
+     "term": "Non abbiamo",
+     "meaning": "we don't have",
+     "example": "Non abbiamo tempo.",
+     "example_en": "We don't have time."
+    },
+    {
+     "term": "Se",
+     "meaning": "if",
+     "example": "Non so se ho tempo.",
+     "example_en": "I don't know if I have the time."
+    }
+   ],
+   "recap": "You can say you have time, have none or are not sure."
   }
  },
  "explain": {
@@ -825,6 +944,21 @@
   "italian_t5_3_1": "Mi serve una macchina means I need a car.",
   "italian_t5_3_2": "Ero means I was. In macchina means in the car.",
   "italian_t5_3_3": "Ha una bella macchina means he or she has a nice car.",
-  "italian_t5_3_4": "Non parte means does not start and non più means no longer."
+  "italian_t5_3_4": "Non parte means does not start and non più means no longer.",
+  "italian_t6_1_0": "Sono le sei means it's six o'clock.",
+  "italian_t6_1_1": "Non so che ora è means I don't know what time it is.",
+  "italian_t6_1_2": "Che ora è asks the time. The second ora means now.",
+  "italian_t6_1_3": "A che ora? means at what time?",
+  "italian_t6_1_4": "Che ora asks what time. A che ora asks at what time.",
+  "italian_t6_2_0": "Questa è la tua ora means this is your time.",
+  "italian_t6_2_1": "È ora di means it is time to.",
+  "italian_t6_2_2": "Sono le due means it's two o'clock.",
+  "italian_t6_2_3": "È ora di dire OK means it's time to say OK.",
+  "italian_t6_2_4": "È ora di andare means it is time to go. Proprio makes it stronger.",
+  "italian_t6_3_0": "Non so se means I don't know if.",
+  "italian_t6_3_1": "Non ho tempo per te means I don't have time for you.",
+  "italian_t6_3_2": "Non abbiamo tempo means we don't have time.",
+  "italian_t6_3_3": "Non ho molto tempo ora means I don't have much time now.",
+  "italian_t6_3_4": "Ho is I have and abbiamo is we have. Molto tempo is a lot of time."
  }
 }
