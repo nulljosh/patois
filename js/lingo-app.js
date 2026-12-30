@@ -412,6 +412,7 @@ async function hydrateFromDb(uid) {
     await refreshPro();
     if (prog) {
         localStorage.setItem(PROGRESS_KEY, JSON.stringify({
+            ...loadProgress(),   // streak freezes and the weekly goal live only here
             xp: prog.xp, streak: prog.streak, hearts: prog.hearts,
             completed_subjects: prog.completed_subjects,
             lessons_completed: prog.lessons_completed,
@@ -442,7 +443,7 @@ function migrateLessonsCompleted(lessonsCompleted) {
     const migrated = {};
     Object.entries(lessonsCompleted || {}).forEach(([key, value]) => {
         if (!value) return;
-        const slash = key.indexOf('/');
+        const slash = key.search(/[:/]/);   // "course:lesson" is how the account and the iPhone app keep it
         if (slash === -1) {
             // Already nested: { subjectId: { lessonId: true, ... } }
             migrated[key] = { ...(migrated[key] || {}), ...value };
@@ -950,7 +951,10 @@ function renderProfilePanel() {
             localStorage.removeItem(PROGRESS_KEY);
             localStorage.removeItem(SRS_KEY);
             if (currentUser) {
-                await sb.from('lingo_progress').upsert({ id: currentUser.id, ...DEFAULT_PROGRESS, srs: {} });
+                // A save only ever adds, so a reset deletes the row first. The three local-only fields are not columns.
+                const { streak_freezes, weekly_xp, week_start, ...zero } = DEFAULT_PROGRESS;
+                await sb.from('lingo_progress').delete().eq('id', currentUser.id);
+                await sb.from('lingo_progress').upsert({ id: currentUser.id, ...zero, srs: {} });
             }
             gameState.xp = 0;
             gameState.streak = 0;
