@@ -13,6 +13,7 @@ final class ContentStore {
     init() {
         progress = ContentStore.loadProgress(key: progressKey)
         catalog = ContentStore.loadJSON("catalog", as: Catalog.self)
+        sendToWatch()
         Task { await syncFromCloud() }
     }
 
@@ -47,7 +48,10 @@ final class ContentStore {
     func recordAnswer(correct: Bool, exerciseId: String, lessonId: String, subjectId: String = "", exercise: Exercise? = nil) {
         if correct { progress.xp += 10 } else if !isPro { progress.hearts = max(0, progress.hearts - 1) }
         updateSrs(exerciseId, correct: correct)
-        if let exercise { updateWords(subjectId, exercise, correct: correct) }
+        if let exercise {
+            updateWords(subjectId, exercise, correct: correct)
+            updateMissed(exercise, correct: correct)
+        }
         save()
     }
 
@@ -69,6 +73,27 @@ final class ContentStore {
         }
         all[subjectId] = subject
         UserDefaults.standard.set(all, forKey: ContentStore.wordsKey)
+    }
+
+    /// The questions last answered wrong, newest first, for the watch's review cards. A right answer takes one off.
+    private static let missedKey = "lingo.missed"
+
+    private var missed: [WatchSnapshot.Card] {
+        guard let data = UserDefaults.standard.data(forKey: ContentStore.missedKey) else { return [] }
+        return (try? JSONDecoder().decode([WatchSnapshot.Card].self, from: data)) ?? []
+    }
+
+    private func updateMissed(_ exercise: Exercise, correct: Bool) {
+        guard !exercise.question.isEmpty, !exercise.answer.isEmpty else { return }
+        var cards = missed.filter { $0.question != exercise.question }
+        if !correct { cards.insert(.init(question: exercise.question, answer: exercise.answer), at: 0) }
+        UserDefaults.standard.set(try? JSONEncoder().encode(Array(cards.prefix(20))), forKey: ContentStore.missedKey)
+    }
+
+    private func sendToWatch() {
+        #if os(iOS)
+        WatchLink.shared.send(WatchSnapshot(streak: progress.streak, xp: progress.xp, hearts: progress.hearts, due: dueCount, cards: missed))
+        #endif
     }
 
     /// Web parity: `LESSON_PASS_RATIO` / `lessonPassed` in js/lingo-app.js.
@@ -151,6 +176,7 @@ final class ContentStore {
             shared.set(snap.xp, forKey: "widget.xp")
         }
         WidgetCenter.shared.reloadAllTimelines()
+        sendToWatch()
 
         Task {
             guard let session = await AuthStore.currentSession() else { return }
