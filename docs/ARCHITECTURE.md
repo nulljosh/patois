@@ -1,6 +1,6 @@
 # Architecture
 
-A gamified language and skills learning app featuring 12 languages plus math, science, programming, and BC curriculum content. Spaced-repetition exercises, daily streaks, and XP-based progression. Runs on web (PWA), iOS, macOS, and Android (Kotlin Multiplatform). Progress syncs via Supabase for signed-in users.
+A gamified language and skills learning app featuring 16 languages plus math, science, programming, and BC curriculum content. Spaced-repetition exercises, daily streaks, and XP-based progression. Runs on web (PWA), iOS, macOS, and Android (Kotlin Multiplatform). Progress syncs via Supabase for signed-in users.
 
 ## How it runs
 
@@ -45,7 +45,6 @@ A gamified language and skills learning app featuring 12 languages plus math, sc
 |---|---|
 | `scripts/build-language-course.mjs` | Generates language packs from Tatoeba/OpenSubtitles, appends with `t` prefix (safe to re-run) |
 | `scripts/fieldbook-course.py` | Builds fieldbook.json (science/math domain reference) from ../fieldbook source |
-| `scripts/import-pwnlingo-exercises.mjs` | Imports Duolingo exercise captures from sibling pwnlingo repo into new Patois course files |
 | `scripts/make-appicon.sh` | Renders icon.svg to all iOS app icon sizes (do not hand-export) |
 | `scripts/deploy.sh` | Publishes web + content to Cloudflare Pages (run manually, project not git-connected) |
 

@@ -16,6 +16,7 @@ lexly/tonchi.jaybulb.com (aliases), the `lexly` URL scheme, and storage keys (`l
 
 ## Content rules
 
+- Never add Duolingo exercises or any other scraped course content, from Duke, Surf or anywhere. It was removed twice (2026-10-05, 2026-12-31). Original and open-licensed content only.
 - Exercise types and their fields: `translation`/`mathChoice`/`cloze` use `choices`, `sentence` uses `words`,
   `listening` uses `audio`, `match` uses `pairs`, `math` is free entry, `chess` uses `choices` plus a `fen` drawn as a board (web, iOS/macOS and the Compose app all draw it). **Every type must render on web and iOS.**
   `node tools/validate-catalog.js` guards this; keep it in sync when adding a type.
