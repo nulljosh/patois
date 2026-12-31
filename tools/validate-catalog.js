@@ -104,6 +104,7 @@ for (const [catId, category] of Object.entries(catalog.categories)) {
     }
     check(Array.isArray(pack.units), `${catId}/${subject.id}: pack missing units array`);
     for (const unit of pack.units || []) {
+      check(!/^(duke|pw)\d/.test(unit.id), `${catId}/${subject.id}/${unit.id}: scraped Duolingo unit, original or open-licensed content only`);
       // Optional teaching fields. Both renderers read them, so both shapes are guarded.
       if (unit.tip !== undefined) {
         check(typeof unit.tip === 'string' && unit.tip.trim().length > 0,

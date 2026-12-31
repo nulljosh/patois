@@ -558,7 +558,7 @@ cannot ship under that name regardless of the auth fix.
 - [ ] Copy more features from Brilliant and Duolingo (interactive problem cards, streaks, leagues, hearts/lives, daily goals), audit which are missing.
 
 ## Braindump 2026-08-19
-- [ ] Scan/copy as much Duolingo content as possible, usage and session by session. Source state: math mostly done, language ~1/3 done, English perfect, a few other languages at level 10-15/100. User is done with Duolingo; port the content into Lexly.
+- Dropped 2026-12-31: copying Duolingo content. All of it was removed; do not add it back.
 
 ## Ingested 2026-08-22
 - **CLOSED 2026-08-25** (superseded, submission a91ea668 is COMPLETE; the record moved on to 1.1.4, which was rejected for an unrelated reason (China publishing permit) and has since been fixed and resubmitted as c7a51dfe). Was: **Lexly Mac rejection, Guideline 2.1(a) App Completeness** (submission a91ea668-bb56-4a31-b722-d7c58782777c, reviewed 2026-08-20, MacBook Pro 14" M4 / macOS 26.6.2, v1.1.3 build 202608141030). "We were unable to bypass the keychain request to access the app." The Mac build throws a blocking keychain prompt the reviewer cannot get past. Make keychain access optional / non-blocking at launch, or provide a path into the app that does not require it.
@@ -667,4 +667,4 @@ The earlier gaps have been addressed:
 ## Ingested 2026-12-07
 
 ## Ingested 2026-12-17
-- [ ] (Note "Duke") Ingest the Duolingo math content Duke works through. Duke finishes the math first; see `duke/roadmap.md`.
+- Dropped 2026-12-31: copying Duolingo content. All of it was removed; do not add it back.
