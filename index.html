@@ -4,112 +4,179 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#2E6FC2">
+<meta name="apple-itunes-app" content="app-id=6783501611">
 <title>Patois: learn the way people really talk</title>
-<meta name="description" content="Short lessons in 18 languages and 110 other courses. Hear it, say it, keep your streak. Free on iPhone, Mac and the web.">
-<meta property="og:title" content="Patois">
-<meta property="og:description" content="Learn the way people really talk. Free on iPhone, Mac and the web.">
-<meta property="og:image" content="https://patois.jaybulb.com/assets/og-image.jpg?v=2">
+<meta name="description" content="Five-minute lessons. 39 languages and 110 other courses on the web, free. Also on iPhone and Mac.">
+<link rel="canonical" href="https://patois.jaybulb.com/">
+<meta property="og:title" content="Patois: learn the way people really talk">
+<meta property="og:description" content="Five-minute lessons in 39 languages and 110 other courses. Free.">
+<meta property="og:url" content="https://patois.jaybulb.com/">
+<meta property="og:image" content="https://patois.jaybulb.com/assets/og-image.jpg?v=3">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/pat.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
-<link rel="stylesheet" href="/assets/tokens.css">
-<link rel="stylesheet" href="/assets/landing.css">
-<style>
-.stage iframe{display:block;position:relative;width:100%;max-width:420px;margin:0 auto;height:min(78svh,760px);border:0;border-radius:28px;background:#fff}
-.tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:24px}
-.tags span{padding:8px 16px;border-radius:999px;border:1px solid var(--line);font-size:15px}
-.faq{max-width:640px;margin:24px auto 0;text-align:left}
-.faq details{border-top:1px solid var(--line);padding:16px 0}
-.faq summary{cursor:pointer;font-weight:600}
-.faq p{color:var(--sub);margin:8px 0 0}
-</style>
-<script src="/assets/landing.js" defer></script>
+<link rel="stylesheet" href="/assets/tokens.css?v=3">
+<link rel="stylesheet" href="/assets/landing.css?v=3">
+<script src="/assets/landing.js?v=3" defer></script>
+<script src="/assets/footer-band.js?v=1" defer></script>
 </head>
 <body>
+<a class="skip" href="#try">Skip to the lesson</a>
 
-<header class="nav" aria-label="Site">
-  <nav class="nav-links" aria-label="Main">
-    <a href="#features">Why it works</a>
-    <a href="#courses">Courses</a>
-  </nav>
-  <a class="nav-brand" href="#top" aria-label="Patois home"><img src="/assets/pat.svg" alt="" width="28" height="28"><span>Patois</span></a>
-  <div class="nav-end">
-    <a class="nav-get" href="/app/">Web</a>
-    <a class="btn btn-solid" href="https://apps.apple.com/app/id6783501611">Get the app</a>
+<nav class="nav" aria-label="Patois">
+  <div class="pill">
+    <a class="brand" href="#top"><img src="/assets/pat.svg" alt="" width="28" height="28">Patois</a>
+    <a class="link" href="#how">How it works</a>
+    <a class="link" href="#screens">Screens</a>
+    <a class="link" href="#courses">Courses</a>
+    <a class="get" href="https://apps.apple.com/app/id6783501611">Get the app</a>
+  </div>
+</nav>
+
+<main id="top">
+<header class="hero">
+  <div class="bubbles" role="group" aria-label="Hear hello">
+    <button type="button" lang="es-ES">¡Hola!</button>
+    <button type="button" lang="fr-FR">Salut !</button>
+    <button type="button" lang="ja-JP">こんにちは</button>
+    <button type="button" lang="ko-KR">안녕</button>
+    <button type="button" lang="it-IT">Ciao!</button>
+    <button type="button" lang="ru-RU">Привет</button>
+    <button type="button" lang="hi-IN">नमस्ते</button>
+  </div>
+  <div class="hero-in">
+    <div class="hero-copy">
+      <h1>Learn the<br>way people<br><em>really talk.</em></h1>
+      <p class="lead">Five minutes a day. 39 languages, and 110 other courses.</p>
+      <div class="cta">
+        <a class="btn btn-white" href="https://apps.apple.com/app/id6783501611">Download on the App Store</a>
+        <a class="btn btn-clear" href="/app/">Open on the web</a>
+      </div>
+      <p class="fine">Free on iPhone, Mac and the web. New courses land on the web first.</p>
+    </div>
+
+    <!-- A real five-question lesson, taken from content/courses. The first question is written out so it reads without JavaScript. -->
+    <div class="play" id="try">
+      <p class="say" id="say" aria-live="polite">Try one.</p>
+      <svg class="pat" id="pat" viewBox="150 40 750 990" aria-hidden="true">
+        <path d="M250 820C200 900 190 960 200 1010C260 980 320 920 340 840Z" fill="#F2493E"/>
+        <path d="M250 520C190 640 210 800 340 880C460 940 600 900 660 780C700 700 680 600 640 540Z" fill="#FFC53D"/>
+        <path d="M330 640C280 720 320 830 420 860C520 880 590 820 600 740C520 760 400 740 330 640Z" fill="#2A74D6"/>
+        <path d="M390 800C440 830 520 840 580 790" fill="none" stroke="#7FC0FF" stroke-width="18" stroke-linecap="round"/>
+        <circle cx="470" cy="400" r="260" fill="#F2493E"/>
+        <path d="M300 250C250 160 290 90 340 80C360 150 350 210 300 250Z" fill="#D63329"/>
+        <path d="M370 200C350 110 400 60 450 50C470 120 450 190 370 200Z" fill="#D63329"/>
+        <circle cx="570" cy="410" r="112" fill="#FFFFFF"/>
+        <g class="eye"><circle cx="586" cy="408" r="48" fill="#14305E"/><circle cx="602" cy="392" r="16" fill="#fff"/></g>
+        <path class="jaw" d="M700 548C752 570 772 610 770 670C730 640 690 600 680 560Z" fill="#2B2B33"/>
+        <path d="M650 300C800 280 900 380 880 510C868 590 820 640 770 670C772 610 752 570 700 548C706 460 690 370 650 300Z" fill="#FFE29A"/>
+        <path d="M780 470C800 470 812 456 812 440" fill="none" stroke="#E5B85A" stroke-width="10" stroke-linecap="round"/>
+      </svg>
+      <div class="lesson">
+        <div class="l-top">
+          <div class="bar"><i id="bar"></i></div>
+          <div class="hearts" id="hearts" role="img" aria-label="5 hearts left"></div>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="Pick a course"></div>
+        <div id="board">
+          <p class="ask" id="ask">Say it in Spanish</p>
+          <p class="word" id="word">Thank you</p>
+          <div class="choices" id="choices">
+            <button type="button">Por favor</button><button type="button">Gracias</button><button type="button">De nada</button><button type="button">Perdón</button>
+          </div>
+          <div class="verdict" id="verdict" role="status" hidden>
+            <div><b id="vhead"></b><span id="vtext"></span></div>
+            <button type="button" class="hear" id="hear" aria-label="Hear it"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9Zm12-.5a5 5 0 0 1 0 7M18.500 6a8.500 8.500 0 0 1 0 12"/></svg></button>
+          </div>
+          <button type="button" class="check" id="check" disabled>Check</button>
+        </div>
+      </div>
+    </div>
   </div>
 </header>
 
-<main id="top">
-<section class="hero" id="hero">
-  <div class="wrap center hero-copy">
-    <p class="label">Pat the parrot repeats after you</p>
-    <h1>Learn the way people really talk.</h1>
-    <p class="lead">Short lessons in 18 languages and 110 other courses. Hear it, say it, keep your streak.</p>
-    <div class="cta">
-      <a class="btn btn-solid" href="https://apps.apple.com/app/id6783501611">Download on the App Store</a>
-      <a class="btn btn-ghost" href="/app/">Open on the web</a>
-    </div>
-    <p class="fine">Free on iPhone, Mac and the web.</p>
+<section class="sec" id="how">
+  <h2 class="reveal">Short lessons that stick.</h2>
+  <div class="tiles">
+    <article class="tile reveal">
+      <div class="art art-words" aria-hidden="true"><span>Hola</span><span>Hello</span></div>
+      <h3>Words first</h3><p>Read them, then get quizzed.</p>
+    </article>
+    <article class="tile reveal">
+      <div class="art art-hear" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <h3>Hear it</h3><p>Slow or normal speed.</p>
+    </article>
+    <article class="tile reveal">
+      <div class="art art-again" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M38 24a14 14 0 1 1-4.500-10.300M35 5v10H25"/></svg></div>
+      <h3>Misses come back</h3><p>Once more, at the end.</p>
+    </article>
+    <article class="tile reveal">
+      <div class="art art-streak" aria-hidden="true"><i>M</i><i>T</i><i>W</i><i>T</i><i>F</i><i>S</i><i>S</i></div>
+      <h3>Keep a streak</h3><p>XP for every right answer.</p>
+    </article>
   </div>
-
-  <!-- The real thing behind the copy: lessons from the course files answering themselves. Decoration only. -->
-  <div class="hero-bg" aria-hidden="true" inert><div class="lwall" id="lwall"></div></div>
 </section>
 
-<section class="band" id="features">
-  <div class="band-head">
-    <div class="band-copy reveal">
-      <p class="label">Why it works</p>
-      <h2>Built to be finished</h2>
-      <p>Patois is the way a place really talks at home, not the textbook version. That is how the lessons are written.</p>
+<section class="screens" id="screens">
+  <h2 class="reveal">The real thing.</h2>
+  <div class="reel">
+    <div class="track" data-loop>
+      <figure><img src="/assets/shots/languages.jpg" width="660" height="1434" alt="Choosing a language in Patois on iPhone" loading="lazy"><figcaption>Pick a language</figcaption></figure>
+      <figure><img src="/assets/shots/course.jpg" width="660" height="1434" alt="The lessons in the Spanish course" loading="lazy"><figcaption>Pick a lesson</figcaption></figure>
+      <figure><img src="/assets/shots/lesson.jpg" width="660" height="1434" alt="A lesson: tap the matching pairs" loading="lazy"><figcaption>Match the pairs</figcaption></figure>
+      <figure><img src="/assets/shots/math.jpg" width="660" height="1434" alt="The math courses, from arithmetic to logic" loading="lazy"><figcaption>Or do math</figcaption></figure>
     </div>
-  </div>
-  <div class="cells">
-    <article class="cell reveal"><p class="label">Teach</p><h3>Teach first</h3><p>Every lesson opens with the words, then quizzes you on them. A miss comes back once at the end.</p></article>
-    <article class="cell reveal"><p class="label">Listen</p><h3>Hear it</h3><p>Tap to hear each phrase, slow or normal, and type what you hear.</p></article>
-    <article class="cell reveal"><p class="label">Streak</p><h3>Keep going</h3><p>XP for every right answer, a daily streak, and hearts that make you slow down.</p></article>
   </div>
 </section>
 
 <section class="sec" id="courses">
-  <div class="wrap center">
-    <p class="label reveal">149 courses</p>
-    <h2 class="reveal">Spanish to Hindi, then code</h2>
-    <p class="body reveal">Then computer science, engineering, math, science and BC Grade 12.</p>
-    <div class="tags reveal"><span>Spanish</span><span>French</span><span>German</span><span>Italian</span><span>Portuguese</span><span>Japanese</span><span>Chinese</span><span>Korean</span><span>Russian</span><span>Arabic</span><span>Hindi</span><span>Dutch</span><span>Python</span><span>Swift</span><span>Calculus</span><span>Physics</span><span>Chess</span></div>
+  <h2 class="reveal">149 courses.</h2>
+  <p class="sub reveal">Spanish to Zulu, then code, math and science.</p>
+  <ul class="cats">
+    <li class="reveal"><a href="/app/"><i aria-hidden="true">Aa</i><b>Languages</b><em>39</em><small>Spanish, French, Japanese</small></a></li>
+    <li class="reveal"><a href="/app/"><i aria-hidden="true">{ }</i><b>Programming</b><em>32</em><small>Python, Swift, Rust</small></a></li>
+    <li class="reveal"><a href="/app/"><i aria-hidden="true">01</i><b>Computer science</b><em>19</em><small>Databases, networks, AI</small></a></li>
+    <li class="reveal"><a href="/app/"><i aria-hidden="true">Ω</i><b>Engineering</b><em>24</em><small>Circuits, chips, sensors</small></a></li>
+    <li class="reveal"><a href="/app/"><i aria-hidden="true">π</i><b>Math</b><em>11</em><small>Arithmetic to calculus</small></a></li>
+    <li class="reveal"><a href="/app/"><i aria-hidden="true">H₂O</i><b>Science</b><em>9</em><small>Physics, biology, astronomy</small></a></li>
+    <li class="reveal"><a href="/app/"><i aria-hidden="true">12</i><b>School</b><em>6</em><small>BC Grade 11 and 12, AP</small></a></li>
+    <li class="reveal"><a href="/app/"><i aria-hidden="true">&#9822;&#xFE0E;</i><b>Skills</b><em>11</em><small>Chess, music, money</small></a></li>
+  </ul>
+  <div class="ribbon" aria-label="All 39 languages">
+    <div class="track" data-loop><span>Spanish</span><span>French</span><span>German</span><span>Italian</span><span>Portuguese</span><span>Japanese</span><span>Chinese</span><span>Korean</span><span>Russian</span><span>Arabic</span><span>Hindi</span><span>Dutch</span><span>Klingon</span><span>Yiddish</span><span>Polish</span><span>Greek</span><span>Turkish</span><span>Swedish</span><span>Czech</span><span>Welsh</span></div>
+    <div class="track back" data-loop><span>Danish</span><span>Esperanto</span><span>Finnish</span><span>Irish</span><span>Scottish Gaelic</span><span>Guarani</span><span>Hebrew</span><span>Haitian Creole</span><span>Hungarian</span><span>Hawaiian</span><span>Indonesian</span><span>Latin</span><span>Navajo</span><span>Romanian</span><span>Swahili</span><span>Tagalog</span><span>Ukrainian</span><span>Vietnamese</span><span>Zulu</span></div>
   </div>
 </section>
 
-<section class="sec plats" id="get">
-  <div class="wrap center">
-    <p class="label reveal">Get it</p>
-    <h2 class="reveal">Yours everywhere</h2>
-    <p class="body reveal">Sign in to sync, or just start. No account needed on the apps.</p>
-    <div class="plat-row">
-      <div class="reveal"><small>iOS and macOS</small><b>iPhone and Mac</b><p>Free on the App Store.</p><a class="btn btn-solid" href="https://apps.apple.com/app/id6783501611">App Store</a></div>
-      <div class="reveal"><small>Any browser</small><b>Web</b><p>Sign in with email, Apple or Google.</p><a class="btn btn-ghost" href="/app/">Open</a></div>
-    </div>
-    <div class="faq reveal">
-      <details><summary>Is it free?</summary><p>Yes. An account keeps your streak, XP and review queue in sync across devices.</p></details>
-      <details><summary>Who is Pat?</summary><p>A scarlet macaw. Parrots learn by repeating what they hear, and so do you.</p></details>
-    </div>
-  </div>
+<section class="sec faq" id="faq">
+  <h2 class="reveal">Questions.</h2>
+  <details><summary>Is it free?</summary><p>Yes. Every lesson is free.</p></details>
+  <details><summary>Do I need an account?</summary><p>Not on iPhone or Mac. On the web you sign in with email, Apple or Google, so your streak follows you.</p></details>
+  <details><summary>What does Patois mean?</summary><p>The way a place really talks at home, not the textbook version.</p></details>
+  <details><summary>Who is Pat?</summary><p>A scarlet macaw. Parrots learn by repeating what they hear, and so do you.</p></details>
 </section>
 </main>
 
 <footer class="foot" id="footer">
-  <div class="foot-top">
-    <div class="foot-brand"><img src="/assets/pat.svg" alt="" width="40" height="40"><b>Patois</b><p>Learn the way people really talk.</p></div>
-    <nav class="foot-cols" aria-label="Footer">
-      <div><p class="label">Patois</p><a href="https://apps.apple.com/app/id6783501611">App Store</a><a href="/app/">Web app</a><a href="#courses">Courses</a></div>
-      <div><p class="label">Help</p><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="https://github.com/nulljosh/patois">GitHub</a></div>
-      <div><p class="label">More</p><a href="mailto:info@jaybulb.com?subject=Patois">Feedback</a><a href="https://jaybulb.com">More apps</a><a href="#top">Back to top</a></div>
-    </nav>
+  <div class="story">
+    <img src="/assets/pat.svg" alt="" width="128" height="128" loading="lazy">
+    <div>
+      <h2>Say something new today.</h2>
+      <div class="cta">
+        <a class="btn btn-solid" href="https://apps.apple.com/app/id6783501611">Download on the App Store</a>
+        <a class="btn btn-ghost" href="/app/">Open on the web</a>
+      </div>
+    </div>
   </div>
+  <nav class="dir" aria-label="Footer">
+    <div><h3>Patois</h3><a href="https://apps.apple.com/app/id6783501611">App Store</a><a href="/app/">Web app</a><a href="#courses">Courses</a></div>
+    <div><h3>Help</h3><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="mailto:info@jaybulb.com?subject=Patois">Feedback</a></div>
+    <div><h3>Source</h3><a href="https://github.com/nulljosh/patois">GitHub</a><a href="https://github.com/nulljosh/patois/blob/main/roadmap.md">Roadmap</a><a href="https://github.com/nulljosh/patois/blob/main/ATTRIBUTION.md">Attribution</a></div>
+    <div><h3>More</h3><a href="https://jaybulb.com">More apps</a><a href="#top">Back to top</a></div>
+  </nav>
   <p class="legal">&copy; 2026 Joshua Trommel &middot; Sentences from Tatoeba (CC BY 2.0 FR) &middot; Chess puzzles from Lichess (CC0)</p>
-  <canvas class="footer-scene" aria-hidden="true"></canvas>
+  <div class="word-band" aria-hidden="true"><canvas></canvas></div>
 </footer>
-<script src="/assets/footer-scene.js" defer></script>
 </body>
 </html>

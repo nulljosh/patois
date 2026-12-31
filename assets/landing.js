@@ -1,79 +1,165 @@
-// Landing behaviour: fade-up on scroll, and the drifting wall of diff cards behind the issue. Nothing here is needed to read the page.
+// Patois landing: the playable lesson, the voice, the drifting rows and fade-up on scroll.
 (function () {
   document.documentElement.classList.add('js');
-  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function ready(fn) { if (document.readyState !== 'loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
-  ready(function () {
-    // the wall: columns of the small diffs tripwire actually files
-    var diffs = [['customer_id', 'customer'], ['legacy_id', 'external_id'], ['DELETE /v1/charges', 3], ['webhook_secret?', 'webhook_secret'],
-      ['GET /v2/messages', 1], ['amount_cents', 'amount'], ['Bearer {token}', 'ApiKey {token}'], ['POST /v1/refunds', 2],
-      ['currency?', 'currency'], ['rate_limit_remaining', 'x-ratelimit-remaining'], ['GET /users/{id}', 4], ['card.brand', 'card.network']];
-    function tile(d) {
-      return typeof d[1] === 'number'
-        ? '<div class="wtile">' + d[0] + '<br>&minus; gone, ' + d[1] + ' file' + (d[1] === 1 ? '' : 's') + '</div>'
-        : '<div class="wtile">&minus; ' + d[0] + '<br>+ ' + d[1] + '</div>';
-    }
-    document.querySelectorAll('.wall').forEach(function (host) {
-      var cols = Math.max(3, Math.min(8, Math.round(host.offsetWidth / 170)));
-      for (var c = 0; c < cols; c++) {
-        var items = '';
-        for (var i = 0; i < 7; i++) items += tile(diffs[(c * 5 + i) % diffs.length]);
-        var col = document.createElement('div');
-        col.className = 'wall-col' + (c % 2 ? ' down' : '');
-        col.style.setProperty('--dur', (60 + c * 9) + 's');
-        col.innerHTML = items + items; // doubled so the loop is seamless
-        host.appendChild(col);
-      }
-    });
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (id) { return document.getElementById(id); };
+  var pat = $('pat'), say = $('say'), quiet;
 
-    var items = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
-    if (still || !('IntersectionObserver' in window)) { items.forEach(function (e) { e.classList.add('in'); }); return; }
+  // Pat's bill moves while a voice is talking.
+  function speak(text, lang) {
+    function stop() { clearTimeout(quiet); pat.classList.remove('talk'); }
+    pat.classList.add('talk');
+    clearTimeout(quiet); quiet = setTimeout(stop, 1400);
+    if (!window.speechSynthesis) return;
+    var u = new SpeechSynthesisUtterance(text); u.lang = lang; u.rate = .85; u.onend = stop;
+    speechSynthesis.cancel(); speechSynthesis.speak(u);
+  }
+  document.querySelectorAll('.bubbles button').forEach(function (b) {
+    b.addEventListener('click', function () { speak(b.textContent, b.lang); });
+  });
+
+  // Five real questions per course, from content/courses. [prompt, answer, choices, native spelling, note]
+  var COURSES = [
+    { name: 'Spanish', lang: 'es-ES', q: [
+      ['Thank you', 'Gracias', ['Por favor', 'Gracias', 'De nada', 'Perdón']],
+      ['Hello', 'Hola', ['Por favor', 'Hola', 'Gracias', 'Adiós']],
+      ['Good morning', 'Buenos días', ['Buenos días', 'Buenas noches', 'Hasta luego', 'De nada']],
+      ['Please', 'Por favor', ['Hola', 'Sí', 'Gracias', 'Por favor']],
+      ['Goodbye', 'Adiós', ['No', 'Hola', 'Adiós', 'Sí']]] },
+    { name: 'French', lang: 'fr-FR', q: [
+      ['Hello', 'Bonjour', ['Au revoir', 'Bonsoir', 'Merci', 'Bonjour'], '', 'It means good day. After dark, say Bonsoir.'],
+      ['Thank you', 'Merci', ['Bonne nuit', 'Merci', 'Bonjour', 'De rien'], '', 'To say what for, add pour: merci pour tout.'],
+      ['Goodbye', 'Au revoir', ['Bonjour', 'Salut', 'Bonsoir', 'Au revoir'], '', 'Until we see each other again.'],
+      ['Water', 'Eau', ['Terre', 'Air', 'Feu', 'Eau'], '', 'Eau is feminine: une eau.'],
+      ['Cat', 'Chat', ['Chat', 'Cheval', 'Cochon', 'Chien'], '', 'Chat is masculine: le chat.']] },
+    { name: 'Japanese', lang: 'ja-JP', q: [
+      ['Hello', 'Konnichiwa', ['Sayounara', 'Sumimasen', 'Konnichiwa', 'Arigatou'], 'こんにちは'],
+      ['Thank you', 'Arigatou', ['Hai', 'Arigatou', 'Konnichiwa', 'Gomen'], 'ありがとう'],
+      ['Goodbye', 'Sayounara', ['Arigatou', 'Ohayou', 'Sayounara', 'Konnichiwa'], 'さようなら'],
+      ['Water', 'Mizu', ['Kaze', 'Mizu', 'Hi', 'Tsuchi'], 'みず'],
+      ['Cat', 'Neko', ['Sakana', 'Inu', 'Tori', 'Neko'], 'ねこ']] },
+    { name: 'Korean', lang: 'ko-KR', q: [
+      ['Hello', 'Annyeonghaseyo', ['Annyeonghaseyo', 'Kamsahamnida', 'Annyeong', 'Mianhamnida'], '안녕하세요'],
+      ['Thank you', 'Kamsahamnida', ['Ne', 'Kamsahamnida', 'Mianhamnida', 'Annyeonghaseyo'], '감사합니다'],
+      ['Water', 'Mul', ['Heuk', 'Baram', 'Bul', 'Mul'], '물'],
+      ['Yes', 'Ne', ['Aniyo', 'Molla', 'Ne', 'Keurae'], '네'],
+      ['Cat', 'Goyangi', ['Gae', 'Goyangi', 'Sae', 'Mulgogi'], '고양이']] },
+    { name: 'German', lang: 'de-DE', q: [
+      ['Hello', 'Hallo', ['Danke', 'Bitte', 'Hallo', 'Nein']],
+      ['Thank you', 'Danke', ['Hallo', 'Bitte', 'Ja', 'Danke']],
+      ['Water', 'Wasser', ['Erde', 'Luft', 'Wasser', 'Feuer']],
+      ['Dog', 'Hund', ['Katze', 'Hund', 'Fisch', 'Vogel']],
+      ['House', 'Haus', ['Buch', 'Baum', 'Haus', 'Auto']]] },
+    { name: 'Math', q: [
+      ['15% of 200', '30', ['20', '25', '30', '35']],
+      ['3/4 as a decimal', '0.75', ['0.25', '0.50', '0.75', '0.34']],
+      ['Greatest common factor of 12 and 18', '6', ['3', '6', '9', '12']],
+      ['Least common multiple of 4 and 6', '12', ['12', '18', '24', '36']],
+      ['29 ÷ 4 leaves a remainder of', '1', ['3', '1', '2', '0'], '', '4 x 7 = 28, and 29 - 28 leaves 1.']] }
+  ];
+
+  var board = $('board'), blank = board.innerHTML, HEART = '<svg viewBox="0 0 24 24"><path d="M12 21C5 16 2 12.5 2 8.500A5.500 5.500 0 0 1 12 5.300 5.500 5.500 0 0 1 22 8.500c0 4-3 7.500-10 12.500Z"/></svg>';
+  var course, queue, at, picked, answered, hearts, right, missed;
+
+  function drawHearts() {
+    var h = $('hearts'), out = '';
+    for (var i = 0; i < 5; i++) out += i < hearts ? HEART : HEART.replace('<svg', '<svg class="gone"');
+    h.innerHTML = out; h.setAttribute('aria-label', hearts + ' hearts left');
+  }
+
+  function start(c) {
+    course = c; queue = c.q.map(function (q) { return { q: q, again: false }; });
+    at = 0; hearts = 5; right = 0; missed = 0;
+    drawHearts(); show();
+    document.querySelectorAll('#chips button').forEach(function (b) { b.setAttribute('aria-pressed', b.textContent === c.name); });
+  }
+
+  function show() {
+    if (board.classList.contains('done') || !$('check')) { board.innerHTML = blank; board.className = ''; wire(); }
+    var item = queue[at], q = item.q; picked = null; answered = false;
+    $('bar').style.width = (right / course.q.length * 100) + '%';
+    $('ask').textContent = item.again ? 'One more try' : course.lang ? 'Say it in ' + course.name : 'Work it out';
+    $('word').textContent = q[0];
+    var box = $('choices'); box.innerHTML = '';
+    q[2].forEach(function (c) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = c;
+      if (course.lang) b.lang = course.lang.slice(0, 2);
+      b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', function () {
+        if (answered) return;
+        picked = b;
+        box.querySelectorAll('button').forEach(function (o) { o.setAttribute('aria-pressed', o === b); });
+        $('check').disabled = false;
+      });
+      box.appendChild(b);
+    });
+    $('verdict').hidden = true;
+    $('check').disabled = true; $('check').textContent = 'Check';
+  }
+
+  function grade() {
+    var item = queue[at], q = item.q, ok = picked.textContent === q[1];
+    answered = true;
+    $('choices').querySelectorAll('button').forEach(function (b) {
+      b.disabled = true; b.removeAttribute('aria-pressed');
+      if (b.textContent === q[1]) b.className = 'ok';
+    });
+    if (ok) { right++; say.textContent = ['Yes!', 'You got it.', 'Nice one.', 'Just like that.'][at % 4]; }
+    else {
+      picked.className = 'no'; missed++; hearts = Math.max(0, hearts - 1); drawHearts();
+      if (!item.again) queue.push({ q: q, again: true }); else right++;
+      say.textContent = item.again ? 'You will get it.' : 'It comes back later.';
+    }
+    var spoken = q[3] || q[1], v = $('verdict');
+    v.hidden = false; v.className = ok ? 'verdict' : 'verdict bad';
+    $('vhead').textContent = ok ? 'Correct' : 'Answer: ' + q[1];
+    $('vtext').textContent = [q[3], q[4]].filter(Boolean).join(' · ') || (ok ? q[1] : 'Listen to it once.');
+    $('hear').hidden = !course.lang;
+    $('hear').onclick = function () { speak(spoken, course.lang); };
+    $('bar').style.width = (right / course.q.length * 100) + '%';
+    $('check').textContent = 'Continue';
+  }
+
+  function finish() {
+    var next = COURSES[(COURSES.indexOf(course) + 1) % COURSES.length];
+    board.className = 'done';
+    board.innerHTML = '<p class="word">Lesson done</p><p></p><a class="check" href="/app/">Keep going, free</a><button type="button" class="check" id="next"></button>';
+    board.children[1].textContent = missed ? missed + (missed === 1 ? ' miss, fixed.' : ' misses, fixed.') : 'Not one miss.';
+    $('next').textContent = 'Try ' + next.name;
+    $('next').disabled = false;
+    $('next').onclick = function () { say.textContent = 'Here we go.'; start(next); };
+    say.textContent = 'Five minutes well spent.';
+  }
+
+  function wire() {
+    $('check').addEventListener('click', function () {
+      if (!answered) return grade();
+      if (++at < queue.length) show(); else finish();
+    });
+  }
+
+  COURSES.forEach(function (c) {
+    var b = document.createElement('button'); b.type = 'button'; b.textContent = c.name;
+    b.addEventListener('click', function () { say.textContent = 'Tap an answer.'; start(c); });
+    $('chips').appendChild(b);
+  });
+  wire(); start(COURSES[0]);
+
+  // Rows that drift: double the content so the loop has no seam.
+  if (!still) document.querySelectorAll('[data-loop]').forEach(function (track) {
+    Array.prototype.slice.call(track.children).forEach(function (el) {
+      var copy = el.cloneNode(true); copy.setAttribute('aria-hidden', 'true');
+      copy.querySelectorAll('img').forEach(function (i) { i.alt = ''; });
+      track.appendChild(copy);
+    });
+  });
+
+  var items = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if (still || !('IntersectionObserver' in window)) items.forEach(function (e) { e.classList.add('in'); });
+  else {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
     }, { rootMargin: '0px 0px -8% 0px' });
     items.forEach(function (e) { io.observe(e); });
-  });
-})();
-
-// Hero wall: real exercises from content/courses, each card picks, gets marked right, and moves on. Decoration only.
-(function () {
-  var wall = document.getElementById('lwall'); if (!wall) return;
-  var Q = [["Spanish","Hello","Hola",["Por favor","Hola","Gracias","Adiós"]],["French","Thank you","Merci",["Bonne nuit","Merci","Bonjour","De rien"]],["Japanese","Hello","Konnichiwa",["Sayounara","Sumimasen","Konnichiwa","Arigatou"]],["Chemistry","pH of pure water?","7",["14","1","0","7"]],["Italian","Thank you","Grazie",["Buono","Ciao","Grazie","Prego"]],["Korean","Hello","Annyeonghaseyo",["Annyeonghaseyo","Kamsahamnida","Annyeong","Mianhamnida"]],["German","Hello","Hallo",["Danke","Bitte","Hallo","Tschuss"]],["Astronomy","Largest planet in the solar system?","Jupiter",["Uranus","Saturn","Jupiter","Neptune"]],["Portuguese","Thank you","Obrigado",["Tchau","Obrigado","Desculpa","Ola"]],["Spanish","Good morning","Buenos días",["Buenos días","Buenas noches","Hasta luego","De nada"]],["Chinese","Thank you","Xiexie",["Ni hao","Xiexie","Zaijian","Buke qi"]],["French","Hello","Bonjour",["Au revoir","Bonsoir","Merci","Bonjour"]],["Astronomy","Closest star to Earth?","The Sun",["Proxima Centauri","The Sun","Sirius","Alpha Centauri"]],["Chemistry","Noble gas group?","Group 18",["Group 7","Group 1","Group 14","Group 18"]],["German","Thank you","Danke",["Hallo","Bitte","Ja","Danke"]],["Japanese","Thank you","Arigatou",["Hai","Arigatou","Konnichiwa","Gomen"]]];
-  var mq = function (q) { return matchMedia(q).matches; };
-  var n = mq('(max-width: 560px)') ? 3 : mq('(max-width: 760px)') ? 6 : mq('(max-width: 1100px)') ? 9 : 12;
-  var still = mq('(prefers-reduced-motion: reduce)');
-  for (var i = 0; i < n; i++) (function (i) {
-    var el = document.createElement('div'); el.className = 'lc';
-    el.innerHTML = '<div class="lc-top"><span></span><div class="lc-bar"><i></i></div></div><p class="lc-q"></p><div class="lc-ch"></div>';
-    wall.appendChild(el);
-    var name = el.querySelector('.lc-top span'), bar = el.querySelector('.lc-bar i'), q = el.querySelector('.lc-q'), ch = el.querySelector('.lc-ch');
-    var k = i, step = (i * 37) % 5;
-    function show() {
-      var x = Q[k % Q.length]; k += n; step = (step % 5) + 1;
-      name.textContent = x[0]; bar.style.width = ((step - 1) * 20) + '%';
-      q.innerHTML = ''; var sm = document.createElement('small'); sm.textContent = x[1].length > 14 ? 'Pick one' : 'Translate'; q.append(sm, x[1]);
-      ch.innerHTML = ''; var right;
-      x[3].forEach(function (c) { var s = document.createElement('span'); s.textContent = c; ch.appendChild(s); if (c === x[2]) right = s; });
-      if (still) { right.className = 'ok'; return; }
-      setTimeout(function () { right.className = 'pick'; }, 1600 + Math.random() * 1400);
-      setTimeout(function () { right.className = 'ok'; bar.style.width = (step * 20) + '%'; }, 3300 + Math.random() * 600);
-      setTimeout(show, 5600 + Math.random() * 1500);
-    }
-    setTimeout(show, i * 450);
-  })(i);
-})();
-
-// Hero parallax: the wall drifts at 0.45, the copy lifts at 0.2 and fades. Off under reduced motion.
-(function () {
-  var bg = document.querySelector('.hero-bg'), copy = document.querySelector('.hero-copy');
-  if (!bg || !copy || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var t = 0;
-  addEventListener('scroll', function () {
-    if (t) return;
-    t = requestAnimationFrame(function () {
-      t = 0; var y = scrollY, h = innerHeight; if (y > h * 1.2) return;
-      bg.style.setProperty('--py', (y * .45) + 'px');
-      copy.style.transform = 'translate3d(0,' + (y * .2) + 'px,0)'; copy.style.opacity = Math.max(0, 1 - y / (h * .7));
-    });
-  }, { passive: true });
+  }
 })();
