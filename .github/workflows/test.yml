@@ -11,7 +11,7 @@ concurrency:
 
 jobs:
   test:
-    runs-on: macos-26-intel   # Intel: jobs waited 90 minutes for an Apple silicon Mac and were cancelled. macos-15 has no iPhone simulator for its Xcode
+    runs-on: macos-26   # Apple silicon: about three times as fast as Intel. retry-runner.yml asks again when none comes. macos-15 has no iPhone simulator for its Xcode
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
